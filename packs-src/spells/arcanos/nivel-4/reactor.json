@@ -1,0 +1,51 @@
+{
+  "_id": "cc35aa74c3c7d2e2",
+  "_key": "!items!cc35aa74c3c7d2e2",
+  "name": "Reactor",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "1ac8d5c95f07a5e4",
+  "sort": 30000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Este CONJURO transforma cualquier forma de materia en otra con solo tocarla. Se produce una reacción infecciosa que se propaga hasta cubrir toda la masa afectada, avanzando a una velocidad equivalente a alcance CERCA por cada GRADO DE PODER lanzado en cada RONDA.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 4,
+    "duration": "Permanente",
+    "target": "Uno que se pueda tocar",
+    "flavorText": "La piedra se convirtió en oro, como la escarcha que se extiende sobre un estanque. La reacción continuó, crujiendo y crepitando, hasta que toda la pared fue de oro macizo."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 347"
+    }
+  }
+}

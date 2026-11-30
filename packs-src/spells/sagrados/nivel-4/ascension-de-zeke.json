@@ -1,0 +1,51 @@
+{
+  "_id": "c8899ec51acfcaf0",
+  "_key": "!items!c8899ec51acfcaf0",
+  "name": "Ascensión de Zeke",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "cd515d94cda8f6a9",
+  "sort": 62000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Solo se puede lanzar con la opción «CONSUMIR» (ver pág. 319). Una vez lanzado, el objetivo recupera todos los PG y gana +1 a todas las CARACTERÍSTICAS hasta que el conjuro se vuelve a lanzar. Además, el objetivo obtiene 1 CORAZÓN temporal de PG que, una vez agotado, ya no forma parte de sus PG máximos. Este conjuro libera tanta energía SAGRADA que proyecta un haz vertical de luz desde el objetivo, pudiéndose observar hasta a 1,5 km de distancia.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 4,
+    "duration": "Instantáneo",
+    "target": "Uno que se pueda tocar (aliado) o uno mismo",
+    "flavorText": "Zeke era un mago altruista y cascarrabias, con un peculiar sentido del humor. Como guardián de la Daga del Teseracto, descubrió los secretos más profundos de la magia, pero siempre tuvo presente una verdad fundamental: no hay poder en el multiverso mayor que la amistad, así que consagró a sus aliados la verdadera esencia de su habilidad."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 357"
+    }
+  }
+}

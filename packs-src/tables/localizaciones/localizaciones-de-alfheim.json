@@ -1,0 +1,342 @@
+{
+  "_id": "12303aa0cde37e24",
+  "_key": "!tables!12303aa0cde37e24",
+  "name": "Localizaciones de Alfheim",
+  "img": "icons/svg/mountain.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "ea7eef0f6e1023d4",
+      "_key": "!tables.results!12303aa0cde37e24.ea7eef0f6e1023d4",
+      "type": "text",
+      "name": "",
+      "description": "Una llanura de fina hierba, con ríos y colinas, que se eleva hacia montañas lejanas, apenas visibles.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "597d6f7051239168",
+      "_key": "!tables.results!12303aa0cde37e24.597d6f7051239168",
+      "type": "text",
+      "name": "",
+      "description": "Ruinas de piedra gris y eterna, jalonadas por pilares en pie y extrañas puertas circulares.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "48e9bf86dcd92dee",
+      "_key": "!tables.results!12303aa0cde37e24.48e9bf86dcd92dee",
+      "type": "text",
+      "name": "",
+      "description": "Un campo de enormes rocas desperdigadas, al pie de un risco de granito con la cima plana.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "048523faff7653a9",
+      "_key": "!tables.results!12303aa0cde37e24.048523faff7653a9",
+      "type": "text",
+      "name": "",
+      "description": "Los salones malditos y olvidados de un laberinto subterráneo hecho por serpientes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "45220a7eb02051da",
+      "_key": "!tables.results!12303aa0cde37e24.45220a7eb02051da",
+      "type": "text",
+      "name": "",
+      "description": "Dunas barridas por una costa embravecida, donde asoman mástiles de naufragios ocultos por la niebla.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "337b176b22fcac02",
+      "_key": "!tables.results!12303aa0cde37e24.337b176b22fcac02",
+      "type": "text",
+      "name": "",
+      "description": "Grandes acumulaciones de nieve compacta en un saliente alto y rocoso.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1d0349aa0c4730ec",
+      "_key": "!tables.results!12303aa0cde37e24.1d0349aa0c4730ec",
+      "type": "text",
+      "name": "",
+      "description": "Estrechos y colosales cañones, horadados por grandes puertas y grutas ocultas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "978f08514b0c2c3d",
+      "_key": "!tables.results!12303aa0cde37e24.978f08514b0c2c3d",
+      "type": "text",
+      "name": "",
+      "description": "Un muelle olvidado, empapado y hundido en una orilla de aguas oscuras.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3964ee52af6bfcc3",
+      "_key": "!tables.results!12303aa0cde37e24.3964ee52af6bfcc3",
+      "type": "text",
+      "name": "",
+      "description": "Cuevas marinas de grandes bóvedas bajo las torres y calles del castillo de una ciudad-estado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "82d0a8d28a4b986e",
+      "_key": "!tables.results!12303aa0cde37e24.82d0a8d28a4b986e",
+      "type": "text",
+      "name": "",
+      "description": "Una aldea con techos de paja que rodea un río rocoso.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "86e54b8cab5babfb",
+      "_key": "!tables.results!12303aa0cde37e24.86e54b8cab5babfb",
+      "type": "text",
+      "name": "",
+      "description": "Entre los imponentes contrafuertes y arcos de una abadía abandonada en lo alto de las montañas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7fe8c638063bae1d",
+      "_key": "!tables.results!12303aa0cde37e24.7fe8c638063bae1d",
+      "type": "text",
+      "name": "",
+      "description": "Un valle de denso follaje y matorral, completamente cubierto de enredaderas de flores blancas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1f0f1db965185eb5",
+      "_key": "!tables.results!12303aa0cde37e24.1f0f1db965185eb5",
+      "type": "text",
+      "name": "",
+      "description": "La arenisca ancestral y ondulada de formaciones rocosas talladas por el viento, bajo un calor sofocante.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f62369861578d508",
+      "_key": "!tables.results!12303aa0cde37e24.f62369861578d508",
+      "type": "text",
+      "name": "",
+      "description": "Entre las chozas redondas y dispersas de un gremio de comerciantes nómadas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b3f05f9f453d12dd",
+      "_key": "!tables.results!12303aa0cde37e24.b3f05f9f453d12dd",
+      "type": "text",
+      "name": "",
+      "description": "A los pies de imponentes estatuas humanoides, con rasgos desgastados por el paso del tiempo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3e04c2f640731980",
+      "_key": "!tables.results!12303aa0cde37e24.3e04c2f640731980",
+      "type": "text",
+      "name": "",
+      "description": "Una meseta donde se alzan salones con contrafuertes de colmillos y barricadas de púas, obra de los hombres de las colinas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "04f1d53e53565240",
+      "_key": "!tables.results!12303aa0cde37e24.04f1d53e53565240",
+      "type": "text",
+      "name": "",
+      "description": "Un precipicio de roca ígnea escarpada, sobre un río de magma que fluye como un manto de muerte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "78a493d74a93ec4d",
+      "_key": "!tables.results!12303aa0cde37e24.78a493d74a93ec4d",
+      "type": "text",
+      "name": "",
+      "description": "Entre las puertas silenciosas y fantasmales de una ciudad muerta hace mucho tiempo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fde0b2aa2bbb2d61",
+      "_key": "!tables.results!12303aa0cde37e24.fde0b2aa2bbb2d61",
+      "type": "text",
+      "name": "",
+      "description": "En el ajetreo de una ciudad portuaria, llena de mercaderes, borrachos y gente de mala reputación.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2949f5b195154785",
+      "_key": "!tables.results!12303aa0cde37e24.2949f5b195154785",
+      "type": "text",
+      "name": "",
+      "description": "En la oscura inmensidad de alguna fortaleza maligna, muy por encima de las nubes y las montañas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "f2541f3855ad78b5",
+  "sort": 1000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 372"
+    }
+  }
+}

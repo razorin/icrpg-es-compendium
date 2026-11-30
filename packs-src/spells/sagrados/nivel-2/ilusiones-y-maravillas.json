@@ -1,0 +1,51 @@
+{
+  "_id": "e23183c2f9afdb09",
+  "_key": "!items!e23183c2f9afdb09",
+  "name": "Ilusiones y maravillas",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "e101b84e881966bc",
+  "sort": 49000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Crea ilusiones de gran realismo e hipnóticas. Añade 1 RONDA o 1 objetivo por GRADO DE PODER. Las víctimas rompen la ilusión en su TURNO si superan una PRUEBA de SAB.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 2,
+    "duration": "1 ronda o 1 objetivo/grado de poder",
+    "target": "Uno lejos/grado de poder",
+    "flavorText": "Una de las magias más versátiles, traviesas y exasperantes es la más sencilla: hacer que otros vean lo que no está ahí."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 352"
+    }
+  }
+}

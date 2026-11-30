@@ -1,0 +1,51 @@
+{
+  "_id": "7a23b78ecf89c9bf",
+  "_key": "!items!7a23b78ecf89c9bf",
+  "name": "Inadvertido",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "22ef3660853248eb",
+  "sort": 45000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Nublas las mentes de las criaturas próximas, ocultando aliados, objetos y sonidos. Las víctimas inventan absurdas excusas para justificar los puntos ciegos en su campo de visión.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 1,
+    "duration": "1 ronda/grado de poder",
+    "target": "Un aliado, objeto o sonido lejos/grado de poder",
+    "flavorText": "Todos en la taberna pasaban la vista de largo ante la estatua, como si nunca hubiera estado ahí. Las discusiones cesaron, y la gente ni siquiera se planteaba por qué."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 351"
+    }
+  }
+}

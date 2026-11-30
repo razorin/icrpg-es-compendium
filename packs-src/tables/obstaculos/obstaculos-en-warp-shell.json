@@ -1,0 +1,342 @@
+{
+  "_id": "e2ecbe62a2102232",
+  "_key": "!tables!e2ecbe62a2102232",
+  "name": "Obstáculos en Warp Shell",
+  "img": "icons/svg/hazard.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "43d32e1923721971",
+      "_key": "!tables.results!e2ecbe62a2102232.43d32e1923721971",
+      "type": "text",
+      "name": "",
+      "description": "La incontable legión de autómatas de tres ojos del Imperium.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a11d80ed62d8e6cc",
+      "_key": "!tables.results!e2ecbe62a2102232.a11d80ed62d8e6cc",
+      "type": "text",
+      "name": "",
+      "description": "Un escuadrón de incursores del Imperium, no muertos y aumentados, equipados con servoarmadura.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d913c0e6716a7a75",
+      "_key": "!tables.results!e2ecbe62a2102232.d913c0e6716a7a75",
+      "type": "text",
+      "name": "",
+      "description": "Un gargantuesco roble en rotación: un árbol radial antigravitatorio, del tamaño de una pequeña luna, cerniéndose de manera imposible en tu trayectoria.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bc7801b629198495",
+      "_key": "!tables.results!e2ecbe62a2102232.bc7801b629198495",
+      "type": "text",
+      "name": "",
+      "description": "La rabia sin control de un robot de guerra defectuoso, construido a gran escala con armas recicladas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "08a26e333d84243b",
+      "_key": "!tables.results!e2ecbe62a2102232.08a26e333d84243b",
+      "type": "text",
+      "name": "",
+      "description": "Un gargoleth espacial, modificado con un impulsor estelar y sistemas de armas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b6c612c3c0f2c4e4",
+      "_key": "!tables.results!e2ecbe62a2102232.b6c612c3c0f2c4e4",
+      "type": "text",
+      "name": "",
+      "description": "Un campo de energía de alta potencia, con un cierre de cristal de cuatro segmentos cifrado con runas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3372d6efda852be4",
+      "_key": "!tables.results!e2ecbe62a2102232.3372d6efda852be4",
+      "type": "text",
+      "name": "",
+      "description": "Las ondas expansivas de fuego infernal emanadas por una estrella moribunda.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "aafc2d5f6473b7a5",
+      "_key": "!tables.results!e2ecbe62a2102232.aafc2d5f6473b7a5",
+      "type": "text",
+      "name": "",
+      "description": "Una colmena de gusanos perforadores, impulsados a asesinar por un cerebro diabólico e incorpóreo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5d8498c7a36403b6",
+      "_key": "!tables.results!e2ecbe62a2102232.5d8498c7a36403b6",
+      "type": "text",
+      "name": "",
+      "description": "¡Caníbales espaciales! ¡Tienen un galeón espacial saqueador y pretenden preparar la cena con vosotros!",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "23325cfb4ee0f086",
+      "_key": "!tables.results!e2ecbe62a2102232.23325cfb4ee0f086",
+      "type": "text",
+      "name": "",
+      "description": "Una unidad muy bien entrenada de asesinos reptiloides que emplea tecnología de ocultación ilegal.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b816e0554730b167",
+      "_key": "!tables.results!e2ecbe62a2102232.b816e0554730b167",
+      "type": "text",
+      "name": "",
+      "description": "Un vestigio de los muertos... un vasto y retorcido río de cadáveres que se retuerce en la baja gravedad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5e95bbbfc7311532",
+      "_key": "!tables.results!e2ecbe62a2102232.5e95bbbfc7311532",
+      "type": "text",
+      "name": "",
+      "description": "¡Sabotaje! Las bombas perforantes xill destrozan el lugar, bloqueando tu camino.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "adf2f760bf861524",
+      "_key": "!tables.results!e2ecbe62a2102232.adf2f760bf861524",
+      "type": "text",
+      "name": "",
+      "description": "Un centinela automatizado sin forma ni rostro de una época perdida.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "81d579c8c0eba223",
+      "_key": "!tables.results!e2ecbe62a2102232.81d579c8c0eba223",
+      "type": "text",
+      "name": "",
+      "description": "Los poderes mentales de un príncipe mimado, aparentemente invencibles y siempre imprevisibles.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6e80165bdbea26ce",
+      "_key": "!tables.results!e2ecbe62a2102232.6e80165bdbea26ce",
+      "type": "text",
+      "name": "",
+      "description": "El avance imparable de un devorador de planetas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e7be34db598f179e",
+      "_key": "!tables.results!e2ecbe62a2102232.e7be34db598f179e",
+      "type": "text",
+      "name": "",
+      "description": "Una serie de averías inexplicables y fallos en los sistemas que causan estragos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7728a16dc7e2eb29",
+      "_key": "!tables.results!e2ecbe62a2102232.7728a16dc7e2eb29",
+      "type": "text",
+      "name": "",
+      "description": "Los miembros suicidas de un culto cuyo objetivo es invocar al Devorador.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4aeae102ae89af5f",
+      "_key": "!tables.results!e2ecbe62a2102232.4aeae102ae89af5f",
+      "type": "text",
+      "name": "",
+      "description": "Un lunático enloquecido por las drogas llamado Krome, sembrando el caos a bordo de una fragata supermodificada del Imperium.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9b071ceffc3982f5",
+      "_key": "!tables.results!e2ecbe62a2102232.9b071ceffc3982f5",
+      "type": "text",
+      "name": "",
+      "description": "Los enjambres infernales de un mundo abrasado por el sol, que solo se guían por el sonido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "47a93ac7e720583d",
+      "_key": "!tables.results!e2ecbe62a2102232.47a93ac7e720583d",
+      "type": "text",
+      "name": "",
+      "description": "Una serie desconcertante de puertas dimensionales, cada vez más y más inestables.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "2d42c9f183c46804",
+  "sort": 4000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 373"
+    }
+  }
+}

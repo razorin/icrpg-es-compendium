@@ -1,0 +1,342 @@
+{
+  "_id": "de262cd126d57572",
+  "_key": "!tables!de262cd126d57572",
+  "name": "Historia de los héroes de Warp Shell",
+  "img": "icons/svg/cowled.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "1209046a39cc4225",
+      "_key": "!tables.results!de262cd126d57572.1209046a39cc4225",
+      "type": "text",
+      "name": "",
+      "description": "Criado en los salones de Xevos y entrenado por la élite psíquica para conectar con un CAPARAZÓN CÓSMICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "24947f7c84b0fd9b",
+      "_key": "!tables.results!de262cd126d57572.24947f7c84b0fd9b",
+      "type": "text",
+      "name": "",
+      "description": "Hallado temblando y al borde de la muerte en unas ruinas del Imperium, entre una pila de cadáveres.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b0e9c94501f196d0",
+      "_key": "!tables.results!de262cd126d57572.b0e9c94501f196d0",
+      "type": "text",
+      "name": "",
+      "description": "Una misteriosa cápsula de sueño tocó tierra en Yrin Prime. Cuando despertaste, los zurin estaban allí.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cb7ab916da611faa",
+      "_key": "!tables.results!de262cd126d57572.cb7ab916da611faa",
+      "type": "text",
+      "name": "",
+      "description": "Abandonado por los xill cuando su exoplaneta fue devorado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "64fdb3dc4fabf91f",
+      "_key": "!tables.results!de262cd126d57572.64fdb3dc4fabf91f",
+      "type": "text",
+      "name": "",
+      "description": "Juraste erradicar el Imperium del universo de una vez por todas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "71799ee645a04504",
+      "_key": "!tables.results!de262cd126d57572.71799ee645a04504",
+      "type": "text",
+      "name": "",
+      "description": "Solo un minero de duranio en busca de un trabajo honrado y una jarra de gar rojo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "af85229d000d09f8",
+      "_key": "!tables.results!de262cd126d57572.af85229d000d09f8",
+      "type": "text",
+      "name": "",
+      "description": "Un miembro de Los Ocultos, enviado a Bastión para advertirlos de la incursión Xill.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a6f065aa1abc29b7",
+      "_key": "!tables.results!de262cd126d57572.a6f065aa1abc29b7",
+      "type": "text",
+      "name": "",
+      "description": "Un fallo de tu IA te ha dejado apenas operativo y solo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ce15e39ddcf4ba59",
+      "_key": "!tables.results!de262cd126d57572.ce15e39ddcf4ba59",
+      "type": "text",
+      "name": "",
+      "description": "Un consumado contrabandista, chatarrero y fugitivo en busca de un gran golpe antes de retirarse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dff9fadd452b8f30",
+      "_key": "!tables.results!de262cd126d57572.dff9fadd452b8f30",
+      "type": "text",
+      "name": "",
+      "description": "Uno de los diez clones separados al nacer, inexorablemente atraído por esos hermanos perdidos...",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "96d7afe6f1d4d14e",
+      "_key": "!tables.results!de262cd126d57572.96d7afe6f1d4d14e",
+      "type": "text",
+      "name": "",
+      "description": "Se suponía que ibas a ser un sabio zurin, pero tu curiosidad insaciable te llevó al espacio profundo y ¡a la gran aventura!",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "24d3b532c4aae1cd",
+      "_key": "!tables.results!de262cd126d57572.24d3b532c4aae1cd",
+      "type": "text",
+      "name": "",
+      "description": "La mayoría ni siquiera cree en los manipuladores del tiempo, pero tú eres rápido, puedes hacerlo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "52de6828df6e5568",
+      "_key": "!tables.results!de262cd126d57572.52de6828df6e5568",
+      "type": "text",
+      "name": "",
+      "description": "Esos bastardos pagarán por sus crímenes, y tú dictarás la sentencia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c16a07a7afc1de51",
+      "_key": "!tables.results!de262cd126d57572.c16a07a7afc1de51",
+      "type": "text",
+      "name": "",
+      "description": "Qué curioso la cantidad de formas de vida de esta dimensión. Convive con ellas y conócelas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e9bb590c14c0f04b",
+      "_key": "!tables.results!de262cd126d57572.e9bb590c14c0f04b",
+      "type": "text",
+      "name": "",
+      "description": "Un refugiado de un futuro devastado por El Devorador, enviado al pasado con un augurio de la catástrofe.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bfd512988745b483",
+      "_key": "!tables.results!de262cd126d57572.bfd512988745b483",
+      "type": "text",
+      "name": "",
+      "description": "¡Otro día más en la línea de montaje de droides! No hay aventuras aquí, ¡solo un empleo estable!",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5c710188f2363d93",
+      "_key": "!tables.results!de262cd126d57572.5c710188f2363d93",
+      "type": "text",
+      "name": "",
+      "description": "Tu CAPARAZÓN CÓSMICO fue hecho añicos en el sector 471. Y de repente, estás aquí...",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dbdc277298cf25ef",
+      "_key": "!tables.results!de262cd126d57572.dbdc277298cf25ef",
+      "type": "text",
+      "name": "",
+      "description": "Los arcontes de Aster te han elegido como su campeón. Ve y lleva un talismán a las estrellas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d26538b38bf4302f",
+      "_key": "!tables.results!de262cd126d57572.d26538b38bf4302f",
+      "type": "text",
+      "name": "",
+      "description": "Odias la lluvia. ¿Otro maldito caso de asesinato? Mala paga y peores clientes en estos trabajos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "385df88aa9b8e724",
+      "_key": "!tables.results!de262cd126d57572.385df88aa9b8e724",
+      "type": "text",
+      "name": "",
+      "description": "¡El espacio! ¡Vayamos a ver qué encontramos! ¡Saquemos algunas fotos para enseñarlas a la vuelta!",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "8d2a100bb0d959a9",
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 378"
+    }
+  }
+}

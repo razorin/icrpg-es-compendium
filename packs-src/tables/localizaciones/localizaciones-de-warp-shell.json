@@ -1,0 +1,342 @@
+{
+  "_id": "fc7c7f4786c7022f",
+  "_key": "!tables!fc7c7f4786c7022f",
+  "name": "Localizaciones de Warp Shell",
+  "img": "icons/svg/mountain.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "ca5e194de7beaccf",
+      "_key": "!tables.results!fc7c7f4786c7022f.ca5e194de7beaccf",
+      "type": "text",
+      "name": "",
+      "description": "Entre los colosos de múltiples brazos de un templo zurin cubierto de enredaderas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "67529bfb49753a4c",
+      "_key": "!tables.results!fc7c7f4786c7022f.67529bfb49753a4c",
+      "type": "text",
+      "name": "",
+      "description": "Una nube de vapor y gas respirable en el espacio, salpicada por árboles flotantes y burbujas de agua.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9297b8faed410355",
+      "_key": "!tables.results!fc7c7f4786c7022f.9297b8faed410355",
+      "type": "text",
+      "name": "",
+      "description": "Los enormes pasillos y estructuras de un pecio espacial abandonado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "66d79e3b448b230a",
+      "_key": "!tables.results!fc7c7f4786c7022f.66d79e3b448b230a",
+      "type": "text",
+      "name": "",
+      "description": "El cráter de un planeta fragmentado, atravesado por enormes vigas de metal y restos de una nave.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a8e8955a3916eb28",
+      "_key": "!tables.results!fc7c7f4786c7022f.a8e8955a3916eb28",
+      "type": "text",
+      "name": "",
+      "description": "Una megaciudad utópica de cúpulas doradas que flota gracias a silenciosos motores de gravedad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cc4a137b8bdf0f6b",
+      "_key": "!tables.results!fc7c7f4786c7022f.cc4a137b8bdf0f6b",
+      "type": "text",
+      "name": "",
+      "description": "En un mar de gas resplandeciente y protoestrellas, mucho más allá de la luz del sol visible más cercano.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5a17874a470cb984",
+      "_key": "!tables.results!fc7c7f4786c7022f.5a17874a470cb984",
+      "type": "text",
+      "name": "",
+      "description": "Un espacio vacío y sobrecogedor entre las galaxias.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7139ac081d16bb5a",
+      "_key": "!tables.results!fc7c7f4786c7022f.7139ac081d16bb5a",
+      "type": "text",
+      "name": "",
+      "description": "El puente de mando de un carguero espacial casi inservible.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e303f254985da091",
+      "_key": "!tables.results!fc7c7f4786c7022f.e303f254985da091",
+      "type": "text",
+      "name": "",
+      "description": "Una vasta cámara que alberga el hiperimpulsor, con runas de una civilización perdida hace eones.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "68fb10748073e2b4",
+      "_key": "!tables.results!fc7c7f4786c7022f.68fb10748073e2b4",
+      "type": "text",
+      "name": "",
+      "description": "Un conducto vertical interminable revestido de extraños receptáculos gelatinosos llenos de líquido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "23062ee3a1d1b1cd",
+      "_key": "!tables.results!fc7c7f4786c7022f.23062ee3a1d1b1cd",
+      "type": "text",
+      "name": "",
+      "description": "Las entrañas de un ordenador del tamaño de un planeta.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a2383795d9596c2d",
+      "_key": "!tables.results!fc7c7f4786c7022f.a2383795d9596c2d",
+      "type": "text",
+      "name": "",
+      "description": "Cañones hechos añicos y cumbres desmoronadas en una luna de hielo sísmica.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a99fcc976a8478d4",
+      "_key": "!tables.results!fc7c7f4786c7022f.a99fcc976a8478d4",
+      "type": "text",
+      "name": "",
+      "description": "Las inmensas balaustradas reforzadas de cobre del Salón de los Condenados del Imperium.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "343faa97ccce4b0e",
+      "_key": "!tables.results!fc7c7f4786c7022f.343faa97ccce4b0e",
+      "type": "text",
+      "name": "",
+      "description": "Un extraño caparazón alienígena, invertido y retorcido, que gira sin control por el espacio profundo en una nube de polvo rojo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "082d55f3e53bda11",
+      "_key": "!tables.results!fc7c7f4786c7022f.082d55f3e53bda11",
+      "type": "text",
+      "name": "",
+      "description": "Una cordillera esculpida como una colmena de nidos y túneles.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b9e54f6303b83901",
+      "_key": "!tables.results!fc7c7f4786c7022f.b9e54f6303b83901",
+      "type": "text",
+      "name": "",
+      "description": "Tormentas eléctricas incesantes en la atmósfera superior de un gigante oceánico.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6fe5a147b4ec88e1",
+      "_key": "!tables.results!fc7c7f4786c7022f.6fe5a147b4ec88e1",
+      "type": "text",
+      "name": "",
+      "description": "Un paisaje dantesco de piedra líquida en el centro de un megaplaneta de gas denso.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eef28ab9b0891b82",
+      "_key": "!tables.results!fc7c7f4786c7022f.eef28ab9b0891b82",
+      "type": "text",
+      "name": "",
+      "description": "Sobre la superficie humeante y grabada con espirales del mismísimo Devorador.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3bf0f8948b4ed5cd",
+      "_key": "!tables.results!fc7c7f4786c7022f.3bf0f8948b4ed5cd",
+      "type": "text",
+      "name": "",
+      "description": "En los antinaturales túneles de piedra de un santuario subterráneo xevos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c7ea872367da7208",
+      "_key": "!tables.results!fc7c7f4786c7022f.c7ea872367da7208",
+      "type": "text",
+      "name": "",
+      "description": "Entre las enormes cabezas y efigies de una necrópolis de basalto, bajo la inquietante luz de una estrella fragmentada.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "f2541f3855ad78b5",
+  "sort": 2000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 372"
+    }
+  }
+}

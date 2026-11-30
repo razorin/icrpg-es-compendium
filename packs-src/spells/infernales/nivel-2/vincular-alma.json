@@ -1,0 +1,51 @@
+{
+  "_id": "07a5628aee64c6b8",
+  "_key": "!items!07a5628aee64c6b8",
+  "name": "Vincular alma",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "51367b1a40f30fb2",
+  "sort": 73000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Marcas a una criatura con tu toque arcano. Cuando esta criatura muere, su alma inmortal pasa a ser tuya. Puede ser utilizada como un INGREDIENTE RARO, o en un trueque con el diablo, o gastarse para lanzar cualquier magia de ALMA sin COSTE alguno.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 2,
+    "duration": "Permanente tras la muerte del objetivo",
+    "target": "Uno que se pueda tocar",
+    "flavorText": "Fríos y despiadados son aquellos que tratan con almas inmortales. Nos quitan más que la vida, nos arrebatan la absolución cósmica."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 361"
+    }
+  }
+}

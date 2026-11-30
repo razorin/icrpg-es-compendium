@@ -1,0 +1,51 @@
+{
+  "_id": "c86be12c564f2550",
+  "_key": "!items!c86be12c564f2550",
+  "name": "El último baile de Zeke",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "b39f0c627e2f630c",
+  "sort": 14000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Bailas con movimientos extraños y convulsos. Quienes te vean deben tirar CAR contra tu tirada de INT o quedan embrujados y se unirán a tu danza. Pueden repetir este INTENTO en su TURNO. Si fallan, no pueden realizar ninguna otra ACCIÓN.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 1,
+    "duration": "Concentración (mientras bailas)",
+    "target": "Todos los que puedan verte",
+    "flavorText": "Sus brazos se agitaban enloquecidos, como un pez moribundo. Sus ojos se salían de las órbitas y sus pies se deslizaban de lado a lado. Era cómico, aterrador e hipnótico."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 341"
+    }
+  }
+}

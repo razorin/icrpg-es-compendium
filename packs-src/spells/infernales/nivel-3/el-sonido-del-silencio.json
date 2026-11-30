@@ -1,0 +1,51 @@
+{
+  "_id": "7ffa780ea0693b2b",
+  "_key": "!items!7ffa780ea0693b2b",
+  "name": "El sonido del silencio",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "c651933891aa48e3",
+  "sort": 89000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Cierra los ojos, escucha todo lo que te rodea y, con fuerza mágica, súmelo todo en un silencio absoluto. Este CONJURO suprime TODO el sonido en un área determinada a tu alrededor, una categoría de alcance por GRADO DE PODER (1=CONTACTO, 2=CERCA, 3=LEJOS, 4=FUERA DE ALCANCE). Dado que muchos CONJUROS usan palabras de poder, estos no podrían ser lanzados.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 3,
+    "duration": "Concentración (silencio)",
+    "target": "ALCANCE según grado de poder",
+    "flavorText": "Los magos de guerra solían marchar en formación de punta de flecha, lanzando magia de silencio y contraconjuros en oleadas. Sus enemigos quedaban ensordecidos y completamente indefensos."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 367"
+    }
+  }
+}

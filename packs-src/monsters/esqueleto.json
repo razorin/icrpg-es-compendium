@@ -1,0 +1,81 @@
+{
+  "_id": "47a8dbf62b67067f",
+  "_key": "!actors!47a8dbf62b67067f",
+  "name": "Esqueleto",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/esqueleto.webp",
+  "system": {
+    "description": "Los muertos están al servicio de los espectros y demonios en todo el mundo. Desprovistos de alma, solo queda hueso y acero. Son frágiles y necios, pero en gran número pueden ser una fuerza aterradora.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 1,
+    "health": {
+      "hearts": 1,
+      "max": 10,
+      "damage": 0,
+      "value": 10
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Puñalada",
+        "description": "ARMA, en cualquier fallo crítico su arma se rompe y debe recurrir a ataques BÁSICOS."
+      },
+      {
+        "name": "Toque mortal",
+        "description": "El esqueleto toca la piel desnuda, quemándola con frío. MAGIA."
+      },
+      {
+        "name": "Lento como la muerte",
+        "description": "Avanza torpemente. Un esqueleto nunca puede moverse a alcance LEJOS en una acción."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Esqueleto",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/esqueleto.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 140",
+      "statsRaw": "+1 TODAS LAS TIRADAS",
+      "heartsRaw": "♥"
+    }
+  }
+}

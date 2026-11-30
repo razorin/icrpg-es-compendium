@@ -1,0 +1,342 @@
+{
+  "_id": "fd875df4b491af72",
+  "_key": "!tables!fd875df4b491af72",
+  "name": "Cita de los héroes de Warp Shell",
+  "img": "icons/svg/cowled.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "fe0ab546013ae488",
+      "_key": "!tables.results!fd875df4b491af72.fe0ab546013ae488",
+      "type": "text",
+      "name": "",
+      "description": "«Hemos sido elegidos por este CAPARAZÓN CÓSMICO. Somos uno».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "59b819470a208846",
+      "_key": "!tables.results!fd875df4b491af72.59b819470a208846",
+      "type": "text",
+      "name": "",
+      "description": "«Otro más que muerde el polvo. Vámonos».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "09964fc6f253c5d2",
+      "_key": "!tables.results!fd875df4b491af72.09964fc6f253c5d2",
+      "type": "text",
+      "name": "",
+      "description": "«Hay sitio para todos en las rutas espaciales, incluso para TI».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bf5a0fc45b8a06bb",
+      "_key": "!tables.results!fd875df4b491af72.bf5a0fc45b8a06bb",
+      "type": "text",
+      "name": "",
+      "description": "«Sabía que encontraría algo aquí, entre las estrellas, pero nunca imaginé esto...».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3a76040f194ad9fd",
+      "_key": "!tables.results!fd875df4b491af72.3a76040f194ad9fd",
+      "type": "text",
+      "name": "",
+      "description": "«El Imperium ha caído, y yo estaba allí para ver cómo sucedía».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9dad7a0f4a35262d",
+      "_key": "!tables.results!fd875df4b491af72.9dad7a0f4a35262d",
+      "type": "text",
+      "name": "",
+      "description": "«Siempre nos hemos esforzado para restaurar el universo dañado. Ahora toca una última tarea».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e29136f262eb7330",
+      "_key": "!tables.results!fd875df4b491af72.e29136f262eb7330",
+      "type": "text",
+      "name": "",
+      "description": "«¿Eso son pistolas? ¡Parecen increíbles!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7afcfdc8979c2298",
+      "_key": "!tables.results!fd875df4b491af72.7afcfdc8979c2298",
+      "type": "text",
+      "name": "",
+      "description": "«Ahora me ves, ahora no. Y ahora, estás muerto».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a61ee2250b413a43",
+      "_key": "!tables.results!fd875df4b491af72.a61ee2250b413a43",
+      "type": "text",
+      "name": "",
+      "description": "«¡Agarrad el timón y apretad el culo, camaradas! ¡Allá vamos!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4e362c30e80c9c9a",
+      "_key": "!tables.results!fd875df4b491af72.4e362c30e80c9c9a",
+      "type": "text",
+      "name": "",
+      "description": "«La única verdad en todas las dimensiones es la ciencia, y nosotros somos sus embajadores».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "af05a4f6f375aded",
+      "_key": "!tables.results!fd875df4b491af72.af05a4f6f375aded",
+      "type": "text",
+      "name": "",
+      "description": "«Cogemos la pasta y nos largamos. ¡Sin heroicidades esta vez!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eb4566994cf4dcde",
+      "_key": "!tables.results!fd875df4b491af72.eb4566994cf4dcde",
+      "type": "text",
+      "name": "",
+      "description": "«¡El durmiente despertará!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "255b1d24956b2330",
+      "_key": "!tables.results!fd875df4b491af72.255b1d24956b2330",
+      "type": "text",
+      "name": "",
+      "description": "«He visto cosas que vosotros no creeríais...».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ca72781ceb5462ba",
+      "_key": "!tables.results!fd875df4b491af72.ca72781ceb5462ba",
+      "type": "text",
+      "name": "",
+      "description": "«Nada es mejor que un trozo de acero y una empuñadura firme. La tecnología es solo una distracción».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4a4f5c51e3702d12",
+      "_key": "!tables.results!fd875df4b491af72.4a4f5c51e3702d12",
+      "type": "text",
+      "name": "",
+      "description": "«¡Masticad skot y bebed grog! ¡Las estrellas son un ardid, los lagartos visten <em>tweed</em>! ¡Sujetaos, novatos!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "df911e8b1d38f5f2",
+      "_key": "!tables.results!fd875df4b491af72.df911e8b1d38f5f2",
+      "type": "text",
+      "name": "",
+      "description": "«Los que dicen mucho saben poco».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e894a64d103a97e7",
+      "_key": "!tables.results!fd875df4b491af72.e894a64d103a97e7",
+      "type": "text",
+      "name": "",
+      "description": "«Así que eres la gran amenaza a la que todos temen. No me impresionas».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a0b07490aa5feec2",
+      "_key": "!tables.results!fd875df4b491af72.a0b07490aa5feec2",
+      "type": "text",
+      "name": "",
+      "description": "«¡Cuenta conmigo!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c15b8a1f2fad520a",
+      "_key": "!tables.results!fd875df4b491af72.c15b8a1f2fad520a",
+      "type": "text",
+      "name": "",
+      "description": "«Algún día daremos con ella... la conexión supernova».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2907de8a869000bd",
+      "_key": "!tables.results!fd875df4b491af72.2907de8a869000bd",
+      "type": "text",
+      "name": "",
+      "description": "«Es todo uno. Lo he visto. Todo está unificado, y eso es bueno».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "8d2a100bb0d959a9",
+  "sort": 16000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 379"
+    }
+  }
+}

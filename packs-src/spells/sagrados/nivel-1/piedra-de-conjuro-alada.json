@@ -1,0 +1,51 @@
+{
+  "_id": "a757345630b28e5f",
+  "_key": "!items!a757345630b28e5f",
+  "name": "Piedra de conjuro alada",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "22ef3660853248eb",
+  "sort": 46000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Elige cualquier CONJURO que conozcas y almacena un uso garantizado de él en un pequeño ámbar. Destrúyelo para lanzarlo. El ámbar flotará a tu lado, sin ocupar ningún espacio de inventario.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 1,
+    "duration": "1 ronda/grado de poder",
+    "target": "Uno mismo",
+    "flavorText": "Los magos más poderosos encontraron formas de contener sus propias almas en piedras mágicas flotantes. Qué extraña manera de pasar la eternidad, esperando para un día saltar como un resorte."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 352"
+    }
+  }
+}

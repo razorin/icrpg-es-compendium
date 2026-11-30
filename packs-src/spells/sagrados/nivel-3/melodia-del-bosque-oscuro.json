@@ -1,0 +1,51 @@
+{
+  "_id": "5f6dfda92719e6ee",
+  "_key": "!items!5f6dfda92719e6ee",
+  "name": "Melodía del bosque oscuro",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "b4ce01b6041a2603",
+  "sort": 58000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Canta, tararea o toca una de las canciones más antiguas que existen. Esta canción tiene el poder de mostrar el camino. Estas palabras toman muchas formas, incluyendo luces de guía, despejando la oscuridad o la niebla, o disipando ilusiones confusas.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 3,
+    "duration": "1 beneficio/grado de poder",
+    "target": "Todos los aliados a ALCANCE CERCA",
+    "flavorText": "Olfan silbó como un niño en un desfile. Tan repentinamente como nos habíamos perdido, la penumbra se disipó y las arañas huyeron despavoridas del sendero. Un rayo de sol se filtró, cayendo suavemente sobre nosotros."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 355"
+    }
+  }
+}

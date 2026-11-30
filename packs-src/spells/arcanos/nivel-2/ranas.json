@@ -1,0 +1,51 @@
+{
+  "_id": "1b7242ea6109a2d2",
+  "_key": "!items!1b7242ea6109a2d2",
+  "name": "Ranas",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "5b81f12190d2bec5",
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Crea 100 ranas por GRADO DE PODER. Pueden brotar de una grieta, caer del cielo, surgir de un cubo, etc. Son ranas normales de estanque, y se comportan como lo haría cualquier rana.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 2,
+    "duration": "Hasta que mueran o desaparezcan",
+    "target": "A la vista",
+    "flavorText": "El códice de Zeke menciona una fórmula secreta para multiplicar el número de ranas creadas por 1.000. Por fortuna, esta fórmula se ha perdido con el paso del tiempo."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 342"
+    }
+  }
+}

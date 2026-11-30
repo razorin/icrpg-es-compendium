@@ -1,0 +1,85 @@
+{
+  "_id": "31af3cadd0c7c868",
+  "_key": "!actors!31af3cadd0c7c868",
+  "name": "Calavera llameante",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/calavera-llameante.webp",
+  "system": {
+    "description": "Cuando el alma de un villano caído es demasiado despreciable para entrar en el más allá, se convierte en una calavera llameante. Si es destruida, se regenerará en 1d4 horas, y volverá a sus quehaceres.",
+    "attributes": {
+      "all": 2,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 4,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 2,
+      "max": 20,
+      "damage": 0,
+      "value": 20
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Levitar",
+        "description": "Siempre en vuelo, puede elevarse hasta una altura a alcance LEJOS."
+      },
+      {
+        "name": "Paralizar",
+        "description": ", CONJURO de INT: Un solo objetivo queda totalmente inmóvil. La parálisis dura 2 RONDAS."
+      },
+      {
+        "name": "Espada de fuego",
+        "description": "En su TURNO, la calavera llameante puede conjurar una espada flamígera que se enfrentará a los combatientes. La espada es espectral y no puede dañarse."
+      },
+      {
+        "name": "Bomba de lava",
+        "description": "Escupe una masa de fuego brillante contra un objetivo o área. Todos los que estén CERCA del lugar del impacto deben hacer, durante las 4 RONDAS siguientes, una tirada de DES o reciben daño por fuego MÁGICO. Con un resultado exitoso, el daño se reduce a la mitad."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Calavera llameante",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/calavera-llameante.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 130",
+      "statsRaw": "+2 CARACTERÍSTICAS, +4 ESFUERZO MÁGICO",
+      "heartsRaw": "♥ ♥"
+    }
+  }
+}

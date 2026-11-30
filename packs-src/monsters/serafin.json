@@ -1,0 +1,85 @@
+{
+  "_id": "33fd882056431e00",
+  "_key": "!actors!33fd882056431e00",
+  "name": "Serafín",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/serafin.webp",
+  "system": {
+    "description": "La energía de luz emitida por las estrellas moribundas, en ocasiones, puede tomar la forma de un ser vivo llamado serafín. Los impulsa un propósito divino: proteger el equilibrio cósmico del bien y el mal a toda costa. Si están de tu lado, son poderosos aliados. Si están en tu contra, son una visión aterradora.",
+    "attributes": {
+      "all": 4,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 2,
+      "max": 20,
+      "damage": 0,
+      "value": 20
+    },
+    "extraAction": "+4 características/brazo; 1 acción/turno/brazo",
+    "extraHealth": "por brazo",
+    "monsterActions": [
+      {
+        "name": "Cañón de energía",
+        "description": "Cada mano se abre emitiendo un rayo de energía SUPREMO."
+      },
+      {
+        "name": "Derretir",
+        "description": "El serafín envía un pulso de calor atómico que licua los objetos de metal. Los objetivos tiran DES para evitarlo o pierden 1d4 de BOTÍN de metal."
+      },
+      {
+        "name": "Nova",
+        "description": "Todas las criaturas a alcance LEJOS son golpeadas por una onda de fuerza contundente. No hay modo de evitarlo. Daño SUPREMO."
+      },
+      {
+        "name": "Arrodillarse",
+        "description": "Generalmente, el serafín se expresa en frases de 3 o 4 palabras. Tan ominosa es esta voz celestial que quienes la escuchen deben tirar CAR, para evitar caer de rodillas durante 1d4 RONDAS totalmente fascinados."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Serafín",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/serafin.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 139",
+      "statsRaw": "+4 CARACTERÍSTICAS/BRAZO, 1 ACCIÓN/TURNO/BRAZO",
+      "heartsRaw": "♥ ♥ /BRAZO"
+    }
+  }
+}

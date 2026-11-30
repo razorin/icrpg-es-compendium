@@ -1,0 +1,342 @@
+{
+  "_id": "8e04e69ccb137c6e",
+  "_key": "!tables!8e04e69ccb137c6e",
+  "name": "Capacidades del monstruo",
+  "img": "icons/svg/skull.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "078ebd7d60fc65e2",
+      "_key": "!tables.results!8e04e69ccb137c6e.078ebd7d60fc65e2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Atrapar</strong>: Tentáculos, ganchos y dedos pegajosos. Para evitarlo o liberarte debes superar PRUEBAS de FUE.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d77174253b4848ae",
+      "_key": "!tables.results!8e04e69ccb137c6e.d77174253b4848ae",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Táctico</strong>: ¿Cómo ha podido cortar la energía? ¡Es solo un animal! Crea y/o destruye el terreno para moverse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6da6edff319101b1",
+      "_key": "!tables.results!8e04e69ccb137c6e.6da6edff319101b1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Devorador de metal</strong>: ¡Mi fusil de energía! Cualquier daño superior a 7 destruye una pieza de EQUIPO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f4318b9a8d7414d3",
+      "_key": "!tables.results!8e04e69ccb137c6e.f4318b9a8d7414d3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Duro</strong>: ¡Clonc! No se le puede dañar con armas contundentes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0ee9ef49a90a9128",
+      "_key": "!tables.results!8e04e69ccb137c6e.0ee9ef49a90a9128",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tóxico</strong>: Venenoso. Los héroes heridos reciben 1d4 cada ronda hasta superar una PRUEBA de CON.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "07fdae2a078ac989",
+      "_key": "!tables.results!8e04e69ccb137c6e.07fdae2a078ac989",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Inteligente</strong>: ¡Me está mirando! Hace PRUEBAS FÁCILES de SAB para detectar las debilidades del grupo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "818df497a41bb108",
+      "_key": "!tables.results!8e04e69ccb137c6e.818df497a41bb108",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Aterrador</strong>: ¿Qué demonios? Cualquier héroe en CONTACTO debe superar CAR o huye en su turno.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cac5b30cc727b814",
+      "_key": "!tables.results!8e04e69ccb137c6e.cac5b30cc727b814",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Salvaje</strong>: ¡Corred! El monstruo se mueve de forma aleatoria, usa tiradas para elegir qué hace y dónde.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e13438b822e44c50",
+      "_key": "!tables.results!8e04e69ccb137c6e.e13438b822e44c50",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Rápido</strong>: Se mueve LEJOS como si fuera CERCA. Si tiras esta capacidad dos veces, añade velocidad fásica.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9c0c670c796982b6",
+      "_key": "!tables.results!8e04e69ccb137c6e.9c0c670c796982b6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Una debilidad</strong>: Tira 1d6: 1: Plata, 2: Magia, 3: Fuego, 4: Hielo, 5: Proyectiles, 6: Cuerpo a cuerpo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5b9dbb5fa1ddd097",
+      "_key": "!tables.results!8e04e69ccb137c6e.5b9dbb5fa1ddd097",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Volátil</strong>: ¡No lo remates! Cuando muere, explota, haciendo daño SUPREMO a todos a alcance CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "836c1ad5a4c07548",
+      "_key": "!tables.results!8e04e69ccb137c6e.836c1ad5a4c07548",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Confundir</strong>: ¿A dónde fue? Los atacantes deben hacer PRUEBAS de SAB para detectar su ubicación exacta.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ae786ffa1c1c6f2d",
+      "_key": "!tables.results!8e04e69ccb137c6e.ae786ffa1c1c6f2d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Devorar</strong>: ¡Se comió a Carl! Si un héroe recibe 10 o más de daño, es engullido por la cosa.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a8fd99d870b4bf5c",
+      "_key": "!tables.results!8e04e69ccb137c6e.a8fd99d870b4bf5c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Reproductor</strong>: Oh, dios, están eclosionando. Aparecen 1d4 engendros parásitos por ronda.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "363dba6fbaa404f9",
+      "_key": "!tables.results!8e04e69ccb137c6e.363dba6fbaa404f9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Incendiario</strong>: ¡Sal del fuego! El monstruo deja zonas en llamas dondequiera que ataque.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4010d2a70c84181c",
+      "_key": "!tables.results!8e04e69ccb137c6e.4010d2a70c84181c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Diablillo</strong>: Siempre fija como objetivo a los puros o inocentes, pero es vulnerable a los ritos sagrados.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "aa6fa3bafaa4e379",
+      "_key": "!tables.results!8e04e69ccb137c6e.aa6fa3bafaa4e379",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fortín</strong>: ¡Dispara a ese muro de chatarra! Reunirá materiales para esconderse/desviar proyectiles.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8660194e8b73308c",
+      "_key": "!tables.results!8e04e69ccb137c6e.8660194e8b73308c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Persecución</strong>: ¡Huid! Si los héroes huyen, los perseguirá hasta la muerte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a41decad90ca8e6b",
+      "_key": "!tables.results!8e04e69ccb137c6e.a41decad90ca8e6b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hostigador</strong>: ¡Está en el maldito techo! Esperará pacientemente el momento oportuno para atacar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b7eaf46ce56c63d5",
+      "_key": "!tables.results!8e04e69ccb137c6e.b7eaf46ce56c63d5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dos capacidades</strong>: Tira otra capacidad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "c99537de3216db78",
+  "sort": 20000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 383"
+    }
+  }
+}

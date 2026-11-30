@@ -1,0 +1,51 @@
+{
+  "_id": "d4a603875d4d3610",
+  "_key": "!items!d4a603875d4d3610",
+  "name": "Conjuros sin fin",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "1ac8d5c95f07a5e4",
+  "sort": 28000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Una vez aprendido, este CONJURO es un atributo pasivo. Usando una fuente de energía infinita procedente del espacio profundo, canaliza CONJUROS de forma innata. Cada vez que lances un CONJURO con un resultado modificado de 13 o más, lánzalo de nuevo al instante. Este efecto también ignora cualquier límite de tiempo que pueda tener un CONJURO.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 4,
+    "duration": "Instantáneo",
+    "target": "Depende del conjuro",
+    "flavorText": "Nada es tan destructivo como el daño que hacen los Adeptos con el dominio de los conjuros sin fin. Dioses, es el caos."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 346"
+    }
+  }
+}

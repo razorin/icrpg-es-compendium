@@ -1,0 +1,51 @@
+{
+  "_id": "52b7ccf1f02222af",
+  "_key": "!items!52b7ccf1f02222af",
+  "name": "Máquinas de Molok",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "22c59b9e3996c97b",
+  "sort": 25000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Molok era conocido por experimentar con toda clase de monstruos mecánicos. Este CONJURO de mutación transforma a un objetivo, fusionando elementos metálicos en su cuerpo. Cada componente de la máquina, ya sean tenazas, escudos gigantes o armas integradas, incluye las capacidades asociadas.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 3,
+    "duration": "1 componente mecánico/grado de poder",
+    "target": "Uno mismo o uno que se pueda tocar",
+    "flavorText": "Su método era preciso, paciente, complejo y brillante. También era malvado."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 345"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "347b6216818e99ab",
+  "_key": "!items!347b6216818e99ab",
+  "name": "Retener el tiempo",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "cd515d94cda8f6a9",
+  "sort": 61000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Con ayuda divina, puedes detener el tiempo mismo. Paraliza 1 RONDA de tiempo por GRADO DE PODER. Puedes moverte libremente durante esta RONDA. Los objetos y los seres pueden ser alterados mientras el tiempo está pausado y reanudarán su corriente temporal una vez sean liberados. ¡Cuántas posibilidades!",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 4,
+    "duration": "1 ronda/grado de poder",
+    "target": "El tiempo mismo",
+    "flavorText": "La forma más efectiva de viajar en el tiempo es salir de él. Un sacerdote que alcance esta verdad conocerá los rostros de los dioses."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 356"
+    }
+  }
+}

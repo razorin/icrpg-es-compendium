@@ -1,0 +1,85 @@
+{
+  "_id": "c85a8611127c6fd8",
+  "_key": "!actors!c85a8611127c6fd8",
+  "name": "Primordial",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/primordial.webp",
+  "system": {
+    "description": "Desde los orígenes, han sido los encargados de ejecutar la voluntad de la creación, pero ahora estos seres ancestrales son cada vez menos. El tiempo los ha dejado atrás, solo su feroz voluntad de vivir los mantiene aquí. Se enfrentan a un futuro incierto, atrapados entre humanos, simios salvajes, dioses y demonios.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 4,
+    "health": {
+      "hearts": 4,
+      "max": 40,
+      "damage": 0,
+      "value": 40
+    },
+    "extraAction": "2 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Proyectil arcano, nova de la muerte, rayo de luz, puerta dimensional, conjuros de INT",
+        "description": "Los primordiales usan una forma de magia ancestral."
+      },
+      {
+        "name": "Onda de fuerza",
+        "description": "Un rayo de energía contundente. Esta explosión tiene alcance LEJOS y causa daño SUPREMO."
+      },
+      {
+        "name": "Devolver",
+        "description": "Puede DEVOLVER cualquier CONJURO, ataque de ARMA u otra energía que reciba, en CUALQUIER MOMENTO, con una tirada de INT."
+      },
+      {
+        "name": "Toque helado",
+        "description": "Con un toque, inflige MAGIA y congela a un objetivo al instante durante 1 RONDA."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Primordial",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/primordial.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 137",
+      "statsRaw": "+4 TODAS LAS TIRADAS, 2 ACCIONES/TURNO / PROYECTIL ARCANO, NOVA DE LA MUERTE, RAYO",
+      "heartsRaw": "♥ ♥ ♥ ♥"
+    }
+  }
+}

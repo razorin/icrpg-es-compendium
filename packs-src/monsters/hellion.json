@@ -1,0 +1,93 @@
+{
+  "_id": "c78fa3febc5c6694",
+  "_key": "!actors!c78fa3febc5c6694",
+  "name": "Hellion",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/hellion.webp",
+  "system": {
+    "description": "Cuando un dragón es verdaderamente malvado y pierde la vida, entonces queda confinado en los reinos inferiores en forma de hellion, un engendro infernal de fuego y odio. Estas criaturas arden con rabia eterna. Su única debilidad es la sed de cenizas, su alimento preferido.",
+    "attributes": {
+      "all": 8,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 6,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 6,
+      "max": 60,
+      "damage": 0,
+      "value": 60
+    },
+    "extraAction": "3 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Rugido volcánico",
+        "description": "Una columna de fuego químico incandescente como resultado de un rayo atronador, daño SUPREMO."
+      },
+      {
+        "name": "Mordisco",
+        "description": "Daño SUPREMO y apresa hasta 3 víctimas."
+      },
+      {
+        "name": "Garra aplastante",
+        "description": "Daño SUPREMO a alcance CERCA."
+      },
+      {
+        "name": "Devorador de conjuros",
+        "description": "Absorbe 1 CONJURO de un objetivo. El objetivo pierde ese CONJURO."
+      },
+      {
+        "name": "Ojos de la muerte",
+        "description": "Una mirada abrasadora que reduce a 0 los PG de un único objetivo a la vista, sin tirada. Superar una tirada de CON deja a la víctima con 1 PG."
+      },
+      {
+        "name": "Inmune a lo no mágico",
+        "description": "."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Hellion",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/hellion.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 133",
+      "statsRaw": "+8 CARACTERÍSTICAS, +6 ESFUERZO, 3 ACCIONES/TURNO",
+      "heartsRaw": "♥ ♥ ♥ ♥ ♥ ♥"
+    }
+  }
+}

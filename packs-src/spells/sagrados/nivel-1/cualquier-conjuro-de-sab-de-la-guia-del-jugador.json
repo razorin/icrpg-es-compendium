@@ -1,0 +1,51 @@
+{
+  "_id": "467e101c9247caf5",
+  "_key": "!items!467e101c9247caf5",
+  "name": "Cualquier conjuro de SAB de la Guía del jugador",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "22ef3660853248eb",
+  "sort": 33000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Elige cualquier conjuro de la lista de CONJUROS de SAB de la GUÍA DEL JUGADOR (ver pág. 48). Usa el sentido común o colabora con tu DJ para determinar los efectos de lanzarlo con mayor GRADO DE PODER, ampliando la DURACIÓN y los OBJETIVOS específicos según sea necesario. El DJ puede considerar que esta opción no está disponible.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 1,
+    "duration": "",
+    "target": "",
+    "flavorText": ""
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 348"
+    }
+  }
+}

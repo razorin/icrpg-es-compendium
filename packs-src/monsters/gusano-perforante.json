@@ -1,0 +1,81 @@
+{
+  "_id": "4271a75cb1df41a9",
+  "_key": "!actors!4271a75cb1df41a9",
+  "name": "Gusano perforante",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/gusano-perforante.webp",
+  "system": {
+    "description": "Estos seres abominables no son puramente malvados, sino que se rigen por instintos territoriales. Odian todas las cosas hechas por el hombre y se reproducen rociando a sus presas con diminutas larvas que perforan la piel.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 3,
+    "health": {
+      "hearts": 1,
+      "max": 10,
+      "damage": 0,
+      "value": 10
+    },
+    "extraAction": "2 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Lengua látigo",
+        "description": "ARMA, también se puede utilizar para destruir cualquier objeto inanimado."
+      },
+      {
+        "name": "Morder piedra",
+        "description": "ARMA, si hace más de 8 de ESFUERZO en un ataque, destruye un objeto aleatorio del objetivo."
+      },
+      {
+        "name": "Olor venenoso, conjuro de INT",
+        "description": "Los enemigos en CONTACTO tiran CON o se marean con los gases nocivos que emanan de los pequeños agujeros existentes en la coraza del gusano. El mareo causa 3 de daño por veneno y hace que las tiradas sean DIFÍCILES."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Gusano perforante",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/gusano-perforante.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 800000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 123",
+      "statsRaw": "+3 TODAS LAS TIRADAS, 2 ACCIONES/TURNO",
+      "heartsRaw": "♥"
+    }
+  }
+}

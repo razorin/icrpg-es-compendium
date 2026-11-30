@@ -1,0 +1,51 @@
+{
+  "_id": "71c47b339a8e0e2d",
+  "_key": "!items!71c47b339a8e0e2d",
+  "name": "Indoloro",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "22ef3660853248eb",
+  "sort": 41000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Preparas un brebaje de aspecto similar al gar que otorga inmunidad temporal a todas las formas de dolor. Una criatura que beba esta POCIÓN también reduce el daño recibido en 4 por GRADO DE PODER.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 1,
+    "duration": "1d4 rondas",
+    "target": "Uno que se pueda tocar (bebida)",
+    "flavorText": "Un chorrito de gar, una pizca de arenilla y remover con un clavo de hierro."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 350"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "74b369542071902a",
+  "_key": "!items!74b369542071902a",
+  "name": "Mutación de Molok",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "9c1a14de46d28450",
+  "sort": 70000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Con una magia inestable y algo chapucera, maldices a una criatura con una horrible deformidad. El objetivo debe superar una tirada de CON cada RONDA o sufre una mutación espantosa. Los resultados son permanentes. Si tu tirada de lanzamiento resulta en un número impar, tira también en PERCANCES IMPREDECIBLES para ti (ver pág. 320).",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 1,
+    "duration": "1 ronda/grado de poder",
+    "target": "Uno que se pueda tocar",
+    "flavorText": "Los magos que aprenden a deformar la carne son, con frecuencia, sus propios sujetos de pruebas. Ni la capucha o capa más oscura puede ocultar sus infinitos ojos y una piel insectoide."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 360"
+    }
+  }
+}

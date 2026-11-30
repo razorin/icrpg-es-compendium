@@ -1,0 +1,51 @@
+{
+  "_id": "f3428921f50afc5e",
+  "_key": "!items!f3428921f50afc5e",
+  "name": "Forma de sombra",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "51367b1a40f30fb2",
+  "sort": 81000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Adoptas la forma de una sombra similar al humo, capaz de deslizarse por el aire, a través de pequeñas grietas o por paredes y techos. La sombra solo se ve limitada por los espacios herméticos y la luz solar directa. Los ataques contra ti son DIFÍCILES y te ocultas sin necesidad de tiradas.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 2,
+    "duration": "1d4 rondas/grado de poder",
+    "target": "Uno mismo",
+    "flavorText": "El sigilo es esencial para la diabólica labor de asesinos y saboteadores. Ese es el motivo por el que muchos de ellos se alían con fuerzas demoníacas."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 364"
+    }
+  }
+}

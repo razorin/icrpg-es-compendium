@@ -1,0 +1,81 @@
+{
+  "_id": "66d24a7131633828",
+  "_key": "!actors!66d24a7131633828",
+  "name": "Ogro",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/ogro.webp",
+  "system": {
+    "description": "En un punto medio entre los hombres de las colinas y los gigantes. Los ogros se han ganado la reputación de malvados, aunque sean tan diversos como los gerblins. La mayoría son torpes, violentos y territoriales, y aterrorizan a los viajeros para devorar sus caballos.",
+    "attributes": {
+      "all": 0,
+      "strength": 8,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": -3,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 4,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 4,
+      "max": 40,
+      "damage": 0,
+      "value": 40
+    },
+    "extraAction": "2 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Porra CON pinchos",
+        "description": "Daño de ARMA de alcance CERCA. Incluso en un ataque fallido, la porra con pinchos inflige 3 de daño a su objetivo."
+      },
+      {
+        "name": "Placaje",
+        "description": "El objetivo debe superar una tirada de DES, si no lo logra, sufre el doble de daño de ARMA o queda inmovilizado bajo la criatura."
+      },
+      {
+        "name": "Martillo sísmico",
+        "description": "Todos los enemigos a alcance CERCA deben superar una PRUEBA de CON o quedan aturdidos y pierden su próximo TURNO."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Ogro",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/ogro.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 135",
+      "statsRaw": "+8 FUE, +4 ARMA, -3 INT, 2 ACCIONES/TURNO",
+      "heartsRaw": "♥ ♥ ♥ ♥"
+    }
+  }
+}

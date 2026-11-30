@@ -1,0 +1,81 @@
+{
+  "_id": "c7b32a78980b7681",
+  "_key": "!actors!c7b32a78980b7681",
+  "name": "Cangrejo carroñero",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/cangrejo-carronero.webp",
+  "system": {
+    "description": "Estas enormes bestias merodean por los campos de batalla. Se alimentan de los muertos, de cinturones de cuero, carne de caballo y todos los restos. Apilan y colocan el equipo de los caídos sobre sus enormes conchas para crear un gran sistema defensivo. Con cuidado, estas criaturas pueden ser saqueadas varias veces.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 2,
+    "health": {
+      "hearts": 3,
+      "max": 30,
+      "damage": 0,
+      "value": 30
+    },
+    "extraAction": "2 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Pinzas gigantes",
+        "description": "ARMA, CONTACTO."
+      },
+      {
+        "name": "Aferrarse",
+        "description": "Como acción, el cangrejo carroñero retrae sus patas y se aferra al suelo. En este estado, es completamente inamovible por cualquier medio físico."
+      },
+      {
+        "name": "Espinas y pinchos",
+        "description": "Estas bestias están cubiertas de armaduras, espadas y lanzas, así como de espinas naturales de quitina. Cualquier ataque cuerpo a cuerpo contra él con éxito inflige daño de ARMA al atacante."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Cangrejo carroñero",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/cangrejo-carronero.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 124",
+      "statsRaw": "+2 TODAS LAS TIRADAS, 2 ACCIONES/TURNO",
+      "heartsRaw": "♥ ♥ ♥"
+    }
+  }
+}

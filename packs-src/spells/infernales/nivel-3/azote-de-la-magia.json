@@ -1,0 +1,51 @@
+{
+  "_id": "907f0ec795d5fdff",
+  "_key": "!items!907f0ec795d5fdff",
+  "name": "Azote de la magia",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "c651933891aa48e3",
+  "sort": 87000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Un ritual prohibido te permite grabar una runa maléfica en cualquier superficie. Esta runa anula toda la magia en un radio de alcance LEJOS, hasta que es destruida o borrada. Se sabe que los magos más tenebrosos las ocultan en zonas clave de sus laberintos.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 3,
+    "duration": "Permanente, hasta borrarse",
+    "target": "Radio de ALCANCE LEJOS",
+    "flavorText": "Algunos guerreros enanos de Iradrum llevan este símbolo grabado en sus cascos por un mago de guerra. Su sola presencia en la batalla podría romper las defensas mágicas de un ejército."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 366"
+    }
+  }
+}

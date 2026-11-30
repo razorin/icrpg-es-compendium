@@ -1,0 +1,342 @@
+{
+  "_id": "f9256cfc2e2b3dc5",
+  "_key": "!tables!f9256cfc2e2b3dc5",
+  "name": "Mejora del monstruo",
+  "img": "icons/svg/skull.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "2e9b37cbc4421c08",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.2e9b37cbc4421c08",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Corazones</strong>: ¡Es duro de pelar! Añade 1d4 CORAZONES o añade 1 CORAZÓN por cada PJ en el grupo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9ac25f004cffec8c",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.9ac25f004cffec8c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tiradas de característica</strong>: ¡Se adapta! Añade 1d8 a TODAS LAS TIRADAS o añade 1d12 a una CARACTERÍSTICA y 1d6 a todas las demás tiradas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cffce6701c4015da",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.cffce6701c4015da",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Daño de arma</strong>: Muy afilada, con púas y dentada. Añade 1d6, descartando el 1.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c6289418a3e3e187",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.c6289418a3e3e187",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Efecto mágico</strong>: Brilla con alguna maldición arcana. Añade 1d6, descartando un 1.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5c4f4785463e7fbf",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.5c4f4785463e7fbf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Letal</strong>: Cuando fija un objetivo, aplasta huesos y acero por igual. Añade 1d6, descartando el 1.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "962ce6d54d1dbc52",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.962ce6d54d1dbc52",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Capacidad adicional</strong>: ¿Qué hará a continuación? Tira dos veces en la tabla de CAPACIDADES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8e2a5e27a4c9a082",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.8e2a5e27a4c9a082",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Astucia diabólica</strong>: Nos están observando. Se retirará, usará la línea de visión o aprovechará las TRAMPAS Y TESOROS de la HABITACIÓN para ganar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "939e384bd962848a",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.939e384bd962848a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Legión</strong>: ¡Cielo santo! ¡Hay más! Hay 1d6 de ellos, descartando el 1.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eeed45a208a19549",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.eeed45a208a19549",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Alfa</strong>: El líder de la manada. Sus ataques con ARMAS son con daño de MAGIA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "795fa0ca1be58e79",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.795fa0ca1be58e79",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gigantesco</strong>: ¡Está destruyendo la ciudad! El monstruo no puede ser dañado por criaturas de tamaño humano o ARMAS convencionales.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4642f45679e1e804",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.4642f45679e1e804",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Carga</strong>: Cuando se mueve, cualquiera en su camino hace una PRUEBA de DES o recibe daño SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f35f6ea948231c14",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.f35f6ea948231c14",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Jinete</strong>: ¡Algo lo está controlando! Solo se puede derrotar matando al jinete.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bb5949a9a3a889c9",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.bb5949a9a3a889c9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Blindado</strong>: ¡Es duro como el acero! Ignora cualquier daño por debajo de 5.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f823ce1bf1b18073",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.f823ce1bf1b18073",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ilusorio</strong>: ¡¿Dónde demonios está el de verdad?! Todos los ataques contra él son DIFÍCILES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "092aee86aa337e3e",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.092aee86aa337e3e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Parcialmente humano</strong>: ¡Rostros! ¡Hay rostros en su piel! +5 CAR al persuadir o suplicar a los enemigos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cbd1b0d755a31a70",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.cbd1b0d755a31a70",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Metagen</strong>: No deja de curarse. Recupera 5 PG por ronda.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "93d32c8bc1205cb0",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.93d32c8bc1205cb0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Explosión</strong>: ¡A cubierto! Cada 1d4 RONDAS, daña todo a alcance LEJOS. Prueba de DES o CON para evitarlo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d04c2135d11779f2",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.d04c2135d11779f2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Infinito</strong>: ¡Hay demasiados! Cuando muere uno, aparece otro.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fc5d9f65c8ea79fc",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.fc5d9f65c8ea79fc",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Venerable</strong>: ¿Qué hemos hecho? Tira dos veces en esta tabla, ignorando un 19 o 20.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "af962aa87be15666",
+      "_key": "!tables.results!f9256cfc2e2b3dc5.af962aa87be15666",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pesadilla</strong>: Un semidiós de la muerte. Tira tres veces en esta tabla, ignorando un 19 o 20.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "c99537de3216db78",
+  "sort": 21000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 383"
+    }
+  }
+}

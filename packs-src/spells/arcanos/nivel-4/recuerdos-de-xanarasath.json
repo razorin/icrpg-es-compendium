@@ -1,0 +1,51 @@
+{
+  "_id": "3a0e7bdd9714c0b8",
+  "_key": "!items!3a0e7bdd9714c0b8",
+  "name": "Recuerdos de Xanarasath",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "1ac8d5c95f07a5e4",
+  "sort": 32000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Te conviertes en un «caminante de recuerdos». No solo conoces infinitas líneas temporales y posibles universos, sino que puedes implantar, eliminar o mejorar los recuerdos de otros sobre esos tiempos y lugares. Trabaja con un recuerdo por cada GRADO DE PODER.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 4,
+    "duration": "Un recuerdo/grado de poder",
+    "target": "Uno que se pueda tocar/grado de poder",
+    "flavorText": "La naturaleza puede ser infinita, pero nuestra percepción y recuerdo de ella es todo lo que poseemos. Manipular este vínculo único entre nosotros y el cosmos es el verdadero poder."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 347"
+    }
+  }
+}

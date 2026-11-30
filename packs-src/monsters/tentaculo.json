@@ -1,0 +1,85 @@
+{
+  "_id": "5b8ff486e3d2d2a6",
+  "_key": "!actors!5b8ff486e3d2d2a6",
+  "name": "Tentáculo",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/tentaculo.webp",
+  "system": {
+    "description": "Puede ser el tentáculo de un gargoleth enorme, o el conjuro de un mago loco, estos látigos carnosos son antiguos e inhumanos, y solo quieren matar.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 4,
+    "health": {
+      "hearts": 2,
+      "max": 20,
+      "damage": 0,
+      "value": 20
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Azotar",
+        "description": "ARMA, alcance CERCA."
+      },
+      {
+        "name": "Atrapar",
+        "description": "Sin AZOTAR, el tentáculo envuelve a una sola víctima, iniciando tiradas enfrentadas de FUE. Si el objetivo pierde, el tentáculo lo estrangula. Para no quedarse sin aliento y perder el siguiente TURNO, hay que superar una tirada de CON."
+      },
+      {
+        "name": "Arrastrar hacia abajo",
+        "description": "Las víctimas atrapadas son arrastradas a las profundidades. Antes de hacerlo, el tentáculo oscilará durante 1d4 RONDAS."
+      },
+      {
+        "name": "Arrojar",
+        "description": "Si un tentáculo tiene una víctima atrapada y recibe cualquier tipo de daño, lanzará a la víctima a un lugar a alcance LEJOS."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Tentáculo",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/tentaculo.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 142",
+      "statsRaw": "+4 TODAS LAS TIRADAS",
+      "heartsRaw": "♥ ♥"
+    }
+  }
+}

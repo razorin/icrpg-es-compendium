@@ -1,0 +1,51 @@
+{
+  "_id": "37ba06f2d49fc878",
+  "_key": "!items!37ba06f2d49fc878",
+  "name": "La garra de los Ogdru",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "22c59b9e3996c97b",
+  "sort": 24000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Los Ogdru son deidades del caos confinadas en el espacio profundo. Con este CONJURO, canalizas su poder para hacer aparecer tentáculos con forma de árbol a partir del agua o la roca. Los tentáculos son incontables y voraces, y apenas puedes controlarlos. Trátalos como un TENTÁCULO gigante por cada GRADO DE PODER (ver pág. 142).",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 3,
+    "duration": "1 tentáculo/grado de poder",
+    "target": "Aparecen aleatoriamente",
+    "flavorText": "Solo los necios y los locos tratan con los Ogdru. Su amorfa maldad trasciende las mentes mortales, y solo ansían el caos y la aniquilación de todo ser vivo."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 345"
+    }
+  }
+}

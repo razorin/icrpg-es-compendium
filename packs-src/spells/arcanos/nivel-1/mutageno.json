@@ -1,0 +1,51 @@
+{
+  "_id": "7b78c8789a80bffc",
+  "_key": "!items!7b78c8789a80bffc",
+  "name": "Mutágeno",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "b39f0c627e2f630c",
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Crea una POCIÓN poderosa que amplifica las capacidades innatas de una criatura. Cuando se consume, este elixir toma todos los puntos de bonificación de las CARACTERÍSTICAS y los combina en 1 SOLA CARACTERÍSTICA a elección del lanzador. La naturaleza innata del objetivo se intensifica, todas las demás CARACTERÍSTICAS caen a +0. Esto va acompañado de deformidades físicas. La POCIÓN es muy inestable y se echará a perder después de 1 RONDA si no se usa.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 1,
+    "duration": "2 rondas/grado de poder",
+    "target": "Consumible, uno solo",
+    "flavorText": "Gunder siempre fue fuerte, pero el mutágeno lo convirtió en una bestia descomunal, torpe y lenta como una roca de montaña, verde y tosca, llegando siempre tarde al desayuno."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 339"
+    }
+  }
+}

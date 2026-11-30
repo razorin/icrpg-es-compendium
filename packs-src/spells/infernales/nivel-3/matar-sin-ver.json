@@ -1,0 +1,51 @@
+{
+  "_id": "bb307219ec81bab2",
+  "_key": "!items!bb307219ec81bab2",
+  "name": "Matar sin ver",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "c651933891aa48e3",
+  "sort": 85000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Concentras tu voluntad en una criatura a la que hayas tocado y susurras su nombre. La criatura caerá a 0 PG en 1d4 RONDAS, sin importar dónde se encuentre. Elimina 1 CORAZÓN por cada GRADO DE PODER.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 3,
+    "duration": "1 corazón/grado de poder",
+    "target": "Una criatura conocida (que se haya tocado previamente)",
+    "flavorText": "El asesino más retorcido es aquel que se recluye en su santuario, a cien leguas de distancia, estrechando el corazón de su víctima con su mano mágica."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 366"
+    }
+  }
+}

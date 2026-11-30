@@ -1,0 +1,85 @@
+{
+  "_id": "2d317e35d28fb35d",
+  "_key": "!actors!2d317e35d28fb35d",
+  "name": "Vengador",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/vengador.webp",
+  "system": {
+    "description": "Los vengadores son prisioneros de su propósito. Son invocados, traídos a la existencia solo para cumplir alguna tarea solemne, una promesa o para obedecer a un poderoso mago. Se disipan cuando completan su cometido.",
+    "attributes": {
+      "all": 5,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 8,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 5,
+      "max": 50,
+      "damage": 0,
+      "value": 50
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Ejecutar",
+        "description": "Su hacha atraviesa objetos, paredes o criaturas en CONTACTO. Las criaturas u objetos impactados ven reducidos a 0 sus PG."
+      },
+      {
+        "name": "Retener",
+        "description": "El vengador agarra a su enemigo y regresa a su lugar de origen. Superar una tirada DIFÍCIL de FUE es la única escapatoria."
+      },
+      {
+        "name": "Hojas de prisma",
+        "description": "Todas las criaturas a alcance LEJOS deben tirar DES para evadir el ataque; si no, reciben daño SUPREMO."
+      },
+      {
+        "name": "Piedra de niebla",
+        "description": "La MAGIA le inflige la mitad de daño."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Vengador",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/vengador.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 121",
+      "statsRaw": "+5 CARACTERÍSTICAS, +8 ESFUERZO DE ARMA",
+      "heartsRaw": "♥ ♥ ♥ ♥ ♥"
+    }
+  }
+}

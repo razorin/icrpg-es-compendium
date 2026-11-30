@@ -1,0 +1,342 @@
+{
+  "_id": "6be1af87be7cf49e",
+  "_key": "!tables!6be1af87be7cf49e",
+  "name": "Orígenes de los héroes de Alfheim",
+  "img": "icons/svg/cowled.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "033f43cb9181bc2d",
+      "_key": "!tables.results!6be1af87be7cf49e.033f43cb9181bc2d",
+      "type": "text",
+      "name": "",
+      "description": "Una variopinta banda de alegres aventureros confundidos de repente con auténticos héroes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6f5032edd67b1aff",
+      "_key": "!tables.results!6be1af87be7cf49e.6f5032edd67b1aff",
+      "type": "text",
+      "name": "",
+      "description": "Cazadores de dragones unidos por un juramento sagrado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6d4ecf51aa318f1e",
+      "_key": "!tables.results!6be1af87be7cf49e.6d4ecf51aa318f1e",
+      "type": "text",
+      "name": "",
+      "description": "Desafortunados cautivos de una mente maestra invisible, sumidos en una lucha por la supervivencia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d885854f2faa20f0",
+      "_key": "!tables.results!6be1af87be7cf49e.d885854f2faa20f0",
+      "type": "text",
+      "name": "",
+      "description": "Un escuadrón de élite de los Caballeros del Hierro, encargado de sellar el inframundo para siempre.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "033a4fad54ced227",
+      "_key": "!tables.results!6be1af87be7cf49e.033a4fad54ced227",
+      "type": "text",
+      "name": "",
+      "description": "Héroes inmortales desterrados de Corazón de Hierro, destinados a luchar contra el Imperio Serpiente.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "675b334d8182e767",
+      "_key": "!tables.results!6be1af87be7cf49e.675b334d8182e767",
+      "type": "text",
+      "name": "",
+      "description": "Gente anónima de buena voluntad que se propone aliviar la triste existencia de los más necesitados.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fff444154fc15852",
+      "_key": "!tables.results!6be1af87be7cf49e.fff444154fc15852",
+      "type": "text",
+      "name": "",
+      "description": "Agricultores y pastores de cabras, los últimos supervivientes para vengar a su pueblo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9ac58497589253fe",
+      "_key": "!tables.results!6be1af87be7cf49e.9ac58497589253fe",
+      "type": "text",
+      "name": "",
+      "description": "La tripulación de un barco pirata de velas negras, lista para saquear y recorrer el mundo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f8d2ba906f55c4b7",
+      "_key": "!tables.results!6be1af87be7cf49e.f8d2ba906f55c4b7",
+      "type": "text",
+      "name": "",
+      "description": "Un grupo de hombres hongo (micónidos) preparados para el combate, enviados a la superficie en busca de aliados antes de que su reino sea destruido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "36fa9f65f73973b5",
+      "_key": "!tables.results!6be1af87be7cf49e.36fa9f65f73973b5",
+      "type": "text",
+      "name": "",
+      "description": "Desconocidos reunidos por una brillante, misteriosa y poderosa marca de nacimiento rúnica.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "772433b0acaa8a66",
+      "_key": "!tables.results!6be1af87be7cf49e.772433b0acaa8a66",
+      "type": "text",
+      "name": "",
+      "description": "Aprendices de mago arrancados de sus estudios por un cataclismo cósmico.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cde49924a75534b1",
+      "_key": "!tables.results!6be1af87be7cf49e.cde49924a75534b1",
+      "type": "text",
+      "name": "",
+      "description": "Una banda de sanguinarios asaltantes y saqueadores que exigen su parte del mundo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "520edcfc58ae582d",
+      "_key": "!tables.results!6be1af87be7cf49e.520edcfc58ae582d",
+      "type": "text",
+      "name": "",
+      "description": "Jóvenes que, cumplida la mayoría de edad, son enviados a tierras salvajes para demostrar su fuerza.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "147af1efc4980667",
+      "_key": "!tables.results!6be1af87be7cf49e.147af1efc4980667",
+      "type": "text",
+      "name": "",
+      "description": "Todo lo que queda de un ejército condenado en una tierra hostil, que solo quiere volver a casa.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d6b294eeb6f177ad",
+      "_key": "!tables.results!6be1af87be7cf49e.d6b294eeb6f177ad",
+      "type": "text",
+      "name": "",
+      "description": "Combatientes exhaustos y olvidados, apostados en una frontera remota.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "573aaafd2190273c",
+      "_key": "!tables.results!6be1af87be7cf49e.573aaafd2190273c",
+      "type": "text",
+      "name": "",
+      "description": "Los más grandes cazadores de trofeos en Alfheim, reunidos para la mayor cacería de sus vidas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4ad62715d41ca625",
+      "_key": "!tables.results!6be1af87be7cf49e.4ad62715d41ca625",
+      "type": "text",
+      "name": "",
+      "description": "Un grupo de viajeros gerblins, que recorre el mundo en busca de emociones y gloria.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a336fb6216ef22fe",
+      "_key": "!tables.results!6be1af87be7cf49e.a336fb6216ef22fe",
+      "type": "text",
+      "name": "",
+      "description": "Los últimos del sacerdocio de Rel, que buscan un lugar para su fortaleza-monasterio.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6fdc7c8c6f86d761",
+      "_key": "!tables.results!6be1af87be7cf49e.6fdc7c8c6f86d761",
+      "type": "text",
+      "name": "",
+      "description": "Viajeros dimensionales de los anillos exteriores, buscando el multiverso para Milo Bajofondo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3a8c54bdd56c754a",
+      "_key": "!tables.results!6be1af87be7cf49e.3a8c54bdd56c754a",
+      "type": "text",
+      "name": "",
+      "description": "Una familia de mutantes marcados por los dragones, que huyen del odio de todo el mundo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "17baa0d3fe38c96d",
+  "sort": 7000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 375"
+    }
+  }
+}

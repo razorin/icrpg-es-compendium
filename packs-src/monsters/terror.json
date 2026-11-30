@@ -1,0 +1,85 @@
+{
+  "_id": "c3be204eaa7590cd",
+  "_key": "!actors!c3be204eaa7590cd",
+  "name": "Terror",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/terror.webp",
+  "system": {
+    "description": "Una raza de abominaciones de carne pétrea que merodean en el vacío de lunas desoladas. Están hechas de roca ígnea-helada, y sienten un hambre voraz por la energía térmica de los seres vivos. Los atraen, especialmente, el fuego y las máquinas que desprenden calor.",
+    "attributes": {
+      "all": 0,
+      "strength": 2,
+      "dexterity": 2,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 4,
+      "max": 40,
+      "damage": 0,
+      "value": 40
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Diente de piedra",
+        "description": "ARMA, mordisco."
+      },
+      {
+        "name": "Nube de espinas",
+        "description": "Las placas pétreas de su lomo obedecen a un campo de biogravedad. Todos los enemigos a alcance LEJOS deben superar una PRUEBA de DES o son despedazados con daño SUPREMO."
+      },
+      {
+        "name": "Devorar máquinas",
+        "description": "La bestia se siente atraída por máquinas pequeñas y «comestibles». En un ataque con éxito, devora una pieza de BOTÍN mecánico."
+      },
+      {
+        "name": "Radiación",
+        "description": "Cualquier criatura a alcance CERCA debe superar una tirada de CON en su TURNO, o absorber 1d12 de daño por radiación."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Terror",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/terror.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 142",
+      "statsRaw": "+2 FUE, +2 DES",
+      "heartsRaw": "♥ ♥ ♥ ♥"
+    }
+  }
+}

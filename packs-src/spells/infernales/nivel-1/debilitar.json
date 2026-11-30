@@ -1,0 +1,51 @@
+{
+  "_id": "90d3ce16887be6a0",
+  "_key": "!items!90d3ce16887be6a0",
+  "name": "Debilitar",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "9c1a14de46d28450",
+  "sort": 68000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Extraes la sangre de una criatura, siempre y cuando TENGA sangre, debilitándola terriblemente. Elimina 1 punto de CARACTERÍSTICA de tu víctima por GRADO DE PODER. Estos puntos se pueden curar por cualquier método normal de curación, sustituyendo la curación de PG por una curación de puntos de CARACTERÍSTICA.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 1,
+    "duration": "Permanente hasta curación",
+    "target": "Uno LEJOS",
+    "flavorText": "Es cruel reducir a tus enemigos a simples cáscaras, en lugar de acabar con ellos."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 359"
+    }
+  }
+}

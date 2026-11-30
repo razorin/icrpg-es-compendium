@@ -1,0 +1,85 @@
+{
+  "_id": "12a8b82a91763c70",
+  "_key": "!actors!12a8b82a91763c70",
+  "name": "Mole fásica",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/mole-fasica.webp",
+  "system": {
+    "description": "Materializándose a partir de una especie de limo astral, las moles fásicas se alimentan de cualquier materia viva. Su comportamiento está motivado más por esa hambre que por la voluntad de magos o amos.",
+    "attributes": {
+      "all": 6,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 3,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 3,
+      "max": 30,
+      "damage": 0,
+      "value": 30
+    },
+    "extraAction": "2 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Perforación de fase",
+        "description": "La mole se mueve a través del objetivo mientras se desvanece momentáneamente. Esto inflige MAGIA y golpea a la víctima lanzándola hacia atrás a alcance CERCA."
+      },
+      {
+        "name": "Mordisco (material)",
+        "description": "En forma sólida, este ataque SUPREMO se realiza desde detrás de un objetivo."
+      },
+      {
+        "name": "Mordisco (en fase)",
+        "description": "En estado de fase, este ataque de mordisco drena las CARACTERÍSTICAS del objetivo. Con cada éxito, drena 1 punto de una CARACTERÍSTICA aleatoria."
+      },
+      {
+        "name": "Rayo prisma",
+        "description": "Una mareante gama de colores. Incrementa el OBJETIVO fijado en 1d4 hasta su muerte."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Mole fásica",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/mole-fasica.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 136",
+      "statsRaw": "+6 CARACTERÍSTICAS, +3 ESFUERZO, 2 ACCIONES/TURNO",
+      "heartsRaw": "♥ ♥ ♥"
+    }
+  }
+}

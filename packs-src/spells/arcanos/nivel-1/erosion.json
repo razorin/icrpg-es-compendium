@@ -1,0 +1,51 @@
+{
+  "_id": "be7262a878716d9d",
+  "_key": "!items!be7262a878716d9d",
+  "name": "Erosión",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "b39f0c627e2f630c",
+  "sort": 13000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Hace avanzar rápidamente el estado temporal de un objeto, acelerando los efectos del desgaste, la podredumbre, el óxido o la descomposición. Envejece una cosa 25 años por cada GRADO DE PODER.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 1,
+    "duration": "Permanente",
+    "target": "Un solo objeto, CERCA, de menos de 25 kg",
+    "flavorText": "Los magos del tiempo hacen las cosas más extrañas. Una vez vi a uno convertir una mesa en serrín, envejeciéndola un siglo en cuestión de segundos."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 341"
+    }
+  }
+}

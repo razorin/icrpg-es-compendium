@@ -1,0 +1,85 @@
+{
+  "_id": "4054dbf525a92433",
+  "_key": "!actors!4054dbf525a92433",
+  "name": "Horror ciego",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/horror-ciego.webp",
+  "system": {
+    "description": "Son de naturaleza demoníaca. Canalizan una especie de energía de fuego y cazan guiados por el olor y el sonido. Son siervos de amos diabólicos y devoran a quienes derrotan. Merodean por las fosas.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 5,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 2,
+      "max": 20,
+      "damage": 0,
+      "value": 20
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Cola CON púas",
+        "description": "ARMA, tira con DES para atacar, ignora armadura (tira contra el OBJETIVO en lugar de sobre la DEFENSA)."
+      },
+      {
+        "name": "Rayo de fuego",
+        "description": "MAGIA, ataque que quema a un objetivo a alcance LEJOS. Además del daño habitual, recibe 1d4 de daño por quemaduras en el próximo TURNO."
+      },
+      {
+        "name": "Curar CON llamas, conjuro de SAB",
+        "description": "El horror se cura a sí mismo con MAGIA."
+      },
+      {
+        "name": "Acumular poder",
+        "description": "Puede usar una acción para acumular su poder, duplicando cualquier ESFUERZO realizado en su próximo TURNO."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Horror ciego",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/horror-ciego.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 123",
+      "statsRaw": "+5 DES",
+      "heartsRaw": "♥ ♥"
+    }
+  }
+}

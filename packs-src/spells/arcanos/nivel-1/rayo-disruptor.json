@@ -1,0 +1,51 @@
+{
+  "_id": "5adbc5be3c7cce26",
+  "_key": "!items!5adbc5be3c7cce26",
+  "name": "Rayo disruptor",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "b39f0c627e2f630c",
+  "sort": 5000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Proclama «DIENDE MORTIFERUM» y un rayo de luz surgirá de tu mano, alterando el campo cósmico alrededor de tu víctima. Para ese objetivo, el ATAQUE y el MOVIMIENTO quedan anulados por completo hasta que finalice el CONJURO.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 1,
+    "duration": "1 ronda/grado de poder",
+    "target": "Uno LEJOS",
+    "flavorText": "Pocas cosas son más exasperantes que verse retenido como un niño en una prisión invisible, incapaz de desatar la ira o la destrucción."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 339"
+    }
+  }
+}

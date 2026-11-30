@@ -1,0 +1,51 @@
+{
+  "_id": "9e3faaa233508689",
+  "_key": "!items!9e3faaa233508689",
+  "name": "Forja",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "46aba57faf928217",
+  "sort": 94000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Utilizas la magia para forjar armas y objetos de metal sin yunque ni martillo. Simplemente creas la herramienta a partir de un lingote de metal refinado de cualquier tipo o calidad. El objeto concede +1 a cualquier CARACTERÍSTICA por cada GRADO DE PODER. Por cada +1 otorgado al objeto o arma, el lanzador debe esperar ese mismo número de días para que sus manos se enfríen.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 4,
+    "duration": "Permanente, el arma creada no puede destruirse",
+    "target": "Lingote de metal",
+    "flavorText": "Olfan era famoso por forjar «hojas de la muerte» para sus guerreros: espadas con la capacidad de matar a un enemigo de un solo tajo."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 369"
+    }
+  }
+}

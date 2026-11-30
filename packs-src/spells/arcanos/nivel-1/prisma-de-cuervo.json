@@ -1,0 +1,51 @@
+{
+  "_id": "e831c7b78cba7d79",
+  "_key": "!items!e831c7b78cba7d79",
+  "name": "Prisma de cuervo",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "b39f0c627e2f630c",
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Convocas un cuervo que está ligado a tu alma. Vuela LEJOS y puede entrar y salir del Plano Astral en volutas de humo. Tiene 1 CORAZÓN y solo desaparece si muere. Trata la posición del cuervo como si fuera la tuya al calcular el alcance de tus CONJUROS.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 1,
+    "duration": "Permanente, hasta la muerte",
+    "target": "Uno mismo",
+    "flavorText": "El cuervo se forma a partir de la sombra de su invocador y no proyecta una sombra propia, salvo la oscuridad de su mirada sobrenatural."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 340"
+    }
+  }
+}

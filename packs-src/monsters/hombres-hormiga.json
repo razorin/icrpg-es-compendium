@@ -1,0 +1,81 @@
+{
+  "_id": "7887c6757784c4e6",
+  "_key": "!actors!7887c6757784c4e6",
+  "name": "Hombres hormiga",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/hombres-hormiga.webp",
+  "system": {
+    "description": "Se encuentran en cualquier lugar donde la tierra esté hueca. Viven para proteger a su reina, hay una por cada 1.500 km2. Trabajan en equipo en grandes grupos. Su principal fuente de alimento son los hongos, que cultivan en túneles profundos.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 2,
+    "health": {
+      "hearts": 1,
+      "max": 10,
+      "damage": 0,
+      "value": 10
+    },
+    "extraAction": "2 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Tajo",
+        "description": "Ataque con espada. Los hombres hormiga rara vez usan armas a distancia."
+      },
+      {
+        "name": "Mordisco desmembrador",
+        "description": "ARMA. Si inflige más de 6 de daño, el objetivo pierde una extremidad."
+      },
+      {
+        "name": "Niebla ácida",
+        "description": "Emana niebla corrosiva de los pequeños poros de su exoesqueleto. Cualquier enemigo a alcance CERCA tira CON para evitar sufrir daño de ARMA y perder una pieza de EQUIPO."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Hombres hormiga",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/hombres-hormiga.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 121",
+      "statsRaw": "+2 TODAS LAS TIRADAS, 2 ACCIONES/TURNO",
+      "heartsRaw": "♥"
+    }
+  }
+}

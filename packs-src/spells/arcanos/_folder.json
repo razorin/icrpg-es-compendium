@@ -1,0 +1,12 @@
+{
+  "_id": "c0074099d0a840ad",
+  "_key": "!folders!c0074099d0a840ad",
+  "name": "Arcanos",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 100000,
+  "color": "#2b4c7e",
+  "description": "Conjuros de tipo arcano clasificados por nivel de poder.",
+  "flags": {}
+}

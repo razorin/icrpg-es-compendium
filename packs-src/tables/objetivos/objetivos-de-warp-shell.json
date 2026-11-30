@@ -1,0 +1,342 @@
+{
+  "_id": "83adfe0afb4e1b37",
+  "_key": "!tables!83adfe0afb4e1b37",
+  "name": "Objetivos de Warp Shell",
+  "img": "icons/svg/target.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "a6230830b0ba11ec",
+      "_key": "!tables.results!83adfe0afb4e1b37.a6230830b0ba11ec",
+      "type": "text",
+      "name": "",
+      "description": "Detener, desmantelar y desguazar un crucero de clase sable del Imperium.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "03147ee28fd78e5a",
+      "_key": "!tables.results!83adfe0afb4e1b37.03147ee28fd78e5a",
+      "type": "text",
+      "name": "",
+      "description": "Sobrevivir a un aterrizaje forzoso en un fragmento del planeta Xill.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4ae0b56092eb8859",
+      "_key": "!tables.results!83adfe0afb4e1b37.4ae0b56092eb8859",
+      "type": "text",
+      "name": "",
+      "description": "Reparar una central eléctrica dañada en la frontera de Psyker.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dc5141571cb49508",
+      "_key": "!tables.results!83adfe0afb4e1b37.dc5141571cb49508",
+      "type": "text",
+      "name": "",
+      "description": "Poner en marcha terraformadores masivos en un remoto mundo primordial, antes de su desintegración.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e9ffff24994e7370",
+      "_key": "!tables.results!83adfe0afb4e1b37.e9ffff24994e7370",
+      "type": "text",
+      "name": "",
+      "description": "¡Lagartos! Hallar una manera de detener una flota invasora reptiliana antes de que cobre más fuerza.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "601e194b29763255",
+      "_key": "!tables.results!83adfe0afb4e1b37.601e194b29763255",
+      "type": "text",
+      "name": "",
+      "description": "Recuperar los planos de un arma de destrucción masiva de los Psyker, que utiliza el control mental.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5714da592ebe1fd2",
+      "_key": "!tables.results!83adfe0afb4e1b37.5714da592ebe1fd2",
+      "type": "text",
+      "name": "",
+      "description": "Explorar un sector sin cartografiar del espacio en busca de pistas para detener al Devorador.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6bce3d82644faff5",
+      "_key": "!tables.results!83adfe0afb4e1b37.6bce3d82644faff5",
+      "type": "text",
+      "name": "",
+      "description": "Localizar y devolver un carguero zurin desaparecido, que transporta un hipermotor experimental.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fda8b4cfc0f4e237",
+      "_key": "!tables.results!83adfe0afb4e1b37.fda8b4cfc0f4e237",
+      "type": "text",
+      "name": "",
+      "description": "Eliminar a Hal Dagger y su banda de fanáticos, antes de que asesinen a la hija del emperador Yrin.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c8d3265250509b9f",
+      "_key": "!tables.results!83adfe0afb4e1b37.c8d3265250509b9f",
+      "type": "text",
+      "name": "",
+      "description": "Encontrar una forma de salir de un planeta primitivo y aislado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fd6a0a7705c6b7fc",
+      "_key": "!tables.results!83adfe0afb4e1b37.fd6a0a7705c6b7fc",
+      "type": "text",
+      "name": "",
+      "description": "Contactar con el fragmento de cristal YOG más grande jamás encontrado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "88118d8e35491980",
+      "_key": "!tables.results!83adfe0afb4e1b37.88118d8e35491980",
+      "type": "text",
+      "name": "",
+      "description": "Matar a una descomunal bestia-insecto y reclamar derechos de explotación sobre el cadáver.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7bb25936b10d6712",
+      "_key": "!tables.results!83adfe0afb4e1b37.7bb25936b10d6712",
+      "type": "text",
+      "name": "",
+      "description": "Rastrear una misteriosa transmisión que afirma que el Imperium está reuniendo todas sus fuerzas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ff7ef253737a7d94",
+      "_key": "!tables.results!83adfe0afb4e1b37.ff7ef253737a7d94",
+      "type": "text",
+      "name": "",
+      "description": "Cumplir un lucrativo contrato para capturar al pirata xill Skall Grick... vivo o muerto.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fdd81bb83d90a431",
+      "_key": "!tables.results!83adfe0afb4e1b37.fdd81bb83d90a431",
+      "type": "text",
+      "name": "",
+      "description": "Transportar un conjunto de cápsulas de hipersueño ocupadas a un destino clasificado, SIN despertar a sus ocupantes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "be82ac2c7d2c6fac",
+      "_key": "!tables.results!83adfe0afb4e1b37.be82ac2c7d2c6fac",
+      "type": "text",
+      "name": "",
+      "description": "Recopilar datos científicos en una estrella, remota e incomunicada, que está implosionando.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "25eaf108e52b48a4",
+      "_key": "!tables.results!83adfe0afb4e1b37.25eaf108e52b48a4",
+      "type": "text",
+      "name": "",
+      "description": "Viajar en el tiempo para encontrar pistas sobre el origen del Devorador.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6467db7b2eeca548",
+      "_key": "!tables.results!83adfe0afb4e1b37.6467db7b2eeca548",
+      "type": "text",
+      "name": "",
+      "description": "Emprender una arriesgada operación de extracción para recuperar una gota de materia oscura de una estrella muerta.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4ac0dcac2760a920",
+      "_key": "!tables.results!83adfe0afb4e1b37.4ac0dcac2760a920",
+      "type": "text",
+      "name": "",
+      "description": "Encontrar a Waylan Diggs antes de que lo haga el Imperium.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9d85ce4b5e0ba000",
+      "_key": "!tables.results!83adfe0afb4e1b37.9d85ce4b5e0ba000",
+      "type": "text",
+      "name": "",
+      "description": "Planear el atraco más audaz en siglos: robar el sello imperial del mismísimo emperador.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "8c26b5a1a9996d6b",
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 374"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "04f867e39e47136c",
+  "_key": "!items!04f867e39e47136c",
+  "name": "Mente de metal",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "b4ce01b6041a2603",
+  "sort": 57000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Blinda tu conciencia, o la de un aliado, con resistencia psíquica. Con esta protección activa, haz una tirada FÁCIL de INT cada vez que se use magia ARCANA o efectos de miedo en tu contra. Si tienes éxito, ignoras ese efecto.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 3,
+    "duration": "1d4 rondas/grado de poder",
+    "target": "Uno mismo o uno que se pueda tocar",
+    "flavorText": "Si ya es bastante aterrador entrar en la mente de otro, ser expulsado de ahí es aún más terrible."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 355"
+    }
+  }
+}

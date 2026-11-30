@@ -1,0 +1,51 @@
+{
+  "_id": "802194607f6a686b",
+  "_key": "!items!802194607f6a686b",
+  "name": "Fase",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "b39f0c627e2f630c",
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Tu forma física se vuelve brevemente astral. Eres invisible, silencioso y atraviesas objetos materiales. Solo los ataques MÁGICOS pueden hacerte daño. Si estás dentro de un objeto cuando termina este CONJURO, eres expulsado y recibes daño SUPREMO.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 1,
+    "duration": "1 ronda/grado de poder",
+    "target": "Uno mismo",
+    "flavorText": "Un mago debe tener mucho cuidado mientras camina por el Plano Astral, aunque sea una fracción de segundo. A menudo, uno no camina solo en ese desconcertante lugar."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 340"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "1eeb5a3cf2825f65",
+  "_key": "!items!1eeb5a3cf2825f65",
+  "name": "Distorsión temporal",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "1ac8d5c95f07a5e4",
+  "sort": 31000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Con pura voluntad y magia antigua, puedes distorsionar el tiempo mismo. Altera 1 RONDA de tiempo por GRADO DE PODER. Esta RONDA puede rebobinarse, omitirse o pausarse. Los efectos de este tipo de CONJURO pueden ser difíciles de predecir, e incluso provocar paradojas temporales.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 4,
+    "duration": "Altera 1 ronda de tiempo/grado de poder",
+    "target": "El tejido del tiempo",
+    "flavorText": "Hay que percibir el tiempo como una serie de líneas paralelas, no como bucles o nudos."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 347"
+    }
+  }
+}

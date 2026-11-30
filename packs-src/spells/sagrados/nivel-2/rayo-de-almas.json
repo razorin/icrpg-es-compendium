@@ -1,0 +1,51 @@
+{
+  "_id": "9f258a861f91faae",
+  "_key": "!items!9f258a861f91faae",
+  "name": "Rayo de almas",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "e101b84e881966bc",
+  "sort": 52000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Reúne almas inmortales en un rayo de energía de increíble poder. El rayo estalla mientras gritas los nombres de las almas que has salvado o ayudado a ascender a lo largo de tu vida como usuario de magia SAGRADA. Por cada punto de MAESTRÍA, tanto en tu contador de MAESTRÍA de PERSONAJE como en tu contador de MAESTRÍA DE LANZAMIENTO DE CONJUROS, reduce a 1 enemigo a 0 PG. El efecto destructivo se desplaza en línea recta al lanzarse, y no puede dañar a los aliados.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 2,
+    "duration": "Instantáneo",
+    "target": "Uno LEJOS (en línea recta)/cada punto de maestría de personaje o conjuro",
+    "flavorText": "No hay mayor furia que la de un alma exhalando su último grito antes del descanso eterno. El mago que puede aprovechar este poder se encuentra atrapado entre el papel de salvador y el de destructor."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 353"
+    }
+  }
+}

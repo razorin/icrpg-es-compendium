@@ -1,0 +1,51 @@
+{
+  "_id": "4955d3a4bb9c6edd",
+  "_key": "!items!4955d3a4bb9c6edd",
+  "name": "Obertura de Olfan",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "5b81f12190d2bec5",
+  "sort": 21000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Tira una sola vez para lanzar el CONJURO; después, entona una canción folk enana tarareando, silbando, tocando un instrumento o cantando. Siempre y cuando continúes haciéndolo, ignora 1d8 de daño por GRADO DE PODER en cada RONDA. Si hablas o lanzas otro CONJURO, el efecto termina.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 2,
+    "duration": "Concentración (canto)",
+    "target": "Uno mismo",
+    "flavorText": "Olfan caminó a través de las llamas del infierno silbando su melodía... El fuego no podía quebrantarlo."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 344"
+    }
+  }
+}

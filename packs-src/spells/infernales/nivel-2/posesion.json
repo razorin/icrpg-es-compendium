@@ -1,0 +1,51 @@
+{
+  "_id": "ebad6eb9ba26d6c1",
+  "_key": "!items!ebad6eb9ba26d6c1",
+  "name": "Posesión",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "51367b1a40f30fb2",
+  "sort": 80000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Invocas un espíritu demoníaco menor, incorpóreo, para que se adentre en lo más profundo de la mente de tu víctima. Este cruel CONJURO no debe usarse a la ligera, ya que puede resultar imposible o fatal expulsar al demonio a través del EXORCISMO. Los intentos de purificarlo deben ser de un GRADO DE PODER igual o mayor. Los efectos de la posesión varían demasiado como para enumerarlos aquí.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 2,
+    "duration": "Permanente (hasta que se exorcice)",
+    "target": "Uno CERCA",
+    "flavorText": "Nuestro ritual sagrado fracasó, ella escupió sangre y rompió sus ataduras. Aquella noche liberamos algo realmente terrible sobre el mundo."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 364"
+    }
+  }
+}

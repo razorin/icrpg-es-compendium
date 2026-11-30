@@ -1,0 +1,342 @@
+{
+  "_id": "81517417e44481e1",
+  "_key": "!tables!81517417e44481e1",
+  "name": "Orígenes de los héroes de Warp Shell",
+  "img": "icons/svg/cowled.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "771e84cb8e3432bc",
+      "_key": "!tables.results!81517417e44481e1.771e84cb8e3432bc",
+      "type": "text",
+      "name": "",
+      "description": "Una banda de mercenarios curtidos y sin dinero que busca trabajo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d49efe603438a030",
+      "_key": "!tables.results!81517417e44481e1.d49efe603438a030",
+      "type": "text",
+      "name": "",
+      "description": "Elegidos xevos, vinculados ceremoniosamente a un CAPARAZÓN CÓSMICO, saltan al hiperespacio para adentrarse en lo desconocido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c9e6cf524c0cbd20",
+      "_key": "!tables.results!81517417e44481e1.c9e6cf524c0cbd20",
+      "type": "text",
+      "name": "",
+      "description": "Un maestro zurin y su séquito de aspirantes y buenos amigos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "31cafbdeca86cfaa",
+      "_key": "!tables.results!81517417e44481e1.31cafbdeca86cfaa",
+      "type": "text",
+      "name": "",
+      "description": "Una expedición de investigación científica de élite y su escolta de seguridad, un tanto psicópatas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4673d995a8def3ef",
+      "_key": "!tables.results!81517417e44481e1.4673d995a8def3ef",
+      "type": "text",
+      "name": "",
+      "description": "Chatarreros fugitivos que rastrean las rutas espaciales en busca de restos de gran valor.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c679763e98ebea23",
+      "_key": "!tables.results!81517417e44481e1.c679763e98ebea23",
+      "type": "text",
+      "name": "",
+      "description": "Un grupo de desertores de Xill y los rebeldes que los ocultan.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a2a7e64619edfc9f",
+      "_key": "!tables.results!81517417e44481e1.a2a7e64619edfc9f",
+      "type": "text",
+      "name": "",
+      "description": "Una unidad de comando militar de élite, curtida en mil batallas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0c86e0fec262a68f",
+      "_key": "!tables.results!81517417e44481e1.0c86e0fec262a68f",
+      "type": "text",
+      "name": "",
+      "description": "Una familia de viajeros espaciales, perdida y sin rumbo por un mal funcionamiento del hipermotor.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "80bcd2860b7bae68",
+      "_key": "!tables.results!81517417e44481e1.80bcd2860b7bae68",
+      "type": "text",
+      "name": "",
+      "description": "Supersoldados clon en busca de su misterioso origen.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "95f5039e19e49ef4",
+      "_key": "!tables.results!81517417e44481e1.95f5039e19e49ef4",
+      "type": "text",
+      "name": "",
+      "description": "Esclavos capturados por los reptiloides planean una intrépida fuga.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "89bfb378df1ad6b5",
+      "_key": "!tables.results!81517417e44481e1.89bfb378df1ad6b5",
+      "type": "text",
+      "name": "",
+      "description": "Soldadesca rebelde dispuesta a infiltrarse y destruir lo que queda del Imperium.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cd82896ca736c6d6",
+      "_key": "!tables.results!81517417e44481e1.cd82896ca736c6d6",
+      "type": "text",
+      "name": "",
+      "description": "Un extraño grupo de individuos atraídos por el zumbido cristalino de los fragmentos de YOG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0436c9a42e827082",
+      "_key": "!tables.results!81517417e44481e1.0436c9a42e827082",
+      "type": "text",
+      "name": "",
+      "description": "Pasajeros del hipersueño desorientados tras despertarse por un fallo masivo de la nave.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b141d34b6eeb801a",
+      "_key": "!tables.results!81517417e44481e1.b141d34b6eeb801a",
+      "type": "text",
+      "name": "",
+      "description": "Guerreros ancestrales y primitivos preservados para algún plan maquiavélico, ahora despiertos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "22c3292634077686",
+      "_key": "!tables.results!81517417e44481e1.22c3292634077686",
+      "type": "text",
+      "name": "",
+      "description": "Un grupo de supervivientes de un futuro condenado, que han regresado para deshacer su destino.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b08d4cdb489f457e",
+      "_key": "!tables.results!81517417e44481e1.b08d4cdb489f457e",
+      "type": "text",
+      "name": "",
+      "description": "Seres mecánicos unidos en la búsqueda de su creador.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1a9d453f163d1d92",
+      "_key": "!tables.results!81517417e44481e1.1a9d453f163d1d92",
+      "type": "text",
+      "name": "",
+      "description": "Ingenieros genéticos psíquicos exploran el cosmos en busca de nuevas especies que modificar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "205ba2cc01a75992",
+      "_key": "!tables.results!81517417e44481e1.205ba2cc01a75992",
+      "type": "text",
+      "name": "",
+      "description": "Tropas del terror del Imperium con órdenes de diezmar los sistemas libres.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3ebd23e9bf80337f",
+      "_key": "!tables.results!81517417e44481e1.3ebd23e9bf80337f",
+      "type": "text",
+      "name": "",
+      "description": "Un enclave de monjes zurin, enviados en misión de paz a una galaxia devastada por la guerra.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "476c01a4e59fe408",
+      "_key": "!tables.results!81517417e44481e1.476c01a4e59fe408",
+      "type": "text",
+      "name": "",
+      "description": "La tripulación del último CAPARAZÓN CÓSMICO conocido que aún surca el espacio, buscando desesperadamente respuestas para detener al Devorador.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "17baa0d3fe38c96d",
+  "sort": 8000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 375"
+    }
+  }
+}

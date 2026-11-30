@@ -1,0 +1,51 @@
+{
+  "_id": "45eabd96841f7822",
+  "_key": "!items!45eabd96841f7822",
+  "name": "Portal",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "1ac8d5c95f07a5e4",
+  "sort": 29000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Abre un portal entre dimensiones o épocas. El PORTAL puede ser utilizado por cualquier persona o cosa sin necesidad de tirada, mientras permanezca abierto. Abre el PORTAL durante 1 RONDA por GRADO DE PODER. El lanzador debe tener un conocimiento detallado del destino, cualquier lugar en el tiempo, en el espacio o en realidades alternativas, pero no necesita «haber estado allí».",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 4,
+    "duration": "1 ronda/grado de poder",
+    "target": "Visible",
+    "flavorText": "Fue el último en cruzar, el portal se cerró de golpe cortando al pobre Harvin en dos partes cauterizadas. Una aquí, la otra en el Plano Astral."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 346"
+    }
+  }
+}

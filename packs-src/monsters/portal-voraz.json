@@ -1,0 +1,85 @@
+{
+  "_id": "938e82c395ca8cdb",
+  "_key": "!actors!938e82c395ca8cdb",
+  "name": "Portal voraz",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/portal-voraz.webp",
+  "system": {
+    "description": "Uno de los seres más extraños y colosales del cosmos. Un portal voraz es un arco o puerta hecho de mármol y duranio que oscurece el cielo. Son tan viejos como las estrellas y traspasan lentamente los mundos a través de nudos de energía. Pueden arrasar mundos enteros durante sus misteriosos viajes.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 10,
+    "health": {
+      "hearts": 10,
+      "max": 100,
+      "damage": 0,
+      "value": 100
+    },
+    "extraAction": "",
+    "extraHealth": "+1 ♥ (11 corazones en total)",
+    "monsterActions": [
+      {
+        "name": "Marcha sin fin",
+        "description": "Este gigante avanza sin cesar, arañando, aplastando o arrasando todo lo que encuentra a su paso. Se mueve a alcance CERCA cada TURNO. Si quedas atrapado debajo de él, te reduce a 0 PG al instante."
+      },
+      {
+        "name": "Devastar",
+        "description": "Todo lo que acabe literalmente debajo del portal voraz queda aniquilado por completo. Ninguna estructura, material o ser vivo puede sobrevivir."
+      },
+      {
+        "name": "Nudo de paso",
+        "description": "Encuentra un nudo de energía de este mundo y viaja a través de él."
+      },
+      {
+        "name": "Regenerar",
+        "description": "Cura todo el daño recibido."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Portal voraz",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/portal-voraz.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 134",
+      "statsRaw": "+10 TODAS LAS TIRADAS",
+      "heartsRaw": "♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥"
+    }
+  }
+}

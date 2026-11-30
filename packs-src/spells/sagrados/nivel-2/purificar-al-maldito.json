@@ -1,0 +1,51 @@
+{
+  "_id": "9c968dc2c5624ba5",
+  "_key": "!items!9c968dc2c5624ba5",
+  "name": "Purificar al maldito",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "e101b84e881966bc",
+  "sort": 48000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Impón las manos sobre la cabeza de los desamparados, malditos, enfermos, envenenados o afligidos. Lanza este CONJURO con una tirada de SAB y elimina hasta 4 de los estados del objetivo al instante.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 2,
+    "duration": "1 estado/grado de poder",
+    "target": "Uno que se pueda tocar",
+    "flavorText": "No hay mejor manera de ganarse los corazones de la gente común que caminar de pueblo en pueblo curando a los enfermos. Nuestro mundo se sostiene por esa bondad desinteresada."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 352"
+    }
+  }
+}

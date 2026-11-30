@@ -1,0 +1,51 @@
+{
+  "_id": "5800ebcf12d4ba04",
+  "_key": "!items!5800ebcf12d4ba04",
+  "name": "Repetir",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "b39f0c627e2f630c",
+  "sort": 4000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Replicas la sustancia misma del tiempo. Elige un evento concreto, como «una flecha impactó en ese orco». Mientras dure el CONJURO, si el evento ocurre dentro del alcance, se repetirá cada TURNO.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 1,
+    "duration": "1d4 turnos/grado de poder",
+    "target": "Un evento visible",
+    "flavorText": "La puerta se cerró de golpe sobre él una, dos, tres veces y otra vez... Al final, deseaba no haber entrado en la taberna La Teja Empapada."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 338"
+    }
+  }
+}

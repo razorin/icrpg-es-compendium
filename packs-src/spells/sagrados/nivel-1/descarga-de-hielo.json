@@ -1,0 +1,51 @@
+{
+  "_id": "8ee14cd7bdb5ea39",
+  "_key": "!items!8ee14cd7bdb5ea39",
+  "name": "Descarga de hielo",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "22ef3660853248eb",
+  "sort": 39000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Lanzas un fulgurante fragmento de hielo por cada GRADO DE PODER. Son como dagas de cristal arrojadizas que afectan a una misma área en cualquier superficie a alcance CERCA. Los fragmentos centellean con energía y explotan en la forma que establezcas, infligiendo daño de MAGIA a TODOS los objetivos a una distancia CERCA de esa ubicación.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 1,
+    "duration": "Instantáneo o detonador (3 rondas máx.)",
+    "target": "Superficie visible, explota en un radio de ALCANCE CERCA",
+    "flavorText": "El rito final de iniciación de los chamanes yrill consiste en enfrentarse a un demonio de hielo. El vencedor se hace con dos cuernos congelados. Uno se entrega como ofrenda al maestro, el otro se quema para convertirlo en polvo mágico."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 349"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "_id": "adcb6ca6e1f29cf6",
+  "_key": "!actors!adcb6ca6e1f29cf6",
+  "name": "Depredador",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/depredador.webp",
+  "system": {
+    "description": "Los depredadores viven solo para servir a su señor, incluso hasta la muerte. Es difícil saber si son bestias o algo sobrenatural... Tales preguntas se dejan a los magos más sombríos.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 1,
+    "health": {
+      "hearts": 2,
+      "max": 20,
+      "damage": 0,
+      "value": 20
+    },
+    "extraAction": "2 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Morder",
+        "description": "Ataque de ARMA."
+      },
+      {
+        "name": "Fase",
+        "description": "Se vuelve inmaterial como acción y sin tirada."
+      },
+      {
+        "name": "Devorador de almas",
+        "description": "La víctima debe superar una tirada de CON o el mordisco le inflige 1 punto de daño permanente en una CARACTERÍSTICA. La CARACTERÍSTICA se elige al azar."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Depredador",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/depredador.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1900000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 129",
+      "statsRaw": "+1 TODAS LAS TIRADAS, 2 ACCIONES/TURNO",
+      "heartsRaw": "♥ ♥"
+    }
+  }
+}

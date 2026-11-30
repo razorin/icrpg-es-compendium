@@ -1,0 +1,51 @@
+{
+  "_id": "8f3a21f91a1a1a27",
+  "_key": "!items!8f3a21f91a1a1a27",
+  "name": "Amor y lujuria",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "e101b84e881966bc",
+  "sort": 50000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Condensa el amor puro en una poción roja resplandeciente. Después de que el sujeto se beba la poción, la primera persona que vea conquistará su corazón por completo hasta la obsesión.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 2,
+    "duration": "1 día/grado de poder",
+    "target": "Uno cualquiera (consumir elixir)",
+    "flavorText": "El amor es una cosa, pero este hombre estaba loco de deseo por la sacerdotisa."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 353"
+    }
+  }
+}

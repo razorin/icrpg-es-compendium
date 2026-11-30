@@ -1,0 +1,51 @@
+{
+  "_id": "011598bb726dd978",
+  "_key": "!items!011598bb726dd978",
+  "name": "Plaga de dudas",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "9c1a14de46d28450",
+  "sort": 71000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Las víctimas de esta maldición son incapaces de diferenciar entre la ilusión y la realidad. Ven sus peores temores en objetos mundanos y terribles deformidades en viejos amigos. Cualquier tirada que realice el objetivo es DIFÍCIL, y cualquier tirada contra el objetivo es FÁCIL.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 1,
+    "duration": "1d4 turnos/grado de poder",
+    "target": "Uno CERCA",
+    "flavorText": "La vieja bruja se deleitaba con la duda, el miedo y el dolor. Concedió dones a aquellos con talento para causar las tres cosas."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 360"
+    }
+  }
+}

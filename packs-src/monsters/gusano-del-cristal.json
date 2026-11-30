@@ -1,0 +1,81 @@
+{
+  "_id": "8b7224b1be6d907b",
+  "_key": "!actors!8b7224b1be6d907b",
+  "name": "Gusano del cristal",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/gusano-del-cristal.webp",
+  "system": {
+    "description": "Estos enormes artrópodos excavadores han desarrollado unos dientes parecidos al cuarzo que les permiten comer varios tipos de cristal. Se los puede detectar por sus ojos brillantes. Odian a los intrusos y patrullan sus colmenas día y noche en su busca.",
+    "attributes": {
+      "all": 4,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 2,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 4,
+      "max": 40,
+      "damage": 0,
+      "value": 40
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Mandíbulas",
+        "description": "ARMA, el objetivo debe superar una PRUEBA de FUE enfrentada o queda inmovilizado por las enormes mandíbulas de la criatura."
+      },
+      {
+        "name": "Impacto viscoso,",
+        "description": "CONJURO de INT: Todos los enemigos a alcance CERCA hacen una PRUEBA de DES o reciben daño de MAGIA, al tiempo que una onda expansiva carmesí se propaga hacia afuera. Quienes fallen se quedan pegados al suelo por hebras rojas viscosas. Para liberarse hay que realizar una PRUEBA de FUE."
+      },
+      {
+        "name": "Llamada psiónica",
+        "description": "Tras la primera ronda de combate, un gusano de cristal hará vibrar sus antenas, emitiendo un pulso silencioso. 1d4 gusanos más responderán a esta llamada en 1d4 RONDAS."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Gusano del cristal",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/gusano-del-cristal.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 126",
+      "statsRaw": "+4 CARACTERÍSTICAS, +2 ESFUERZO DE ARMA",
+      "heartsRaw": "♥ ♥ ♥ ♥"
+    }
+  }
+}

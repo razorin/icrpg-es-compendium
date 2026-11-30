@@ -1,0 +1,51 @@
+{
+  "_id": "0175637d866bb700",
+  "_key": "!items!0175637d866bb700",
+  "name": "Duranio",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "5b81f12190d2bec5",
+  "sort": 17000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Alteras la composición atómica de un objeto inanimado hasta convertirlo en duranio puro. Este es un metal duradero casi imposible de destruir por medios no mágicos.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 2,
+    "duration": "0,5 kg de masa/grado de poder",
+    "target": "Uno que se pueda tocar",
+    "flavorText": "Mostró una daga excepcional, con incontables pliegues y ondulaciones."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 342"
+    }
+  }
+}

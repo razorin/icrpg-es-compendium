@@ -1,0 +1,85 @@
+{
+  "_id": "8fc69f9d0c8070b1",
+  "_key": "!actors!8fc69f9d0c8070b1",
+  "name": "Devorador",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/devorador.webp",
+  "system": {
+    "description": "¡Devoradores de espadas! ¡Comepiedras! ¡La pesadilla de los enanos! Estos habitantes de las profundidades se mueven en grupo devorando metal, piedra, madera, cristal, gemas y cualquier otro material pulido artificialmente. Odian todo lo artificial... demandando formas puramente naturales.",
+    "attributes": {
+      "all": 2,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 1,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 2,
+      "max": 20,
+      "damage": 0,
+      "value": 20
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Pinzas",
+        "description": "Roba una pieza de EQUIPO a un objetivo."
+      },
+      {
+        "name": "Masticar",
+        "description": "Se come el EQUIPO robado. Devora 1 pieza/acción empleada. Por cada pieza consumida, recupera todos los CORAZONES."
+      },
+      {
+        "name": "Ataque-látigo",
+        "description": "Arma de garra afilada."
+      },
+      {
+        "name": "Trepar",
+        "description": "Se MUEVE por cualquier superficie."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Devorador",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/devorador.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 126",
+      "statsRaw": "+2 CARACTERÍSTICAS, +1 ESFUERZO DE ARMA",
+      "heartsRaw": "♥ ♥"
+    }
+  }
+}

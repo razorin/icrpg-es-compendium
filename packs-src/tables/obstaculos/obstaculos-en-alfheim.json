@@ -1,0 +1,342 @@
+{
+  "_id": "b452ce3b4748e839",
+  "_key": "!tables!b452ce3b4748e839",
+  "name": "Obstáculos en Alfheim",
+  "img": "icons/svg/hazard.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "939e7ed495e9ca39",
+      "_key": "!tables.results!b452ce3b4748e839.939e7ed495e9ca39",
+      "type": "text",
+      "name": "",
+      "description": "Un viejo puente ruinoso sobre un lodazal pantanoso, donde se agitan extrañas enredaderas carnívoras.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6d989ffeeb153b59",
+      "_key": "!tables.results!b452ce3b4748e839.6d989ffeeb153b59",
+      "type": "text",
+      "name": "",
+      "description": "Un enorme muro fortificado de piedra y estacas, vestigio de alguna guerra ya olvidada.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0c7eed0daaeea45f",
+      "_key": "!tables.results!b452ce3b4748e839.0c7eed0daaeea45f",
+      "type": "text",
+      "name": "",
+      "description": "Tres voraces ogros, a la caza de carne, tesoros o alguien a quien torturar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0968beb985e1430d",
+      "_key": "!tables.results!b452ce3b4748e839.0968beb985e1430d",
+      "type": "text",
+      "name": "",
+      "description": "Un grupo de canallas gerblin, recaudadores de peaje y su barricada de mala muerte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1f610ce3a3176eb2",
+      "_key": "!tables.results!b452ce3b4748e839.1f610ce3a3176eb2",
+      "type": "text",
+      "name": "",
+      "description": "¡Krod el Carnicero! Mataste a su primo y quiere venganza. ¿Que no mataste a su primo?",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "85ae92adbd3fbc6b",
+      "_key": "!tables.results!b452ce3b4748e839.85ae92adbd3fbc6b",
+      "type": "text",
+      "name": "",
+      "description": "Una secuencia de trampas de suelo traicioneras, lanzadardos, gas venenoso y péndulos con cuchillas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e0439f1dd2d7cdb1",
+      "_key": "!tables.results!b452ce3b4748e839.e0439f1dd2d7cdb1",
+      "type": "text",
+      "name": "",
+      "description": "Un cerebro horrendo enloquecido y su legión de criaturas del pantano.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e197b6f1e016986d",
+      "_key": "!tables.results!b452ce3b4748e839.e197b6f1e016986d",
+      "type": "text",
+      "name": "",
+      "description": "Una puerta de los antiguos sellada con runas, custodiada eternamente por los fantasmas de sus fieles.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "37c8a0fc8ad9a3d6",
+      "_key": "!tables.results!b452ce3b4748e839.37c8a0fc8ad9a3d6",
+      "type": "text",
+      "name": "",
+      "description": "Un descenso, una ascensión y un paso a través imposibles.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "137f73b7ab7cce17",
+      "_key": "!tables.results!b452ce3b4748e839.137f73b7ab7cce17",
+      "type": "text",
+      "name": "",
+      "description": "Los interminables bombardeos de máquinas de asedio y lanzallamas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c3429f9feea545a7",
+      "_key": "!tables.results!b452ce3b4748e839.c3429f9feea545a7",
+      "type": "text",
+      "name": "",
+      "description": "La furia eterna de Durathrax, prole de Hydranax, un draco negro.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "48fb76d60cf31c43",
+      "_key": "!tables.results!b452ce3b4748e839.48fb76d60cf31c43",
+      "type": "text",
+      "name": "",
+      "description": "Un ejército de esqueletos guerreros, en una marcha eterna, buscando una venganza inútil.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c064969e3b837856",
+      "_key": "!tables.results!b452ce3b4748e839.c064969e3b837856",
+      "type": "text",
+      "name": "",
+      "description": "La locura desenfrenada de los jinetes de agnar y su jefe-chamán.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "202ca8918b48b114",
+      "_key": "!tables.results!b452ce3b4748e839.202ca8918b48b114",
+      "type": "text",
+      "name": "",
+      "description": "Una interminable e intrincada oscuridad de árboles muertos y arbustos espinosos calcinados.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6eff54ffa619fc5f",
+      "_key": "!tables.results!b452ce3b4748e839.6eff54ffa619fc5f",
+      "type": "text",
+      "name": "",
+      "description": "Un grupo errante de azotes sombríos, enloquecidos por alguna plaga o enfermedad invisible.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d4c23d782c730015",
+      "_key": "!tables.results!b452ce3b4748e839.d4c23d782c730015",
+      "type": "text",
+      "name": "",
+      "description": "Un amasijo de púas y engranajes dentados girando, envuelto en humo, a gran velocidad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8823f659ba635c45",
+      "_key": "!tables.results!b452ce3b4748e839.8823f659ba635c45",
+      "type": "text",
+      "name": "",
+      "description": "Una cámara sumida en la oscuridad, repleta de cubos gelatinosos y los restos reanimados de sus prisioneros.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d4ee1a564d3069a8",
+      "_key": "!tables.results!b452ce3b4748e839.d4ee1a564d3069a8",
+      "type": "text",
+      "name": "",
+      "description": "Un vasto abismo sin fondo de niebla arremolinada y voces aullantes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6a734b46e5f37d1f",
+      "_key": "!tables.results!b452ce3b4748e839.6a734b46e5f37d1f",
+      "type": "text",
+      "name": "",
+      "description": "El devastador rastro de destrucción provocado por una bestia del espacio exterior.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c33cae903c46a476",
+      "_key": "!tables.results!b452ce3b4748e839.c33cae903c46a476",
+      "type": "text",
+      "name": "",
+      "description": "Toda una horda de calaveras llameantes, reunida por algún conjuro negro o rito horrible.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "2d42c9f183c46804",
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 373"
+    }
+  }
+}

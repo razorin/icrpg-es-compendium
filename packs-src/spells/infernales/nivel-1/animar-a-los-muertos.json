@@ -1,0 +1,51 @@
+{
+  "_id": "a94de39cc9644948",
+  "_key": "!items!a94de39cc9644948",
+  "name": "Animar a los muertos",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "9c1a14de46d28450",
+  "sort": 64000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Haces que los pulmones podridos vuelvan a jadear y que los viejos huesos se muevan. Convierte un cuerpo sin vida en 1 autómata bajo tu control por cada GRADO DE PODER. Actúan en tu TURNO. Son muy lentos, tienen 1 PG y no comen, ni respiran, ni sangran. Los esqueletos se desmoronan hasta convertirse en polvo de tumba con la luz del amanecer.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 1,
+    "duration": "Instantáneo",
+    "target": "1 cadáver/grado de poder",
+    "flavorText": "El único límite para el ejército de un nigromante es el número de cadáveres que yacen a su alrededor y su capacidad de pagar el coste en sangre."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 358"
+    }
+  }
+}

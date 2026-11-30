@@ -1,0 +1,51 @@
+{
+  "_id": "928acafe7d181643",
+  "_key": "!items!928acafe7d181643",
+  "name": "Invierno",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "b4ce01b6041a2603",
+  "sort": 59000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Abre una micropuerta a la dimensión de Helada Eterna. Quedas inmediatamente rodeado de una nube de frío glacial que desprendes tú mismo. Continuará propagándose mientras te concentres, sin límite conocido.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 3,
+    "duration": "Concentración (puerta dimensional)",
+    "target": "Uno mismo, área circundante",
+    "flavorText": "Hay quien dice que las corrientes de hielo de Olo son el resultado de un CONJURO de muchos años que un mago ya olvidado lanzó. Mantuvo la puerta abierta a Helada Eterna demasiado tiempo."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 356"
+    }
+  }
+}

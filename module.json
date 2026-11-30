@@ -1,0 +1,85 @@
+{
+  "id": "icrpg-es-compendium",
+  "title": "ICRPG (Español) — Compendios",
+  "description": "Compendios en español de ICRPG Master Edition para Foundry VTT: bestiario con retratos y tokens, conjuros organizados por tipo y nivel, y tablas aleatorias.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "razorin",
+      "url": "https://github.com/razorin"
+    }
+  ],
+  "url": "https://github.com/razorin/icrpg-es-compendium",
+  "manifest": "https://github.com/razorin/icrpg-es-compendium/releases/latest/download/module.json",
+  "download": "https://github.com/razorin/icrpg-es-compendium/releases/latest/download/icrpg-es-compendium.zip",
+  "bugs": "https://github.com/razorin/icrpg-es-compendium/issues",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "icrpgme",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.0.0"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "icrpg-es",
+        "type": "module",
+        "reason": "Traducción al español de la interfaz del sistema ICRPG"
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "monsters",
+      "label": "Monstruos",
+      "path": "packs/monsters",
+      "type": "Actor",
+      "system": "icrpgme",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "spells",
+      "label": "Conjuros",
+      "path": "packs/spells",
+      "type": "Item",
+      "system": "icrpgme",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tables",
+      "label": "Tablas",
+      "path": "packs/tables",
+      "type": "RollTable",
+      "system": "icrpgme",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "ICRPG — Español",
+      "sorting": "m",
+      "color": "#8b1e1e",
+      "packs": [
+        "monsters",
+        "spells",
+        "tables"
+      ]
+    }
+  ]
+}

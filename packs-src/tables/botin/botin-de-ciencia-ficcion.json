@@ -1,0 +1,1622 @@
+{
+  "_id": "40ab819ccc000d54",
+  "_key": "!tables!40ab819ccc000d54",
+  "name": "Botín de ciencia ficción",
+  "img": "icons/svg/chest.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "c714542de54b33e8",
+      "_key": "!tables.results!40ab819ccc000d54.c714542de54b33e8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra del corazón</strong>: Objeto, añade 1 CORAZÓN a tu máximo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fc72a86aae1b6546",
+      "_key": "!tables.results!40ab819ccc000d54.fc72a86aae1b6546",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Proyector de escudo</strong>: Objeto, al dejarlo caer emite un muro de energía CERCA, +14 DEF y 2 CORAZONES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "33e86bb6132e56fe",
+      "_key": "!tables.results!40ab819ccc000d54.33e86bb6132e56fe",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Torreta centinela</strong>: Objeto, se construye con ESFUERZO, 2 disparos/RONDA, LEJOS, +12 DEF, 1 CORAZÓN.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9555735448c77947",
+      "_key": "!tables.results!40ab819ccc000d54.9555735448c77947",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Célula de fusión</strong>: Comida, solo MECHA, cura 1d12, PRUEBAS de DES y FUE FÁCILES, 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cf53a50a5edfd30c",
+      "_key": "!tables.results!40ab819ccc000d54.cf53a50a5edfd30c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fusil de plasma</strong>: Arma, mágica, sin recarga, hace daño SUPREMO cuando se usa en el vacío.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5b45b2cad72216fa",
+      "_key": "!tables.results!40ab819ccc000d54.5b45b2cad72216fa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Incinerador</strong>: Arma, unidad de llamas de alta presión, no usar en el vacío, prende objetivos CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bf110209149103d5",
+      "_key": "!tables.results!40ab819ccc000d54.bf110209149103d5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ancla gravitatoria</strong>: Objeto, estaca, se adhiere con gran potencia, +10 FUE en cualquier superficie.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "45d83f6bfb035af2",
+      "_key": "!tables.results!40ab819ccc000d54.45d83f6bfb035af2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Nanogrúa</strong>: Objeto, cable de 30 m, soltar o recoger, +10 FUE al tirar, el cable tiene 1 CORAZÓN.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e5176cf7aa23590d",
+      "_key": "!tables.results!40ab819ccc000d54.e5176cf7aa23590d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Servoarmadura Imperium</strong>: Armadura, +2 DEF, +2 FUE, 3 cargas, CARACTERÍSTICAS x2, 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b49a945c4f73bcf7",
+      "_key": "!tables.results!40ab819ccc000d54.b49a945c4f73bcf7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Armadura xill</strong>: Armadura, +3 DEF, +1 DEF por cada ataque fallado contra ti, se anula al dañarte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ea74ea2834d23dfe",
+      "_key": "!tables.results!40ab819ccc000d54.ea74ea2834d23dfe",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Túnica zurin</strong>: Objeto, +2 SAB, ordénale moverse a 1 aliado CERCA, absorbe el próximo ataque.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3b6e14e1cb2c6613",
+      "_key": "!tables.results!40ab819ccc000d54.3b6e14e1cb2c6613",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Lentes cibernéticas</strong>: Objeto, prótesis oculares, +1 SAB, solo fallas con un 1 (explorar o avistar).",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9188db666df82843",
+      "_key": "!tables.results!40ab819ccc000d54.9188db666df82843",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Flauta zurin</strong>: Objeto, tócala 1 turno, cura 1d8 a quien pueda oírla o hace FÁCIL la recuperación.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4e4a8d450da455a6",
+      "_key": "!tables.results!40ab819ccc000d54.4e4a8d450da455a6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Casco de plastiacero</strong>: Armadura, +2 DEF, ignora efectos que puedan cegarte o dejarte sordo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "93e6897af75dd4ff",
+      "_key": "!tables.results!40ab819ccc000d54.93e6897af75dd4ff",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Motosierra de fusión</strong>: Arma, mágica, daño SUPREMO contra estructuras u objetos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f891e373f180e9a8",
+      "_key": "!tables.results!40ab819ccc000d54.f891e373f180e9a8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espada iónica</strong>: Arma, mágica, no ocupa espacio, fácil de ocultar, daño SUPREMO con un 18+.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2a960b0f82c10fa1",
+      "_key": "!tables.results!40ab819ccc000d54.2a960b0f82c10fa1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Martillo de duranio</strong>: Arma, indestructible, hace daño de MAGIA al lanzarlo, regresa a tu mano.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3dd0fde2065b3533",
+      "_key": "!tables.results!40ab819ccc000d54.3dd0fde2065b3533",
+      "type": "text",
+      "name": "",
+      "description": "<strong><em>Microjet</em></strong>: Objeto, un pequeño propulsor superpotente que puede mover hasta 50 toneladas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "be9ddf0f095d46e7",
+      "_key": "!tables.results!40ab819ccc000d54.be9ddf0f095d46e7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Omniherramienta rask</strong>: Objeto, útil y versátil, cualquier tirada que necesite herramientas es FÁCIL.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9eccd35432ed6dcd",
+      "_key": "!tables.results!40ab819ccc000d54.9eccd35432ed6dcd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Unidad remota</strong>: Objeto, se acopla a un arma u objeto, funciona hasta 1,5 km.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fa2b510ea023df8f",
+      "_key": "!tables.results!40ab819ccc000d54.fa2b510ea023df8f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dispositivo de hackeo</strong>: Objeto, descodifica contraseñas o puertas bloqueadas en 1 RONDA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3de304116e1f480c",
+      "_key": "!tables.results!40ab819ccc000d54.3de304116e1f480c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Granada de partículas</strong>: Arma, 3 uds., detonador instantáneo o 1 ronda, daño SUPREMO, CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "430d826516e771ce",
+      "_key": "!tables.results!40ab819ccc000d54.430d826516e771ce",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Monofilamento</strong>: Objeto, cable para trampas, invisible, daño SUPREMO para estrangular.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3083591a63825dc2",
+      "_key": "!tables.results!40ab819ccc000d54.3083591a63825dc2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gel de bestia</strong>: Comida, pringoso, cura 1d12 PG durante 3 RONDAS y causa un dolor punzante.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f2ea228b48c651e1",
+      "_key": "!tables.results!40ab819ccc000d54.f2ea228b48c651e1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Píldora de poder</strong>: Comida, 3 uds., muévete a LEJOS dos veces en 1 turno Y realiza 1 acción.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ac6257a70322a861",
+      "_key": "!tables.results!40ab819ccc000d54.ac6257a70322a861",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Armadura de humo</strong>: Objeto, +2 DEF, SOLO te detectan con una PRUEBA de percepción DIFÍCIL.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ba7685955f3eb643",
+      "_key": "!tables.results!40ab819ccc000d54.ba7685955f3eb643",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cortador láser</strong>: Objeto, ESFUERZO SUPREMO contra estructuras y objetos, alcance LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6d04b4bc56a49293",
+      "_key": "!tables.results!40ab819ccc000d54.6d04b4bc56a49293",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cañón de arco de energía</strong>: Arma, mágica, daño DOBLE si el objetivo está recubierto de metal.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d63a6eb7e0e5c5ac",
+      "_key": "!tables.results!40ab819ccc000d54.d63a6eb7e0e5c5ac",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Nanoenjambre</strong>: Objeto, 10.000 máquinas diminutas, tareas diminutas en espacios reducidos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "efb2f76c01befcf4",
+      "_key": "!tables.results!40ab819ccc000d54.efb2f76c01befcf4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Masilla de nitro</strong>: Objeto, viscoso, explota al prenderse, doble daño SUPREMO, CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a0e3f2815082ee68",
+      "_key": "!tables.results!40ab819ccc000d54.a0e3f2815082ee68",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espuma médica</strong>: Comida, 2 usos, cura todos los PG, regenera 3 PG/RONDA durante 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6c8849222eedf7d4",
+      "_key": "!tables.results!40ab819ccc000d54.6c8849222eedf7d4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Paracaídas gravitatorio</strong>: Objeto, campo de energía, ralentiza la caída de objetos o aliados, CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a971054cc51dcb61",
+      "_key": "!tables.results!40ab819ccc000d54.a971054cc51dcb61",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Módulo IA</strong>: Objeto, conciencia portátil, puede hacer PRUEBAS de INT, SAB y CAR en 1 ubicación.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "91032c12f8d72cbd",
+      "_key": "!tables.results!40ab819ccc000d54.91032c12f8d72cbd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Uniforme del Imperium</strong>: Armadura, +1 DEF, rango de capitán, arma de mano y atuendo completo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4dcf5ec949ecbc23",
+      "_key": "!tables.results!40ab819ccc000d54.4dcf5ec949ecbc23",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Emblema del Devorador</strong>: Objeto, sello del mal, +1 INT, intuye el peligro inminente, tirada de INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4def6e9c06454793",
+      "_key": "!tables.results!40ab819ccc000d54.4def6e9c06454793",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Perforador Gauss</strong>: Arma, aguja magnética, si impactas, daño SUPREMO en disparos posteriores.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "544d50bc779de8bd",
+      "_key": "!tables.results!40ab819ccc000d54.544d50bc779de8bd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arco de energía</strong>: Arma, mágica, sin munición, elige propiedades de proyectil de hielo o fuego.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7eb12c544d38f66a",
+      "_key": "!tables.results!40ab819ccc000d54.7eb12c544d38f66a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Módulo de disparo rápido</strong>: Objeto, acopla a un arma a distancia, si impactas, disparas de nuevo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0a681c9460231fda",
+      "_key": "!tables.results!40ab819ccc000d54.0a681c9460231fda",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mortero de plasma</strong>: Arma, lanza un proyectil bombeado, impacto en 1d4 RONDAS, SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9662f582d765df59",
+      "_key": "!tables.results!40ab819ccc000d54.9662f582d765df59",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Custodia vital</strong>: Objeto, si sacas un 6 cuando estás MORIBUNDO, al instante resurges con 1 PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        40,
+        40
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "70a70c36887524d9",
+      "_key": "!tables.results!40ab819ccc000d54.70a70c36887524d9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Nanogar</strong>: Comida, gar infusionado con nanobots, cura PG totales, tu próx. PRUEBA solo falla con un 1.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "910f78d1f4bf3222",
+      "_key": "!tables.results!40ab819ccc000d54.910f78d1f4bf3222",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espada titán</strong>: Arma, si está equipada solo puedes CARGAR otras armas; SUPREMO con un 15+.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7633c3a3fc576c5f",
+      "_key": "!tables.results!40ab819ccc000d54.7633c3a3fc576c5f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pistola aturdidora</strong>: Arma, tirada de CON para resistirse; si no, el objetivo queda aturdido 2 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        43,
+        43
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0e042f2cfb3f71cb",
+      "_key": "!tables.results!40ab819ccc000d54.0e042f2cfb3f71cb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mutar</strong>: Conjuro de INT, modificación biológica menor, como branquias, aletas, garras o pelaje.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        44,
+        44
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f956356de8a769f1",
+      "_key": "!tables.results!40ab819ccc000d54.f956356de8a769f1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Drenar</strong>: Conjuro de INT, drena el ESFUERZO MÁGICO de un objetivo y lo convierte en PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2e05d2f74a870d86",
+      "_key": "!tables.results!40ab819ccc000d54.2e05d2f74a870d86",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vínculo</strong>: Conjuro de INT, averigua lo que piensa el objetivo o haz SUPREMO para convencerlo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "47d32eae0c5c57e0",
+      "_key": "!tables.results!40ab819ccc000d54.47d32eae0c5c57e0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Estaca</strong>: CONJURO de INT, rayo de energía que empala a todos los objetivos en línea recta, LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        47,
+        47
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "455566e78f2ba6d1",
+      "_key": "!tables.results!40ab819ccc000d54.455566e78f2ba6d1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hackeo</strong>: Conjuro de INT, entra en un sistema informático, 2 RONDAS, +5 INT y ESFUERZO SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        48,
+        48
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4aa9c4ce928ae4a4",
+      "_key": "!tables.results!40ab819ccc000d54.4aa9c4ce928ae4a4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Humo</strong>: Conjuro de INT, adoptas la forma del humo, número de RONDAS igual a tu INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        49,
+        49
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f61d8d1135673f0d",
+      "_key": "!tables.results!40ab819ccc000d54.f61d8d1135673f0d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bendición del vacío</strong>: Conjuro de SAB, concede a un aliado un éxito seguro en su próxima tirada.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        50,
+        50
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ef6cde0bec1b35b2",
+      "_key": "!tables.results!40ab819ccc000d54.ef6cde0bec1b35b2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dador de vida</strong>: Conjuro de SAB, caes a 0 PG, un aliado MORIBUNDO recupera todos sus PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        51,
+        51
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b7207598688beca1",
+      "_key": "!tables.results!40ab819ccc000d54.b7207598688beca1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Congelación</strong>: Conjuro de SAB, emite una nube de frío, CERCA, inmoviliza enemigos 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        52,
+        52
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "397a1015a9860c1c",
+      "_key": "!tables.results!40ab819ccc000d54.397a1015a9860c1c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Aire elemental</strong>: Conjuro de SAB, ráfaga de aire, empuja objetos y objetivos con +5 FUE.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        53,
+        53
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5eed33fa7c6ae842",
+      "_key": "!tables.results!40ab819ccc000d54.5eed33fa7c6ae842",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Puño de hierro</strong>: Conjuro de SAB, 1d4 ataques desarmados con +3 en INTENTOS y daño SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        54,
+        54
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "28105f7ed1d5d8ea",
+      "_key": "!tables.results!40ab819ccc000d54.28105f7ed1d5d8ea",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Talismán de cristal</strong>: Objeto, marca a un enemigo, atácale con ESFUERZO MÁGICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        55,
+        55
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c03ebbf553cd7de2",
+      "_key": "!tables.results!40ab819ccc000d54.c03ebbf553cd7de2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Botas magnéticas</strong>: Armadura, +1 DEF, caminas sobre superficies metálicas sin PRUEBA de DES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        56,
+        56
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "388780ba492d40c9",
+      "_key": "!tables.results!40ab819ccc000d54.388780ba492d40c9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Loriga de duranio</strong>: Armadura, +3 DEF, ignora los ataques a distancia con proyectiles.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8cfad789718b5264",
+      "_key": "!tables.results!40ab819ccc000d54.8cfad789718b5264",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Módulo telequinético</strong>: Objeto, mueves objetos de hasta 2 kg a alcance LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        58,
+        58
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1d5d2cff5ee26440",
+      "_key": "!tables.results!40ab819ccc000d54.1d5d2cff5ee26440",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Astrochip</strong>: Objeto, las PRUEBAS de pilotar, navegación estelar o maniobras son FÁCILES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        59,
+        59
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f79fa047cbae51b8",
+      "_key": "!tables.results!40ab819ccc000d54.f79fa047cbae51b8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gafas de francotirador</strong>: Armadura, +1 DEF, +5 en ataques a alcance LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        60,
+        60
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8a2fcab310600daf",
+      "_key": "!tables.results!40ab819ccc000d54.8a2fcab310600daf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Plataformas de teletransporte (pareja)</strong>: Objeto, teletranspórtate entre ellas, activo 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        61,
+        61
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ef5c70153402efd7",
+      "_key": "!tables.results!40ab819ccc000d54.ef5c70153402efd7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Atlas de las estrellas</strong>: Objeto, +1 INT, ubícate en cualquier lugar del cosmos, PRUEBA FÁCIL de INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c8c8fc27e67f477a",
+      "_key": "!tables.results!40ab819ccc000d54.c8c8fc27e67f477a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Enciclopedia de las lunas</strong>: Objeto, PRUEBA FÁCIL de INT para conocer la historia de cualquier luna.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8b5b2cc4d92c29b9",
+      "_key": "!tables.results!40ab819ccc000d54.8b5b2cc4d92c29b9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bestiario</strong>: Objeto, PRUEBA FÁCIL de SAB para conocer los detalles de cualquier criatura que veas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        64,
+        64
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "42ad9375a1135705",
+      "_key": "!tables.results!40ab819ccc000d54.42ad9375a1135705",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Galleta hagro</strong>: Comida, cura a todos los aliados a alcance CERCA con 1d12 PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        65,
+        65
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "664e08b8ef62a3b7",
+      "_key": "!tables.results!40ab819ccc000d54.664e08b8ef62a3b7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cápsula de tentáculo</strong>: Objeto, actívala para invocar un TENTÁCULO GIGANTE, 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        66,
+        66
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "67108350a707fdfc",
+      "_key": "!tables.results!40ab819ccc000d54.67108350a707fdfc",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Poesía vogona, vol. 3</strong>: Objeto, lee en voz alta, las criaturas sufren 1d4 de daño si no superan CON.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        67,
+        67
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a38d6b792b19df0d",
+      "_key": "!tables.results!40ab819ccc000d54.a38d6b792b19df0d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Brazo multifunción</strong>: Armadura, +2 DEF, hidráulico, PRUEBAS de FUE FÁCILES, ocupa 12 espacios.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        68,
+        68
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "13efc95ecb584afe",
+      "_key": "!tables.results!40ab819ccc000d54.13efc95ecb584afe",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Detector de movimiento</strong>: OBJETO, ocupa 3 espacios, detecta TODO movimiento, DOBLE DE LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        69,
+        69
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ff353b8d34e86017",
+      "_key": "!tables.results!40ab819ccc000d54.ff353b8d34e86017",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gravimoto</strong>: Vehículo, hipervelocidad, 2 plazas, subsónica, plegable, ocupa 3 espacios de CARGA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        70,
+        70
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2c00ead47003c21d",
+      "_key": "!tables.results!40ab819ccc000d54.2c00ead47003c21d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Superignitor</strong>: Objeto, arranca cualquier motor, hipermotor, impulsor estelar u otros.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        71,
+        71
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dd45fb6f8bdf10c2",
+      "_key": "!tables.results!40ab819ccc000d54.dd45fb6f8bdf10c2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bobina EMP</strong>: Objeto, se activa en 4 RONDAS, desactiva sistemas electrónicos, LEJOS, 4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        72,
+        72
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c75d9d66b0539a30",
+      "_key": "!tables.results!40ab819ccc000d54.c75d9d66b0539a30",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Trampa magnética</strong>: Objeto, inmoviliza los metales, CERCA, 4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        73,
+        73
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e98fbabbbd9a1f3e",
+      "_key": "!tables.results!40ab819ccc000d54.e98fbabbbd9a1f3e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Píldora de inmunidad</strong>: Comida, +5 CON hasta tu próxima comida.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        74,
+        74
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d83ffa43bb651e41",
+      "_key": "!tables.results!40ab819ccc000d54.d83ffa43bb651e41",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Virus <em>flash</em></strong>: Objeto, implanta una DIRECTRIZ infecciosa e indomable en un sistema informático.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        75,
+        75
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7609242f7b292c4e",
+      "_key": "!tables.results!40ab819ccc000d54.7609242f7b292c4e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Rastreador</strong>: Objeto, dron robótico rápido, captura o hace reconocimiento en un radio de 1 km.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        76,
+        76
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "31f0d591003c560e",
+      "_key": "!tables.results!40ab819ccc000d54.31f0d591003c560e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Araña reparadora</strong>: Objeto, regenera 1 PG/RONDA, repara piezas de BOTÍN dañadas en 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        77,
+        77
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eabcbc724326191a",
+      "_key": "!tables.results!40ab819ccc000d54.eabcbc724326191a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bastón extensible</strong>: Arma, mágica, de metal, se encoge hasta 2,5 cm o se extiende hasta LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        78,
+        78
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6aa6be3f0d8fe77a",
+      "_key": "!tables.results!40ab819ccc000d54.6aa6be3f0d8fe77a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ilumidrón</strong>: Objeto, pequeña esfera flotante que emite un haz de luz blanca a alcance LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        79,
+        79
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f1ee0c2254220c12",
+      "_key": "!tables.results!40ab819ccc000d54.f1ee0c2254220c12",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espuma extintora</strong>: Objeto, 3 usos, sofoca al instante cualquier fuego dentro de alcance LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        80,
+        80
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "52d9d28fe9fb331a",
+      "_key": "!tables.results!40ab819ccc000d54.52d9d28fe9fb331a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Munición compacta</strong>: Munición, micronizada, 50 uds., cualquier arma, NO ocupa huecos de CARGA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        81,
+        81
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ee04314243c11489",
+      "_key": "!tables.results!40ab819ccc000d54.ee04314243c11489",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anulador sónico</strong>: Objeto, activa para anular TODO EL SONIDO a alcance LEJOS, 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        82,
+        82
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fdc420b712ac2faf",
+      "_key": "!tables.results!40ab819ccc000d54.fdc420b712ac2faf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Feromona reptiliana</strong>: Comida, repele o atrae a formas de vida biológica con +10 CAR, 4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        83,
+        83
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5515934a54892019",
+      "_key": "!tables.results!40ab819ccc000d54.5515934a54892019",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ametralladora de duranio</strong>: Arma, mágica, lista en 1d4 RONDAS, dispara 6 ataques en 1 turno.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        84,
+        84
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "72149f97e362e4e3",
+      "_key": "!tables.results!40ab819ccc000d54.72149f97e362e4e3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tarjeta G</strong>: Objeto, 1.000 monedas de crédito.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        85,
+        85
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4cced27a688ddcdd",
+      "_key": "!tables.results!40ab819ccc000d54.4cced27a688ddcdd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>As de Stubing</strong>: Objeto, as de picas, canjeable por una chatarra de nave espacial... en algún lugar...",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        86,
+        86
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c87520ef1f2f661f",
+      "_key": "!tables.results!40ab819ccc000d54.c87520ef1f2f661f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Simbionte reptiloide</strong>: Objeto, no se puede quitar, ganas BONIFICADORES y rasgos de reptiloide.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        87,
+        87
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2c613870aac17ef6",
+      "_key": "!tables.results!40ab819ccc000d54.2c613870aac17ef6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Corona xevos</strong>: Objeto, +2 CAR, incluye el rango y el título de un anciano de Xevos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        88,
+        88
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e6d43a81f7681d04",
+      "_key": "!tables.results!40ab819ccc000d54.e6d43a81f7681d04",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Píldora cristalina</strong>: Comida, todos los EFECTOS MÁGICOS son SUPREMOS durante 4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        89,
+        89
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0edc64ea3f3165bc",
+      "_key": "!tables.results!40ab819ccc000d54.0edc64ea3f3165bc",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra del corazón bondadoso</strong>: Añade 1 CORAZÓN al máximo de cualquier aliado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        90,
+        90
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2578cbf269e01db3",
+      "_key": "!tables.results!40ab819ccc000d54.2578cbf269e01db3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Barricada hidráulica</strong>: Objeto, instalar en 1 puerta física, abrirla es un desafío de 3 CORAZONES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        91,
+        91
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1a3a6fb517861236",
+      "_key": "!tables.results!40ab819ccc000d54.1a3a6fb517861236",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Garfio de energía</strong>: Objeto, se engancha a 1 objeto en un radio de 3 km, queda anclado 1D4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3bd1435f595ca4fd",
+      "_key": "!tables.results!40ab819ccc000d54.3bd1435f595ca4fd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Traje EVA</strong>: Armadura, +3 DEF, permite respirar, inmune a radiación, fuego, frío y bioagentes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        93,
+        93
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f4e67b1f7934c5a3",
+      "_key": "!tables.results!40ab819ccc000d54.f4e67b1f7934c5a3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo del sol</strong>: Objeto, cuando se usa, cualquier daño de fuego te CURA esa misma cantidad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        94,
+        94
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bd965363c3ec2968",
+      "_key": "!tables.results!40ab819ccc000d54.bd965363c3ec2968",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gar con <em>whisky</em></strong>: Comida, cura todos los PG, te vuelves invulnerable durante 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        95,
+        95
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4f055045a5659366",
+      "_key": "!tables.results!40ab819ccc000d54.4f055045a5659366",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra del corazón</strong>: Objeto, añade 1 CORAZÓN a tu máximo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        96,
+        96
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0eb7f5f2984f3a20",
+      "_key": "!tables.results!40ab819ccc000d54.0eb7f5f2984f3a20",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Profecía</strong>: Conjuro de INT, si se tira un dado de TEMPORIZADOR, desvela el evento que tendrá lugar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0b9a212fc541d7e6",
+      "_key": "!tables.results!40ab819ccc000d54.0b9a212fc541d7e6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dominar la máquina</strong>: Conjuro de SAB, controlas por completo 1 máquina durante 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "58c6369385085550",
+      "_key": "!tables.results!40ab819ccc000d54.58c6369385085550",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Unidad dimensional</strong>: Objeto, puerta a un pequeño reino, caben 50 piezas de BOTÍN y 10 personas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        99,
+        99
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "55b1d18715647b16",
+      "_key": "!tables.results!40ab819ccc000d54.55b1d18715647b16",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Inversor de polaridad</strong>: Objeto, invierte CUALQUIER efecto viable basado en energía, tirada INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d100",
+  "folder": "3a7989f3956262c3",
+  "sort": 25000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 390"
+    }
+  }
+}

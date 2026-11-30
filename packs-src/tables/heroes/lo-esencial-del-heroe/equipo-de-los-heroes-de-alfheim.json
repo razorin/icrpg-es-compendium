@@ -1,0 +1,342 @@
+{
+  "_id": "ec86c0d1614ae203",
+  "_key": "!tables!ec86c0d1614ae203",
+  "name": "Equipo de los héroes de Alfheim",
+  "img": "icons/svg/cowled.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "a3de51deb54e3412",
+      "_key": "!tables.results!ec86c0d1614ae203.a3de51deb54e3412",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Soldado</strong>: Espada corta, escudo común, kit de armadura, suministros.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "10ac28088767bc3d",
+      "_key": "!tables.results!ec86c0d1614ae203.10ac28088767bc3d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Iniciado</strong>: Libro de los secretos, bastón, daga, piedra de fuego, catalejo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d646cb9efa573d1b",
+      "_key": "!tables.results!ec86c0d1614ae203.d646cb9efa573d1b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Nómada</strong>: Arco largo, armadura común, suministros, equipo de trampero, daga, bastón.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "944f2247ebea51cf",
+      "_key": "!tables.results!ec86c0d1614ae203.944f2247ebea51cf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sitiador</strong>: Lanza larga, ballesta, kit de armas, escudo común, cuerda y gancho.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d05d7d115575de94",
+      "_key": "!tables.results!ec86c0d1614ae203.d05d7d115575de94",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Conjurador</strong>: Daga, libro de conjuros, utensilios de escribano, catalejo, libro de los secretos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "28e2317d736bfeea",
+      "_key": "!tables.results!ec86c0d1614ae203.28e2317d736bfeea",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cazador</strong>: Arco largo, lanza, cuchillo, equipo de trampero, armadura común, suministros, taza.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "92f4bfb7588ca4c9",
+      "_key": "!tables.results!ec86c0d1614ae203.92f4bfb7588ca4c9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arquero de guerra</strong>: Arco largo, munición mágica, espada larga, suministros, armadura común, utensilios de flechero.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "10538d723b6795c0",
+      "_key": "!tables.results!ec86c0d1614ae203.10538d723b6795c0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Triturador</strong>: Hacha de guerra, lanza, escudo y armadura común, anillo de vigor, bolsa de monedas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5fd0b7cb1456083e",
+      "_key": "!tables.results!ec86c0d1614ae203.5fd0b7cb1456083e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Marginado</strong>: Cuentas de meditación, bastón para caminar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "477728a993f8752b",
+      "_key": "!tables.results!ec86c0d1614ae203.477728a993f8752b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ladrón</strong>: Guantes de la codicia, cuerda y gancho, daga, arco corto, utensilios de cerrajero, armadura común.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e7f22f1013bfb5f7",
+      "_key": "!tables.results!ec86c0d1614ae203.e7f22f1013bfb5f7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Minero</strong>: Pico de guerra, hacha arrojadiza, escudo y armadura común, equipo de minero, anillo de furia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8f5ee1724e077094",
+      "_key": "!tables.results!ec86c0d1614ae203.8f5ee1724e077094",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sanador</strong>: Bastón, daga, cuentas de meditación, utensilios de médico, instrumento (laúd).",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "44b3f50e5c3cf650",
+      "_key": "!tables.results!ec86c0d1614ae203.44b3f50e5c3cf650",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mago</strong>: Espada larga, piedra de fuego, libro de conjuros, suministros, utensilios de cartógrafo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "56636ccd0915cd06",
+      "_key": "!tables.results!ec86c0d1614ae203.56636ccd0915cd06",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guerrero</strong>: Espada larga y corta, hacha de guerra, escudo y armadura común, anillo de vigor.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "025ff646139c661b",
+      "_key": "!tables.results!ec86c0d1614ae203.025ff646139c661b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tirador</strong>: Ballesta, arco largo, honda, botas maestras, cuerda y gancho, munición mágica.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "345f7a48d64ad412",
+      "_key": "!tables.results!ec86c0d1614ae203.345f7a48d64ad412",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Lunático</strong>: Porra, ropa de calidad, libro de conjuros, instrumento (flauta), equipo de minero.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e8f7ea838c92d725",
+      "_key": "!tables.results!ec86c0d1614ae203.e8f7ea838c92d725",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Errante</strong>: Sin armas, anillo de furia, suministros.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1e9c8d9014057096",
+      "_key": "!tables.results!ec86c0d1614ae203.1e9c8d9014057096",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Duelista</strong>: Ropera, kit de armas, 50 monedas, utensilios de armero, armadura común.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dae57e515c5d224d",
+      "_key": "!tables.results!ec86c0d1614ae203.dae57e515c5d224d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Prisionero</strong>: Sin equipo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "53904bbaf62febc6",
+      "_key": "!tables.results!ec86c0d1614ae203.53904bbaf62febc6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>De alta cuna</strong>: Anillo de vigor, piedra de fuego, espada encantada, libro de conjuros, ropa de calidad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "8d2a100bb0d959a9",
+  "sort": 11000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 377"
+    }
+  }
+}

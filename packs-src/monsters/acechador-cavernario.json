@@ -1,0 +1,81 @@
+{
+  "_id": "8c086d1e19bd3e73",
+  "_key": "!actors!8c086d1e19bd3e73",
+  "name": "Acechador cavernario",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/acechador-cavernario.webp",
+  "system": {
+    "description": "Estos depredadores de las cavernas, camuflados e inmóviles, se hacen pasar por estalagmitas. Luego cobran vida, rugiendo para devorar a los incautos. Son seres irracionales y odiosos que viven en grandes colonias. También se conocen como «la perdición de los mineros» o «masticadores de las cavernas».",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 4,
+    "health": {
+      "hearts": 3,
+      "max": 30,
+      "damage": 0,
+      "value": 30
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Látigo",
+        "description": "Una lengua de púas que azota y desolla. Ataque de ARMA, alcance CERCA."
+      },
+      {
+        "name": "Agarrar",
+        "description": "Un solo objetivo a alcance CERCA puede resistir con una tirada de FUE DIFÍCIL; si no, es arrastrado y retenido como alimento."
+      },
+      {
+        "name": "Masticar",
+        "description": "Sin tirada, mastica a la presa como acción. Esta, por pura fuerza de voluntad, puede hacer una PRUEBA DIFÍCIL de CON para reducir el daño a la mitad."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Acechador cavernario",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/acechador-cavernario.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 125",
+      "statsRaw": "+4 TODAS LAS TIRADAS",
+      "heartsRaw": "♥ ♥ ♥"
+    }
+  }
+}

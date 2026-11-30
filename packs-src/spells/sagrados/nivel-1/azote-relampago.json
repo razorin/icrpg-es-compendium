@@ -1,0 +1,51 @@
+{
+  "_id": "fbebfc630a92cbea",
+  "_key": "!items!fbebfc630a92cbea",
+  "name": "Azote relámpago",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "22ef3660853248eb",
+  "sort": 40000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Conjuras un látigo de energía crepitante. El látigo tiene alcance LEJOS y hace 1d10 de daño de MAGIA por GRADO DE PODER. Azota a sus víctimas como un látigo de verdad. Los objetivos alcanzados son arrastrados a alcance de CONTACTO con una PRUEBA de FUE.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 1,
+    "duration": "Instantáneo",
+    "target": "Uno lejos/grado de poder",
+    "flavorText": "Se dice que Thoor, hijo de Udin, enseñó este conjuro a la humanidad en la Primera Edad. El Dios del Trueno no siente aprecio alguno por el pueblo serpiente."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 350"
+    }
+  }
+}

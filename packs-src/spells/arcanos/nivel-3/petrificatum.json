@@ -1,0 +1,51 @@
+{
+  "_id": "0ebd4cba16119182",
+  "_key": "!items!0ebd4cba16119182",
+  "name": "Petrificatum",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "22c59b9e3996c97b",
+  "sort": 26000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Un brebaje que, una vez ingerido, convierte a su víctima en piedra. No hay cura conocida, pero la POCIÓN es de acción lenta. Lanzarlo con más GRADO DE PODER acelera el proceso en 1 RONDA, partiendo de una base de 5 RONDAS.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 3,
+    "duration": "Permanente",
+    "target": "Una sola ingestión",
+    "flavorText": "Este conjuro, en forma de elixir, puede resultar complicado de usar de forma directa contra los enemigos. Dicho esto, si se consigue engañar al enemigo para que ingiera la mezcla, no hay medios conocidos para revertir su efecto de petrificación. Así es como la famosa y antigua estatua «Efigie de Haruo» llegó a ocupar la plaza principal de Gwadan, tras un concurso de bebidas que salió terriblemente mal."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 345"
+    }
+  }
+}

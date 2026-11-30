@@ -1,0 +1,85 @@
+{
+  "_id": "10eb438e5cf1021c",
+  "_key": "!actors!10eb438e5cf1021c",
+  "name": "Hombres serpiente",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/hombres-serpiente.webp",
+  "system": {
+    "description": "Los hombres serpiente todavía rondan las tumbas profundas de Koab y otros lugares impíos, perdurando en la vida eterna. Son magos poderosos, acumuladores de conocimientos mágicos o tramposos con planes sádicos.",
+    "attributes": {
+      "all": 4,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 6,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 3,
+      "max": 30,
+      "damage": 0,
+      "value": 30
+    },
+    "extraAction": "2 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Proyectil de fuego",
+        "description": ", CONJURO de INT: Una daga mortal de pura llama, MAGIA."
+      },
+      {
+        "name": "Contraconjuro",
+        "description": ", CONJURO de INT: Los hombres serpiente son combatientes astutos, rara vez luchan hasta la muerte, y desconciertan a sus enemigos con antipoderes y estrategias incapacitantes."
+      },
+      {
+        "name": "Toque sanador",
+        "description": ", CONJURO de SAB: Lo usarán sobre todo para curarse a sí mismos, o a aquellos que luchen en su bando."
+      },
+      {
+        "name": "Siseo aullante",
+        "description": "Todos los que lo oigan deben superar una tirada de CAR o quedan aterrorizados, usando su próximo TURNO solo para huir."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Hombres serpiente",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/hombres-serpiente.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 141",
+      "statsRaw": "+4 CARACTERÍSTICAS, +6 ESFUERZO MÁGICO, 2 ACCIONES/TURNO",
+      "heartsRaw": "♥ ♥ ♥"
+    }
+  }
+}

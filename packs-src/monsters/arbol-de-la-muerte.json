@@ -1,0 +1,81 @@
+{
+  "_id": "2eb4b1f0279076a9",
+  "_key": "!actors!2eb4b1f0279076a9",
+  "name": "Árbol de la muerte",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/arbol-de-la-muerte.webp",
+  "system": {
+    "description": "En los lugares donde la tragedia ha impregnado la tierra, de esta cicatriz brota el árbol de la muerte. Este tótem inerte del mal corrompe la tierra y se alza como símbolo del tormento sin resolver. Allí donde sea encontrado, debe ser destruido, y cada una de sus raíces reducida a cenizas.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 5,
+      "max": 50,
+      "damage": 0,
+      "value": 50
+    },
+    "extraAction": "Sin tiradas; 2 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Nube de semillas",
+        "description": "Cualquier ser a alcance LEJOS debe tirar 1d4. En esa cantidad de RONDAS, respirará semillas y recibirá 5 de daño de veneno cada TURNO desde entonces."
+      },
+      {
+        "name": "Cadáver raíz",
+        "description": "El árbol hace emerger cadáveres animados de sus raíces. Estos atacan a cualquier ser en las proximidades como si fuera un monstruo de 1 CORAZÓN. Surgen 1d4 a la vez."
+      },
+      {
+        "name": "Plaga",
+        "description": "Si se lo provoca, el árbol esparcirá ráfagas de veneno subterráneo. Este veneno contamina el agua y el suelo en 1,5 km en cualquier dirección durante 1d4 años."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Árbol de la muerte",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/arbol-de-la-muerte.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 143",
+      "statsRaw": "SIN TIRADAS, 2 ACCIONES/TURNO",
+      "heartsRaw": "♥ ♥ ♥ ♥ ♥"
+    }
+  }
+}

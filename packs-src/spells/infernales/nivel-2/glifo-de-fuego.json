@@ -1,0 +1,51 @@
+{
+  "_id": "303e406d73ca24f7",
+  "_key": "!items!303e406d73ca24f7",
+  "name": "Glifo de fuego",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "51367b1a40f30fb2",
+  "sort": 78000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Grabas una runa ámbar brillante en cualquier superficie. Proclama una orden o condición para este glifo. Cuando se cumplen esas condiciones u órdenes, la runa explota en una columna de llamas. Infligirá 1d12 de daño de fuego SUPREMO por GRADO DE PODER a cualquier cosa que se encuentre a alcance CERCA.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 2,
+    "duration": "Permanente",
+    "target": "Uno que se pueda tocar",
+    "flavorText": "En cada puerta dimensional, Orvald grababa su pequeña runa. No le dimos importancia. Entonces todo el fuego del infierno se desató sobre nuestros perseguidores."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 363"
+    }
+  }
+}

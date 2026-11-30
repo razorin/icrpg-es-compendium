@@ -1,0 +1,51 @@
+{
+  "_id": "e46630277eddb28b",
+  "_key": "!items!e46630277eddb28b",
+  "name": "Cuernos",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "46aba57faf928217",
+  "sort": 93000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Imbuye a una criatura de puro poder INFERNAL, iniciando una transformación de fuerza demoníaca. Al sujeto le brotan cuernos retorcidos al principio, luego, en el transcurso de 1d20 días, su piel se volverá roja y obtendrá una cola con púas, garras negras y ojos brillantes. También lo acompaña un olor a azufre y gana +3 a 3 CARACTERÍSTICAS cualesquiera, 1 CORAZÓN adicional y el uso de los CONJUROS PROYECTIL DE FUEGO (ver pág. 47) y RAYO DE ALMAS (ver pág. 353).",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 4,
+    "duration": "Permanente después de 1d20 días",
+    "target": "Uno que se pueda tocar/grado de poder",
+    "flavorText": "El muchacho estaba medio loco de dolor y rabia. Suplicó a Olfan que le diera el poder para vengar a su amada asesinada, a cualquier precio. Lo que Olfan le concedió a aquel pobre muchacho fue puro poder diabólico. No resultó fácil contar los muertos."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 368"
+    }
+  }
+}

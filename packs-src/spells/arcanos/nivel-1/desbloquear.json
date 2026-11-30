@@ -1,0 +1,51 @@
+{
+  "_id": "22f9e9b4da755639",
+  "_key": "!items!22f9e9b4da755639",
+  "name": "Desbloquear",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "b39f0c627e2f630c",
+  "sort": 12000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Invierte o avanza un micronódulo de tiempo para abrir o cerrar candados, rejas, cancelas o cualquier otro mecanismo de bloqueo. Las cerraduras más grandes, como el rastrillo de un castillo, necesitan un lanzamiento de al menos GRADO DE PODER 3 para verse afectadas.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 1,
+    "duration": "1 ronda/grado de poder",
+    "target": "Uno que se pueda tocar",
+    "flavorText": "El primer CONJURO dominado por aquellos que atraviesan el mundo prisión de Esquirla."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 341"
+    }
+  }
+}

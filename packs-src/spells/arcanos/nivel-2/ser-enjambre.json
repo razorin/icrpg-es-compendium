@@ -1,0 +1,51 @@
+{
+  "_id": "9197971b0f129c9e",
+  "_key": "!items!9197971b0f129c9e",
+  "name": "Ser enjambre",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "5b81f12190d2bec5",
+  "sort": 23000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Te descompones a nivel molecular, transformándote en un denso enjambre de insectos. Conservas tu forma habitual si lo deseas, pero adquieres todas las capacidades de un pequeño enjambre. El GRADO DE PODER puede prolongar la duración de esta forma o aumentar su masa hasta proporciones terribles.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 2,
+    "duration": "1d4 rondas/grado de poder o 1d4 rondas + 2×tu masa/grado de poder",
+    "target": "Uno mismo",
+    "flavorText": "Anaxamon Anaximander lanzaba este conjuro con tanta frecuencia que su extraña forma se hizo permanente. Aquellos que se atrevieron a asomarse a su capucha verde o a mirar dentro de su único y brillante ojo observaron miles de diminutas cigarras."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 344"
+    }
+  }
+}

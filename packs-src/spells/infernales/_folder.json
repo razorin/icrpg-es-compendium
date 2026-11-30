@@ -1,0 +1,12 @@
+{
+  "_id": "1c4aad6187d5c485",
+  "_key": "!folders!1c4aad6187d5c485",
+  "name": "Infernales",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 300000,
+  "color": "#7a1f1f",
+  "description": "Conjuros de tipo infernal clasificados por nivel de poder.",
+  "flags": {}
+}

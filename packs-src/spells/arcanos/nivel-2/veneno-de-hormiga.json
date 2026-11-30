@@ -1,0 +1,51 @@
+{
+  "_id": "5842e8dfa386d333",
+  "_key": "!items!5842e8dfa386d333",
+  "name": "Veneno de hormiga",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "5b81f12190d2bec5",
+  "sort": 15000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Crea un veneno ultrapotente de la nada. Genera 1 gota por cada GRADO DE PODER. Cada gota, ya sea por contacto o ingerida, inflige 1d6 de daño de dolor ardiente y con picazón. El líquido se puede utilizar en cuchillos o flechas o colocarse en alimentos.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 2,
+    "duration": "Instantáneo",
+    "target": "Uno que se pueda tocar o mediante ingesta",
+    "flavorText": "El veneno conjurado es de naturaleza mágica y está altamente concentrado."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 342"
+    }
+  }
+}

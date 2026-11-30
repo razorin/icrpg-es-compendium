@@ -1,0 +1,89 @@
+{
+  "_id": "b6cdecffdb2fe3b4",
+  "_key": "!actors!b6cdecffdb2fe3b4",
+  "name": "Progenie de Azatoth",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/progenie-de-azatoth.webp",
+  "system": {
+    "description": "Esta... COSA... ni es un ser vivo ni una estatua. Es ambas. Es una efigie de los horrores invisibles que depredan en el universo y la locura que se arremolina en los sueños de la muerte misma.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 8,
+    "health": {
+      "hearts": 3,
+      "max": 30,
+      "damage": 0,
+      "value": 30
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Confusión",
+        "description": ", CONJURO de INT: Todas las criaturas inteligentes en un radio de alcance LEJOS hacen TODAS las tiradas como DIFÍCILES, anulando todas sus habilidades."
+      },
+      {
+        "name": "Devorador de conjuros",
+        "description": "Destruye los conjuros de INT de sus oponentes, eliminándolos de la memoria del lanzador."
+      },
+      {
+        "name": "Telequinesis",
+        "description": "Puede mover objetos, incluso los más grandes, con una PRUEBA de INT. Esos objetos son sus únicas armas físicas."
+      },
+      {
+        "name": "Devorador de recuerdos",
+        "description": ", CONJURO de INT: Este conjuro afecta a una sola víctima y le roba un recuerdo clave de su pasado reciente o lejano, lo que sea más sádico."
+      },
+      {
+        "name": "Aura de ofrendas",
+        "description": "Cualquier criatura en CONTACTO debe hacer una PRUEBA de CAR. Si fracasa, ofrecerá un BOTÍN a Azatoth como tributo."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Progenie de Azatoth",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/progenie-de-azatoth.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 125",
+      "statsRaw": "+8 TODAS LAS TIRADAS",
+      "heartsRaw": "♥ ♥ ♥"
+    }
+  }
+}

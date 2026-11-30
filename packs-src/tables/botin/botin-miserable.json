@@ -1,0 +1,1622 @@
+{
+  "_id": "0416c55d33ec8d42",
+  "_key": "!tables!0416c55d33ec8d42",
+  "name": "Botín miserable",
+  "img": "icons/svg/chest.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "6afa9ae6801b6e95",
+      "_key": "!tables.results!0416c55d33ec8d42.6afa9ae6801b6e95",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Raciones de soldado</strong>: Comida, cura 1d4 PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "567ccd0dec37068c",
+      "_key": "!tables.results!0416c55d33ec8d42.567ccd0dec37068c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Raciones de capitán</strong>: Comida, cura 1d6 PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "387bb91ebb57a0a6",
+      "_key": "!tables.results!0416c55d33ec8d42.387bb91ebb57a0a6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bolsa de monedas</strong>: Dinero, 1d10 monedas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "468af676e728ca3f",
+      "_key": "!tables.results!0416c55d33ec8d42.468af676e728ca3f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Zurrón de monedas</strong>: Dinero, 2d10 monedas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a28c7bd059a27bda",
+      "_key": "!tables.results!0416c55d33ec8d42.a28c7bd059a27bda",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espada común</strong>: Arma, hoja de acero estándar con signos de mucho uso.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "93ca82ecb4a09812",
+      "_key": "!tables.results!0416c55d33ec8d42.93ca82ecb4a09812",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escudo usado</strong>: Armadura, +2 DEF, muy desgastado, se romperá al tercer impacto.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1b0018a978030f50",
+      "_key": "!tables.results!0416c55d33ec8d42.1b0018a978030f50",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Herramientas de mecánico</strong>: OBJETO, martillo, llave inglesa, tira FÁCIL en tareas mecánicas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "26e00091792851b6",
+      "_key": "!tables.results!0416c55d33ec8d42.26e00091792851b6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Casco común</strong>: Armadura, +1 DEF.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d729b71b6231ab7f",
+      "_key": "!tables.results!0416c55d33ec8d42.d729b71b6231ab7f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ropa de trabajador</strong>: Armadura, +1 DEF, mono, guantes y gorro resistentes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eb0e9504481dc671",
+      "_key": "!tables.results!0416c55d33ec8d42.eb0e9504481dc671",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Caja de monedas</strong>: Dinero, 3d12 monedas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e243cc9155eb47d1",
+      "_key": "!tables.results!0416c55d33ec8d42.e243cc9155eb47d1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Farol</strong>: Objeto, fácil de encender, alumbra todo a alcance CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b9f5e4f1b49005e3",
+      "_key": "!tables.results!0416c55d33ec8d42.b9f5e4f1b49005e3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Crampones</strong>: Objeto, al escalar una zona, cualquiera que te siga tira FÁCIL.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "81df1cb8ca0dae46",
+      "_key": "!tables.results!0416c55d33ec8d42.81df1cb8ca0dae46",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cuerda de 15 m</strong>: Objeto, 15 m de cuerda enrollada de fibra resistente.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "858fa7873c288062",
+      "_key": "!tables.results!0416c55d33ec8d42.858fa7873c288062",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Palanca</strong>: Objeto, barra de hierro de 1 m con un gancho, tira FÁCIL al forzar las puertas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6334a016f044b2b1",
+      "_key": "!tables.results!0416c55d33ec8d42.6334a016f044b2b1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Botiquín de primeros auxilios</strong>: OBJETO, gastar para dar a un aliado MORIBUNDO 1 PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3ad57f9f4dc29146",
+      "_key": "!tables.results!0416c55d33ec8d42.3ad57f9f4dc29146",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escalera</strong>: Objeto, una escalera de madera con 12 peldaños, 3,5 m de altura.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ef0dbb212e0b8ef1",
+      "_key": "!tables.results!0416c55d33ec8d42.ef0dbb212e0b8ef1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Capa de lana</strong>: Armadura, +1 DEF, una típica capa con capucha para el invierno.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "66f9656f2330dcef",
+      "_key": "!tables.results!0416c55d33ec8d42.66f9656f2330dcef",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Odre de gar rancio</strong>: Comida, consúmelo para hacer tu próxima tirada FÁCIL.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1a2e6ba9b8a303f8",
+      "_key": "!tables.results!0416c55d33ec8d42.1a2e6ba9b8a303f8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cepo de caza</strong>: Objeto, trampa reutilizable con resorte, inmoviliza, hace 1 PG de daño.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c79bc2d62f278dbb",
+      "_key": "!tables.results!0416c55d33ec8d42.c79bc2d62f278dbb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gema polvorienta</strong>: Objeto, vale 1d100 monedas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "249b568785e13789",
+      "_key": "!tables.results!0416c55d33ec8d42.249b568785e13789",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Antorcha</strong>: Objeto, palo empapado en aceite y envuelto en tela, ilumina CERCA 1d8 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eecfb167e32b39e3",
+      "_key": "!tables.results!0416c55d33ec8d42.eecfb167e32b39e3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Kit de remaches</strong>: OBJETO, un pequeño martillo y punzón, en cuero o madera.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5e735a2a21c165d0",
+      "_key": "!tables.results!0416c55d33ec8d42.5e735a2a21c165d0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Frasco de humo</strong>: Objeto, crea una nube de humo, radio de alcance CERCA, 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "811dc2bd94c0d72f",
+      "_key": "!tables.results!0416c55d33ec8d42.811dc2bd94c0d72f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Muslo de pavo</strong>: Comida, cura 1d10 PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bad848af8c8ded3c",
+      "_key": "!tables.results!0416c55d33ec8d42.bad848af8c8ded3c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Elixir estimulante</strong>: Comida, en tu turno muévete a alcance LEJOS como si fuera CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "40821359ea898702",
+      "_key": "!tables.results!0416c55d33ec8d42.40821359ea898702",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Libro en blanco</strong>: Objeto, tipo diario, con una pluma enfundada.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "78f5b051eef29865",
+      "_key": "!tables.results!0416c55d33ec8d42.78f5b051eef29865",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cortador de metal</strong>: Objeto, cizalla para cortar barrotes, tirada de ESFUERZO SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0a8695f8b1a9a7ed",
+      "_key": "!tables.results!0416c55d33ec8d42.0a8695f8b1a9a7ed",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tienda de campaña pequeña</strong>: Objeto, aloja a 3 individuos, se empaqueta en un bulto pequeño.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a4b776c729dee643",
+      "_key": "!tables.results!0416c55d33ec8d42.a4b776c729dee643",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Lona</strong>: Objeto, un cuadrado de tela resistente de una longitud similar a alcance CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "57bc1cd3b3a097b6",
+      "_key": "!tables.results!0416c55d33ec8d42.57bc1cd3b3a097b6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Paracaídas desgastado</strong>: Objeto, despliégalo al caer para anular el daño, 1 % de fallo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "527b592eeac235d2",
+      "_key": "!tables.results!0416c55d33ec8d42.527b592eeac235d2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Alijo de monedas</strong>: Dinero, 2d100 monedas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8a257d8e838be759",
+      "_key": "!tables.results!0416c55d33ec8d42.8a257d8e838be759",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arco largo desgastado</strong>: Arma, tiene un 10 % de probabilidad de romperse al usarlo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7107bba5a7582d4d",
+      "_key": "!tables.results!0416c55d33ec8d42.7107bba5a7582d4d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Munición común</strong>: Munición, estándar, 10 unidades, tirada para determinar el tipo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "34f896b33eed3894",
+      "_key": "!tables.results!0416c55d33ec8d42.34f896b33eed3894",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Daga común</strong>: Arma, arrojadiza, perforante, rápida.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8ea1b204d77affa8",
+      "_key": "!tables.results!0416c55d33ec8d42.8ea1b204d77affa8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Lanza de piquero</strong>: Arma, su alcance es CERCA, no se puede lanzar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d1151f027879f7b2",
+      "_key": "!tables.results!0416c55d33ec8d42.d1151f027879f7b2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Botador</strong>: Objeto, una vara resistente que tiene alcance LEJOS, muy difícil de llevar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "191f5412abddfe12",
+      "_key": "!tables.results!0416c55d33ec8d42.191f5412abddfe12",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Equipo de pesca</strong>: Objeto, aparejos y caña de pescar básicos de bajo coste.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8d403b7e83f8f5d5",
+      "_key": "!tables.results!0416c55d33ec8d42.8d403b7e83f8f5d5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Utensilios de cocina</strong>: Objeto, cura 5 PG POR ENCIMA del máximo del CORAZÓN al acampar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c2c65a761d63398b",
+      "_key": "!tables.results!0416c55d33ec8d42.c2c65a761d63398b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Imán grande</strong>: Objeto, potente imán que puede sostener hasta 45 kg de metal.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eed5bcbffa126c74",
+      "_key": "!tables.results!0416c55d33ec8d42.eed5bcbffa126c74",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sierra para metales</strong>: Objeto, corta metal y madera muy lentamente y con precisión.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        40,
+        40
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7f30d5b1729d178f",
+      "_key": "!tables.results!0416c55d33ec8d42.7f30d5b1729d178f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Comida de viajero</strong>: Comida, cura hasta a 5 personas con 1 CORAZÓN.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "521c49889b1eebec",
+      "_key": "!tables.results!0416c55d33ec8d42.521c49889b1eebec",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Abrigo forrado de piel</strong>: Armadura, +1 DEF, ignora los efectos del frío extremo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6c6c16e5a3361e39",
+      "_key": "!tables.results!0416c55d33ec8d42.6c6c16e5a3361e39",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guantes a prueba de corrosión</strong>: Armadura, +1 DEF, cuero inmune al ácido o corrosivos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        43,
+        43
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cea2e9f4678ab3d0",
+      "_key": "!tables.results!0416c55d33ec8d42.cea2e9f4678ab3d0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Estandarte de guerra</strong>: Objeto, un estandarte de lona en un poste de 3 m, sin emblemas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        44,
+        44
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7282144377b31eed",
+      "_key": "!tables.results!0416c55d33ec8d42.7282144377b31eed",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ancla</strong>: Objeto, un ancla de hierro y una cadena de 15 m para barcos de tamaño mediano.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "62cd5749ab35fa66",
+      "_key": "!tables.results!0416c55d33ec8d42.62cd5749ab35fa66",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ropa de alta cuna</strong>: Armadura, +1 DEF, ropa formal de alta gama y a medida.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8bc1ec98e3d23398",
+      "_key": "!tables.results!0416c55d33ec8d42.8bc1ec98e3d23398",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Jarra de aceite usado</strong>: Objeto, residuos de trabajos de mecánica, inflamable y resbaladizo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        47,
+        47
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4824b3999a8e4d71",
+      "_key": "!tables.results!0416c55d33ec8d42.4824b3999a8e4d71",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bocina</strong>: Objeto, un cuerno cónico con empuñadura, propaga un grito el doble de LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        48,
+        48
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fa20d2b101a096fa",
+      "_key": "!tables.results!0416c55d33ec8d42.fa20d2b101a096fa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cabrestante de trinquete</strong>: Objeto, tira de objetos MUY PESADOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        49,
+        49
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5a2a414e72ac9b42",
+      "_key": "!tables.results!0416c55d33ec8d42.5a2a414e72ac9b42",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Púas para armadura</strong>: Objeto, añádelas a una armadura, los atacantes sufren 1 PG por impacto.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        50,
+        50
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bb5321991fa5f23e",
+      "_key": "!tables.results!0416c55d33ec8d42.bb5321991fa5f23e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Flechas maestras</strong>: Munición, duplica ESFUERZO de ARMA al impactar, 3 unidades.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        51,
+        51
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "881bc048d9b88031",
+      "_key": "!tables.results!0416c55d33ec8d42.881bc048d9b88031",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Jarra con moscas</strong>: Objeto, gran jarra de vidrio llena de moscas, restos de un trabajo científico.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        52,
+        52
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ab4a26240380aa09",
+      "_key": "!tables.results!0416c55d33ec8d42.ab4a26240380aa09",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Costillar de res, asado</strong>: Comida, cura a 3 personas 1d12 PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        53,
+        53
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5f31d13412a8db5f",
+      "_key": "!tables.results!0416c55d33ec8d42.5f31d13412a8db5f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Calavera deforme</strong>: Objeto, un artefacto extraño guardado por alguien excéntrico.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        54,
+        54
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cb968d348bdbbd2e",
+      "_key": "!tables.results!0416c55d33ec8d42.cb968d348bdbbd2e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Plataforma rodante</strong>: Objeto, metálica, con 4 pequeñas ruedas, para transportar carga.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        55,
+        55
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "42d54e8ec32ddbc9",
+      "_key": "!tables.results!0416c55d33ec8d42.42d54e8ec32ddbc9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Jarra tallada grande</strong>: Objeto, una jarra de gar hecha a mano, de bella factura.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        56,
+        56
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1b683be198969cde",
+      "_key": "!tables.results!0416c55d33ec8d42.1b683be198969cde",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gema luminosa</strong>: Objeto, vale 3d100 monedas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "076497f4b682d78d",
+      "_key": "!tables.results!0416c55d33ec8d42.076497f4b682d78d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Botas de herrero</strong>: Armadura, +1 DEF, inmune al fuego y superficies calientes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        58,
+        58
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3714a31b2a46073e",
+      "_key": "!tables.results!0416c55d33ec8d42.3714a31b2a46073e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bengala de señalización</strong>: Objeto, de magnesio, arde en un amarillo intenso, incluso bajo agua.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        59,
+        59
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4702f721644152ee",
+      "_key": "!tables.results!0416c55d33ec8d42.4702f721644152ee",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cuerno de señalización</strong>: Objeto, cuando suena se puede oír en 1,5 km.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        60,
+        60
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4c77205f651847cc",
+      "_key": "!tables.results!0416c55d33ec8d42.4c77205f651847cc",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sidra de gar de alta graduación alcohólica</strong>: Comida, ignora los próximos 10 PG que recibas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        61,
+        61
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b53d804c0b959462",
+      "_key": "!tables.results!0416c55d33ec8d42.b53d804c0b959462",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mira de cristal</strong>: Objeto, se acopla a un arma a distancia, +1 DES cuando se usa esa arma.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ea3f692aa9d5d3ca",
+      "_key": "!tables.results!0416c55d33ec8d42.ea3f692aa9d5d3ca",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Enorme polea de carga</strong>: Objeto, se usa con cuerda para izar fácilmente objetos enormes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a7ece5c27cd66760",
+      "_key": "!tables.results!0416c55d33ec8d42.a7ece5c27cd66760",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra imán</strong>: Objeto, cubo muy pesado, de hierro sólido, con una anilla en la parte superior.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        64,
+        64
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2447c6d7c1922ceb",
+      "_key": "!tables.results!0416c55d33ec8d42.2447c6d7c1922ceb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Barra de acero</strong>: Objeto, resto de alguna máquina, 1 m de largo, casi irrompible.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        65,
+        65
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8551ecfcdbd08041",
+      "_key": "!tables.results!0416c55d33ec8d42.8551ecfcdbd08041",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Equipo de hombre rana</strong>: Objeto, máscara, aletas y bolsa de aire, 4 RONDAS, reutilizable.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        66,
+        66
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "79ecab74ed0efe41",
+      "_key": "!tables.results!0416c55d33ec8d42.79ecab74ed0efe41",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Herramientas de minería</strong>: Objeto, permite tiradas FÁCILES al excavar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        67,
+        67
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f347ea25e0fdfc3e",
+      "_key": "!tables.results!0416c55d33ec8d42.f347ea25e0fdfc3e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cadena de oro</strong>: Objeto, perteneció a gente rica, vale 1d100 × 5 monedas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        68,
+        68
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "598d0e7f0c530b43",
+      "_key": "!tables.results!0416c55d33ec8d42.598d0e7f0c530b43",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Barril de gar dorado</strong>: Comida, 2 PG hasta para 50 personas, una vez abierto se agria en 1 día.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        69,
+        69
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fe3e9a781c4b88b4",
+      "_key": "!tables.results!0416c55d33ec8d42.fe3e9a781c4b88b4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Traje de pájaro</strong>: Armadura, +1 DEF, disfraz de plumas y máscara para ocasiones festivas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        70,
+        70
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c04e68ebb25289e3",
+      "_key": "!tables.results!0416c55d33ec8d42.c04e68ebb25289e3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pala</strong>: Objeto, una pala resistente de acero y madera.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        71,
+        71
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b5ce093a52ecd3fd",
+      "_key": "!tables.results!0416c55d33ec8d42.b5ce093a52ecd3fd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Candado y llave</strong>: Objeto, cerradura de acero reforzado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        72,
+        72
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a9f27231d2924629",
+      "_key": "!tables.results!0416c55d33ec8d42.a9f27231d2924629",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Capa de camuflaje</strong>: Armadura, +1 DEF, de hojas, tiradas FÁCILES de sigilo en la naturaleza.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        73,
+        73
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "66e4d2e1f3f8cdea",
+      "_key": "!tables.results!0416c55d33ec8d42.66e4d2e1f3f8cdea",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ballesta rápida</strong>: Arma, 10 % de probabilidad de disparar un segundo VIROTE cuando se usa.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        74,
+        74
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "976f6043129be89a",
+      "_key": "!tables.results!0416c55d33ec8d42.976f6043129be89a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vial de ácido</strong>: Objeto, algunos mililitros de ácido clorhídrico concentrado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        75,
+        75
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c029c099d32100e3",
+      "_key": "!tables.results!0416c55d33ec8d42.c029c099d32100e3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arnés de explorador</strong>: Armadura, +1 DEF, amplía la capacidad de carga a 12 piezas de BOTÍN.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        76,
+        76
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4544ad40c9008a7f",
+      "_key": "!tables.results!0416c55d33ec8d42.4544ad40c9008a7f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cebo de cazador</strong>: Objeto, sustancia imperecedera que atrae fauna en un radio de 1,5 km.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        77,
+        77
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f6e83271d3e2883e",
+      "_key": "!tables.results!0416c55d33ec8d42.f6e83271d3e2883e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fuelle de herrero</strong>: Objeto, enorme fuelle para avivar un fuego hasta temperaturas increíbles.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        78,
+        78
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "70f58dd1694e2118",
+      "_key": "!tables.results!0416c55d33ec8d42.70f58dd1694e2118",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pequeño saco de esferas</strong>: Objeto, son de acero inoxidable y varios tamaños.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        79,
+        79
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d08737da237e180c",
+      "_key": "!tables.results!0416c55d33ec8d42.d08737da237e180c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cencerro de cabra</strong>: Objeto, collar de cuero con un cencerro de hierro, tamaño ajustable.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        80,
+        80
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f8af91168fad0c08",
+      "_key": "!tables.results!0416c55d33ec8d42.f8af91168fad0c08",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Camilla médica</strong>: Objeto, transporta a un aliado caído sin hacer PRUEBAS de FUE.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        81,
+        81
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5c80e6509109f72b",
+      "_key": "!tables.results!0416c55d33ec8d42.5c80e6509109f72b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gambesón</strong>: Armadura, +1 DEF, aumenta la armadura máxima que se puede llevar a 11.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        82,
+        82
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1fae32c0e7d06913",
+      "_key": "!tables.results!0416c55d33ec8d42.1fae32c0e7d06913",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Un buen bistec</strong>: Comida, cura todos tus PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        83,
+        83
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3a98b0630dae5e64",
+      "_key": "!tables.results!0416c55d33ec8d42.3a98b0630dae5e64",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Chaleco salvavidas</strong>: Objeto, se utiliza para evitar la fatiga al nadar o ahogarse en aguas bravas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        84,
+        84
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f311bbb9d6d2ff31",
+      "_key": "!tables.results!0416c55d33ec8d42.f311bbb9d6d2ff31",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Baraja de cartas</strong>: Objeto, juega a numerosos juegos o realiza trucos de magia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        85,
+        85
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "82d2d361ae056940",
+      "_key": "!tables.results!0416c55d33ec8d42.82d2d361ae056940",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Kit de carnicería</strong>: Objeto, paño enrollado con numerosos cuchillos, ganchos y hachuelas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        86,
+        86
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c4529b294cadff20",
+      "_key": "!tables.results!0416c55d33ec8d42.c4529b294cadff20",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vaporizador agrícola</strong>: Objeto, una bomba manual llena de una mezcla de vinagre.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        87,
+        87
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a322bec64d2087f2",
+      "_key": "!tables.results!0416c55d33ec8d42.a322bec64d2087f2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arreos de monta</strong>: Objeto, arneses de cuero y silla para cualquier bestia de montura.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        88,
+        88
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d2e546461a702fb7",
+      "_key": "!tables.results!0416c55d33ec8d42.d2e546461a702fb7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Kit de reparación de armaduras</strong>: OBJETO, suministros reutilizables y herramientas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        89,
+        89
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "22d8cebb6db43ec4",
+      "_key": "!tables.results!0416c55d33ec8d42.22d8cebb6db43ec4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Equipo de navegación</strong>: Objeto, catalejo y cartas de navegación, las tiradas son FÁCILES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        90,
+        90
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ec733af84cd60006",
+      "_key": "!tables.results!0416c55d33ec8d42.ec733af84cd60006",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Amuleto sagrado de plata</strong>: Objeto, propiedades de la plata, un símbolo inspirador del bien.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        91,
+        91
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "365ca0c9e7108f8d",
+      "_key": "!tables.results!0416c55d33ec8d42.365ca0c9e7108f8d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gema cósmica</strong>: Objeto, vale 1000 monedas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "777129f7f30cdea9",
+      "_key": "!tables.results!0416c55d33ec8d42.777129f7f30cdea9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Elixir elemental</strong>: Comida, encanta un objeto y consume el elixir, recibe una propiedad elemental.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        93,
+        93
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "585487fc57522301",
+      "_key": "!tables.results!0416c55d33ec8d42.585487fc57522301",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Manual de artes marciales</strong>: Objeto, cuando luchas con las manos desnudas, haz daño de ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        94,
+        94
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ede54b682f7afa98",
+      "_key": "!tables.results!0416c55d33ec8d42.ede54b682f7afa98",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mapa del lugar</strong>: Objeto, recopila todas las localizaciones relevantes en un radio de 40 km.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        95,
+        95
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "171725efc6c90f90",
+      "_key": "!tables.results!0416c55d33ec8d42.171725efc6c90f90",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vial de determinación</strong>: Comida, bebe y añade ESFUERZO SUPREMO a tu próximo INTENTO con éxito.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        96,
+        96
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "90422006325fea75",
+      "_key": "!tables.results!0416c55d33ec8d42.90422006325fea75",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Kit de alquimista</strong>: Objeto, haz 1 CORAZÓN de ESFUERZO, produces una poción de 1 uso.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dd38221e56bbb075",
+      "_key": "!tables.results!0416c55d33ec8d42.dd38221e56bbb075",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sello del Imperium</strong>: Armadura, +1 DEF, distintivo de un alto rango del orden cósmico.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4a52b8d2d2185789",
+      "_key": "!tables.results!0416c55d33ec8d42.4a52b8d2d2185789",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra rúnica</strong>: Objeto, si mueres en batalla, regresas desde Asgard... pero ¿cómo?",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        99,
+        99
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1190a94d5790fc20",
+      "_key": "!tables.results!0416c55d33ec8d42.1190a94d5790fc20",
+      "type": "text",
+      "name": "",
+      "description": "<strong>La luz de los dioses</strong>: Objeto, destruye esta gema, reanima a un aliado MORIBUNDO con PG totales.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d100",
+  "folder": "3a7989f3956262c3",
+  "sort": 23000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 386"
+    }
+  }
+}

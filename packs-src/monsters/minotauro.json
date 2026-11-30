@@ -1,0 +1,81 @@
+{
+  "_id": "04c6da3241887de5",
+  "_key": "!actors!04c6da3241887de5",
+  "name": "Minotauro",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/minotauro.webp",
+  "system": {
+    "description": "Creados por la magia antigua como una especie de guardianes esclavizados, fueron una vez humanos. Ahora, la rabia en sus confusas mentes los hace salvajes, especialmente cuando ven seres que les recuerdan a sí mismos. No son malvados, simplemente están enfurecidos y sometidos por conjuros poderosos.",
+    "attributes": {
+      "all": 0,
+      "strength": 3,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 3,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 3,
+      "max": 30,
+      "damage": 0,
+      "value": 30
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Hacha de guerra",
+        "description": "Daño de ARMA, un arma enorme y brutal."
+      },
+      {
+        "name": "Carga frontal",
+        "description": "Se mueve en línea recta hacia un objetivo a alcance LEJOS, aplastando lo que encuentre a su paso. Todos los enemigos en su camino tiran DES para evitar la carga; si no, reciben impacto SUPREMO."
+      },
+      {
+        "name": "Cercenar",
+        "description": "Afianzando y haciendo girar su enorme hacha, el minotauro impacta a TODOS los enemigos en CONTACTO con un ataque de ARMA."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Minotauro",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/minotauro.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 135",
+      "statsRaw": "+3 FUE, +3 ESFUERZO DE ARMA",
+      "heartsRaw": "♥ ♥ ♥"
+    }
+  }
+}

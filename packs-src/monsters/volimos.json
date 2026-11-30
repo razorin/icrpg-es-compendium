@@ -1,0 +1,81 @@
+{
+  "_id": "58163cbc6c8c546a",
+  "_key": "!actors!58163cbc6c8c546a",
+  "name": "Volimos",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/volimos.webp",
+  "system": {
+    "description": "Los limos voladores, comúnmente llamados volimos, han atormentado a la gente de bien durante eones. Son formas de vida primordiales, movidas solo por el hambre. Se reproducen por división, un proceso que solo se da en combate. Razón por la que tienden a luchar, entrometerse y mordisquear todo cuanto hacen hombres y bestias.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 1,
+    "health": {
+      "hearts": 1,
+      "max": 10,
+      "damage": 0,
+      "value": 10
+    },
+    "extraAction": "+1 todas las tiradas/volimo",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Mordisco",
+        "description": "CONTACTO, ESFUERZO de ARMA."
+      },
+      {
+        "name": "Seres de los elementos",
+        "description": "Fuego, hielo, tierra, metal, madera, aire y demás. Fusionarse con su elemento los cura hasta el máximo de PG."
+      },
+      {
+        "name": "Dividir y destruir",
+        "description": "Si un volimo queda reducido a menos de 3 PG, pero no muere, se dividirá en 2 volimos, cada uno con 1 CORAZÓN lleno de PG."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Volimos",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/volimos.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 131",
+      "statsRaw": "+1 TODAS LAS TIRADAS/VOLIMO",
+      "heartsRaw": "♥"
+    }
+  }
+}

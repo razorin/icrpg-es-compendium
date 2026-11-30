@@ -1,0 +1,342 @@
+{
+  "_id": "67ba69af25186bfa",
+  "_key": "!tables!67ba69af25186bfa",
+  "name": "Equipo de los héroes de Warp Shell",
+  "img": "icons/svg/cowled.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "4fbdb42fd150ee00",
+      "_key": "!tables.results!67ba69af25186bfa.4fbdb42fd150ee00",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Soldado</strong>: Espada de duranio, escudo común, kit de armadura, suministros, armadura común.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c26a1d4d4f0420db",
+      "_key": "!tables.results!67ba69af25186bfa.c26a1d4d4f0420db",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Iniciado</strong>: Libro de los secretos, machete, pistola de energía, piedra de fuego, catalejo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "00a653b25c28a9de",
+      "_key": "!tables.results!67ba69af25186bfa.00a653b25c28a9de",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Nómada</strong>: Riel químico, armadura común, suministros, equipo de trampero, daga, espada de duranio, kit de armas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0c683547ff2d4599",
+      "_key": "!tables.results!67ba69af25186bfa.0c683547ff2d4599",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sitiador</strong>: Lanza de arco, pistola de partículas, kit de armas, escudo común, cuerda y gancho.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1d1e55954d8c1433",
+      "_key": "!tables.results!67ba69af25186bfa.1d1e55954d8c1433",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Conjurador</strong>: Pistola de energía, libro de conjuros, utensilios de mecánico, catalejo, libro de los secretos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1f886fcfddd9de43",
+      "_key": "!tables.results!67ba69af25186bfa.1f886fcfddd9de43",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cazador</strong>: Arco y fusil de energía, machete, equipo de trampero, armadura común, suministros.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b2dda778a07d1307",
+      "_key": "!tables.results!67ba69af25186bfa.b2dda778a07d1307",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arquero de guerra</strong>: Arco de energía, munición mágica, sierra desgarradora, suministros, armadura común, utensilios de <em>hacker</em>.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f60eae7158342faa",
+      "_key": "!tables.results!67ba69af25186bfa.f60eae7158342faa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Triturador</strong>: Espada de energía, espada explosiva, escudo común, armadura común, anillo de vigor.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3f936d02edbc69b2",
+      "_key": "!tables.results!67ba69af25186bfa.3f936d02edbc69b2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Marginado</strong>: Cuentas de meditación, bastón para caminar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c490009db4516c8d",
+      "_key": "!tables.results!67ba69af25186bfa.c490009db4516c8d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ladrón</strong>: Guantes de la codicia, cuerda y gancho, hoja de energía, lanzador Gauss, utensilios de cerrajero.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d588837e2dc304ec",
+      "_key": "!tables.results!67ba69af25186bfa.d588837e2dc304ec",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Minero</strong>: Pico de guerra, hacha arrojadiza, escudo y armadura común, equipo de minero, anillo de furia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "65d15c19d5c70572",
+      "_key": "!tables.results!67ba69af25186bfa.65d15c19d5c70572",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sanador</strong>: Pistola de energía, daga, cuentas de meditación, utensilios de médico, instrumento (girarco).",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "afc3738d5737df81",
+      "_key": "!tables.results!67ba69af25186bfa.afc3738d5737df81",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mago</strong>: Espada de energía, piedra de fuego, libro de conjuros, suministros, utensilios de orientación.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e33fa63b54e7fb7c",
+      "_key": "!tables.results!67ba69af25186bfa.e33fa63b54e7fb7c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guerrero</strong>: Espadón de duranio, fusil de energía, escudo común, armadura común, anillo de vigor.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cc98fd39fb6b5219",
+      "_key": "!tables.results!67ba69af25186bfa.cc98fd39fb6b5219",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Francotirador</strong>: Riel químico, pistola de energía, espada-pistola, botas maestras, cuerda y gancho, munición mágica.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8263999a65a15963",
+      "_key": "!tables.results!67ba69af25186bfa.8263999a65a15963",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Lunático</strong>: Pipa, ropa de calidad, libro de conjuros, instrumento (teclado), muñeca parlante.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fe1876ef74ac4aa1",
+      "_key": "!tables.results!67ba69af25186bfa.fe1876ef74ac4aa1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Errante</strong>: Sin armas, anillo de furia, suministros.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d4238193ba6a8b09",
+      "_key": "!tables.results!67ba69af25186bfa.d4238193ba6a8b09",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Duelista</strong>: Espada de energía, kit de armas, 50 monedas, utensilios de armero, armadura común.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "debe5b5b3857f666",
+      "_key": "!tables.results!67ba69af25186bfa.debe5b5b3857f666",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Prisionero</strong>: Sin equipo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a8f66e948371d75c",
+      "_key": "!tables.results!67ba69af25186bfa.a8f66e948371d75c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>De alta cuna</strong>: Anillo de vigor, piedra de fuego, espada mágica de duranio, libro de conjuros, ropa de calidad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "8d2a100bb0d959a9",
+  "sort": 15000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 379"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "a143d3fc8457a139",
+  "_key": "!items!a143d3fc8457a139",
+  "name": "Mantra del miedo",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "51367b1a40f30fb2",
+  "sort": 79000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Este CONJURO de acción lenta somete a sus víctimas con un terror paralizante. Cómo funciona la magia es un misterio, porque crea miedo en una ubicación en lugar de sobre una criatura. Lanza la maldición. En 1 RONDA, un área en un radio CERCA de ese lugar se llenará de terribles horrores. Cualquier cosa que entre en esa área usará su próximo MOVIMIENTO máximo para huir.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 2,
+    "duration": "1d6 rondas/grado de poder",
+    "target": "Una ubicación que se pueda tocar, radio CERCA",
+    "flavorText": "Los gerblins se dispersaron como ratas, gritando y chillando, dejando caer sus armas andrajosas. Todos estábamos desconcertados, hasta que vimos esa sonrisa siniestra en el rostro de Zeke."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 363"
+    }
+  }
+}

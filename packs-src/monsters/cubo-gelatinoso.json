@@ -1,0 +1,85 @@
+{
+  "_id": "ac4f8fd1a09330b3",
+  "_key": "!actors!ac4f8fd1a09330b3",
+  "name": "Cubo gelatinoso",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/cubo-gelatinoso.webp",
+  "system": {
+    "description": "Estos moradores de la oscuridad se deslizan silenciosamente en un eterno e incansable esfuerzo por disolver cada escombro y resto que encuentran a su paso. Los impulsa la magia maligna y carecen de alma… son amasijos de material lubricando las profundidades con una muerte ácida.",
+    "attributes": {
+      "all": 0,
+      "strength": 5,
+      "dexterity": 0,
+      "constitution": 5,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 3,
+      "max": 30,
+      "damage": 0,
+      "value": 30
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Movimiento",
+        "description": "El cubo gelatinoso utiliza su acción para moverse a un lugar de alcance CERCA. Elegirá una dirección aleatoria o se moverá hacia el sonido y la luz."
+      },
+      {
+        "name": "Absorción ácida y pegajosa",
+        "description": "Cualquier cosa que toque un cubo gelatinoso, que no sea piedra, se pega a él. En 1d4 RONDAS, si el objeto, criatura o humanoide no ha escapado, es atrapado en el interior del cubo."
+      },
+      {
+        "name": "Absorbido",
+        "description": "Una vez absorbidos, se recibe daño ácido SUPREMO cada TURNO que se esté en el interior. Independientemente de los CORAZONES, después de 4 RONDAS cualquier cosa atrapada muere por asfixia."
+      },
+      {
+        "name": "Botín en su interior",
+        "description": "Los objetos y cofres protegidos mágicamente pueden sobrevivir dentro del cubo."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Cubo gelatinoso",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/cubo-gelatinoso.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 140",
+      "statsRaw": "+5 FUE, +5 CON",
+      "heartsRaw": "♥ ♥ ♥"
+    }
+  }
+}

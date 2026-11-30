@@ -1,0 +1,51 @@
+{
+  "_id": "b7d9de0e3541c41b",
+  "_key": "!items!b7d9de0e3541c41b",
+  "name": "Otra vez",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "b4ce01b6041a2603",
+  "sort": 54000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Este poderoso CONJURO puede alterar la esencia misma del tiempo. Es la simple e increíble capacidad de decir en voz alta «vuelve a suceder». Por cada GRADO DE PODER lanzado, durante la siguiente RONDA y en cualquier momento, puedes hacer que un suceso se repita.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 3,
+    "duration": "1 suceso/grado de poder",
+    "target": "A la vista",
+    "flavorText": "Alterar el tiempo conlleva efectos imposibles y desastrosos. Limitarse a repetir un solo momento es insignificante en comparación, pero es efectivo."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 354"
+    }
+  }
+}

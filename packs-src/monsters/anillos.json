@@ -1,0 +1,85 @@
+{
+  "_id": "bf27c96997a34eee",
+  "_key": "!actors!bf27c96997a34eee",
+  "name": "Anillos",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/anillos.webp",
+  "system": {
+    "description": "La entidad más abstracta en el multiverso es un conjunto de anillos. Están hechos de duranio puro, posiblemente la primera manifestación de este metal. Cuando se proponen hacer algo, pueden ser muy difíciles de detener. La verdadera cuestión es qué pretenden y por qué, lo que sigue siendo un auténtico misterio.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 1,
+    "health": {
+      "hearts": 0,
+      "max": 0,
+      "damage": 0,
+      "value": 0
+    },
+    "extraAction": "+1 todas las tiradas/anillo; Indestructible",
+    "extraHealth": "Indestructible",
+    "monsterActions": [
+      {
+        "name": "Tallar",
+        "description": "Los anillos forman una máquina perforadora que puede abrirse paso por cualquier materia sólida, a 1d20 metros por RONDA."
+      },
+      {
+        "name": "Movimiento",
+        "description": "Los anillos se separan y se vuelven a unir en una nueva ubicación. Su alcance es el DOBLE de LEJOS."
+      },
+      {
+        "name": "Guardia",
+        "description": "Una barrera de anillos entrelazados. Dentro de esta estructura, hasta 4 criaturas humanoides obtienen +10 ARMADURA."
+      },
+      {
+        "name": "Cuántos anillos",
+        "description": "Formado por 3d12 anillos."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Anillos",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/anillos.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 138",
+      "statsRaw": "+1 TODAS LAS TIRADAS/ANILLO, INDESTRUCTIBLE",
+      "heartsRaw": ""
+    }
+  }
+}

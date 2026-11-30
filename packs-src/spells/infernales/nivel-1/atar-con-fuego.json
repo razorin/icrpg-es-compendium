@@ -1,0 +1,51 @@
+{
+  "_id": "26b3f809d2acfdca",
+  "_key": "!items!26b3f809d2acfdca",
+  "name": "Atar con fuego",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "9c1a14de46d28450",
+  "sort": 66000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Haces aparecer ataduras ígneas que inmovilizan y atormentan a tu enemigo. El objetivo no puede moverse y recibe 1d10 de daño de MAGIA por GRADO DE PODER. Si el objetivo procede de otra dimensión, en su lugar recibe daño SUPREMO, a menos que provenga de Llamaradas.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 1,
+    "duration": "1d4 rondas",
+    "target": "Uno CERCA",
+    "flavorText": "El necio que ata a engendros de llamas de tal manera no solo quedará en ridículo, sino que será condenado a una muerte a fuego lento."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 359"
+    }
+  }
+}

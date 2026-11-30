@@ -1,0 +1,85 @@
+{
+  "_id": "ef598b6b782f47db",
+  "_key": "!actors!ef598b6b782f47db",
+  "name": "Asesino espinoso",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/asesino-espinoso.webp",
+  "system": {
+    "description": "El mal de las Tierras Muertas ha envenenado las plantas en aquel lugar, impregnándolas de baba viscosa y un hambre mortal. Se rumorea que los hombres pez de K’Tul incluso sacrifican a sus prisioneros a estos horrores.",
+    "attributes": {
+      "all": 8,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 2,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 4,
+      "max": 40,
+      "damage": 0,
+      "value": 40
+    },
+    "extraAction": "3 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Enredadera punzante",
+        "description": "Daño por ARMA y enreda a su víctima con FUE."
+      },
+      {
+        "name": "Mandíbulas trituradoras",
+        "description": "En CONTACTO. Daño SUPREMO. Si el mordisco inflige 10+, la víctima es engullida."
+      },
+      {
+        "name": "Ortigas flotantes",
+        "description": "Nube de espinas. Criaturas a alcance LEJOS reciben daño de ARMA si no superan una tirada de DES."
+      },
+      {
+        "name": "Brote",
+        "description": "Si está cerca de la muerte, «disparará» un brote de esporas. Este brote tiene alcance LEJOS y generará un nuevo asesino espinoso con 2 CORAZONES."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Asesino espinoso",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/asesino-espinoso.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 137",
+      "statsRaw": "+8 CARACTERÍSTICAS, +2 ESFUERZO, 3 ACCIONES/TURNO",
+      "heartsRaw": "♥ ♥ ♥ ♥"
+    }
+  }
+}

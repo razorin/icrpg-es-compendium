@@ -1,0 +1,51 @@
+{
+  "_id": "08afc1a458a6ef09",
+  "_key": "!items!08afc1a458a6ef09",
+  "name": "Inmolación de Zeke",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "9c1a14de46d28450",
+  "sort": 72000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Usas tu propio cuerpo como un arma incendiaria, rodeándote de un fuego abrasador. Los enemigos en CONTACTO sufren daño de MAGIA. Cualquier ser que permanezca en CONTACTO contigo en el TURNO del DJ también recibe 1d6 de daño por calor ambiental. Prende todo lo inflamable y aterroriza a los aldeanos.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 1,
+    "duration": "1 ronda/grado de poder",
+    "target": "Uno mismo",
+    "flavorText": "Zeke era un mago temerario y violento al que no se podía contener. Su amor por el fuego le valió un puesto entre la élite de Llamaradas."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 361"
+    }
+  }
+}

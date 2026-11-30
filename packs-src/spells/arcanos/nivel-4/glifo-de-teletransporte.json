@@ -1,0 +1,51 @@
+{
+  "_id": "ee2bb6604f0fe70f",
+  "_key": "!items!ee2bb6604f0fe70f",
+  "name": "Glifo de teletransporte",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "1ac8d5c95f07a5e4",
+  "sort": 27000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Graba runas idénticas en dos localizaciones cualesquiera del multiverso. Tras una tirada de INT, usa estos glifos para viajar instantáneamente entre las dos localizaciones. Las runas perduran hasta que son borradas o destruidas.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 4,
+    "duration": "Hasta que se borren",
+    "target": "Uno que se pueda tocar",
+    "flavorText": "Una a una leímos las runas en voz alta, y al momento nos vimos en un mundo desolado y retorcido de piedra viva y estrellas que giran."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 346"
+    }
+  }
+}

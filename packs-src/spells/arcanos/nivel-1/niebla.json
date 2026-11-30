@@ -1,0 +1,51 @@
+{
+  "_id": "f3aa79d0bdf8fe02",
+  "_key": "!items!f3aa79d0bdf8fe02",
+  "name": "Niebla",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "b39f0c627e2f630c",
+  "sort": 6000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Alteras la relación entre el aire y el vapor. Con la mano abierta y el sonido del aire en movimiento, formas una masa de niebla fría y opaca. La niebla oculta el movimiento, sofoca las llamas y se posa sobre las superficies en forma de condensación húmeda.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 1,
+    "duration": "1d4 rondas/grado de poder",
+    "target": "ALCANCE LEJOS, radio CERCA, +1 categoría de ALCANCE/grado de poder",
+    "flavorText": "Su grupo emergió de una niebla antinatural en una noche clara, robó la corona en medio de la confusión y se desvaneció con la brisa. Tramposos."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 339"
+    }
+  }
+}

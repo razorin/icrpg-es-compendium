@@ -1,0 +1,51 @@
+{
+  "_id": "b9531bc1ed80213c",
+  "_key": "!items!b9531bc1ed80213c",
+  "name": "Avidez",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "51367b1a40f30fb2",
+  "sort": 75000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Haces hervir la sangre de tus servidores. El objetivo acometerá con ansia su tarea actual, ignorando todo riesgo o daño, hasta completarla. Está fuera de sí, lo que hace DIFÍCILES las tiradas de INT, SAB y CAR; aunque las de FUE, CON y DES son FÁCILES.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 2,
+    "duration": "Una criatura, una ronda/grado de poder",
+    "target": "Cualquiera CERCA",
+    "flavorText": "Los esbirros de los bebedores de sangre atacan con furia suicida, entregándose a la muerte si es necesario por obedecer a sus oscuros amos."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 362"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "3a30fe50f3d3719b",
+  "_key": "!items!3a30fe50f3d3719b",
+  "name": "Repeler",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "22ef3660853248eb",
+  "sort": 42000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Manipulas las ondas gravitacionales para crear una esfera hiperbólica, generando un poderoso efecto repulsor alrededor del punto central de tu CONJURO. NADA puede ponerse en CONTACTO con este punto focal mientras su DURACIÓN esté activa, a menos que se cancele el CONJURO.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 1,
+    "duration": "1d4 turnos/grado de poder",
+    "target": "A la vista, esfera de radio en CONTACTO",
+    "flavorText": "Una vez vi a un mago lanzar VÓRTICE y REPELER sobre una manzana en una taberna de Khett. Todo el edificio quedó destruido."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 350"
+    }
+  }
+}

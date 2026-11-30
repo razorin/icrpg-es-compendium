@@ -1,0 +1,51 @@
+{
+  "_id": "87d34ef17084a707",
+  "_key": "!items!87d34ef17084a707",
+  "name": "Vuelo astral",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "b4ce01b6041a2603",
+  "sort": 55000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Transforma tu cuerpo en una entidad astral incorpórea. En este estado, puedes volar al doble de tu MOVIMIENTO normal, penetrar la materia sólida, ver y percibir todo a tu alrededor, permaneciendo invisible, incorpóreo, inmaterial y silencioso. Solo la energía o los ataques MÁGICOS pueden dañarte en este estado.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 3,
+    "duration": "1 ronda/grado de poder",
+    "target": "Uno mismo",
+    "flavorText": "Dicen que los que son dañados en su estado astral conservan extrañas heridas multidimensionales. Estas se agravan con los nudos de energía y las puertas de entrada a otras dimensiones."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 354"
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "_id": "5181606683305e89",
+  "_key": "!tables!5181606683305e89",
+  "name": "Historia de los héroes de Alfheim",
+  "img": "icons/svg/cowled.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "7163124d0a6852da",
+      "_key": "!tables.results!5181606683305e89.7163124d0a6852da",
+      "type": "text",
+      "name": "",
+      "description": "Nacido de la guerra, unido por la sangre, ha jurado vengarse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "399263840074550d",
+      "_key": "!tables.results!5181606683305e89.399263840074550d",
+      "type": "text",
+      "name": "",
+      "description": "El último de los maestros del disco de Aphos y el enviado elegido por su pueblo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "12609ee73bb4906f",
+      "_key": "!tables.results!5181606683305e89.12609ee73bb4906f",
+      "type": "text",
+      "name": "",
+      "description": "Un refugiado de las atrocidades de Ynsmuth, pero todavía marcado por el Profundo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "344508e849f58114",
+      "_key": "!tables.results!5181606683305e89.344508e849f58114",
+      "type": "text",
+      "name": "",
+      "description": "Una vez un esclavo de Khett, ahora un vengador de pocas palabras.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2fd6756534fba55a",
+      "_key": "!tables.results!5181606683305e89.2fd6756534fba55a",
+      "type": "text",
+      "name": "",
+      "description": "Nacido en Dur Olo y tan despiadado como un calamar gigante.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "671450b1387dfe8a",
+      "_key": "!tables.results!5181606683305e89.671450b1387dfe8a",
+      "type": "text",
+      "name": "",
+      "description": "El último hijo de una casa diezmada al norte de Gwadan, donde los gusanos perforadores han conquistado la tierra.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a3e64c52d1dfc9d4",
+      "_key": "!tables.results!5181606683305e89.a3e64c52d1dfc9d4",
+      "type": "text",
+      "name": "",
+      "description": "Atormentado por una especie de locura interior, pero movido por un juramento implacable.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a91e845bed9045fa",
+      "_key": "!tables.results!5181606683305e89.a91e845bed9045fa",
+      "type": "text",
+      "name": "",
+      "description": "Una búsqueda desesperada e interminable de familia y seres queridos, desenterrando oscuros secretos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1cb7887a9a8abc89",
+      "_key": "!tables.results!5181606683305e89.1cb7887a9a8abc89",
+      "type": "text",
+      "name": "",
+      "description": "Un forastero de las altas estepas que bajó para comprobar a qué viene tanto alboroto.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "225103b60cd21e52",
+      "_key": "!tables.results!5181606683305e89.225103b60cd21e52",
+      "type": "text",
+      "name": "",
+      "description": "Un trampero en apuros, lejos de las rutas comerciales por un asunto de intriga y muerte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e9636f780daaa211",
+      "_key": "!tables.results!5181606683305e89.e9636f780daaa211",
+      "type": "text",
+      "name": "",
+      "description": "Entrenado en el mar, pero abandonado en Xenos durante años, donde le sobrevino la locura.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c0eefe8a3f2437b2",
+      "_key": "!tables.results!5181606683305e89.c0eefe8a3f2437b2",
+      "type": "text",
+      "name": "",
+      "description": "Un hijo de Iridess, atormentado por los fantasmas desollados de ese infierno.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cd076bdc82dfc02b",
+      "_key": "!tables.results!5181606683305e89.cd076bdc82dfc02b",
+      "type": "text",
+      "name": "",
+      "description": "Orgulloso trabajador de la piedra en el muro de Duros-Tem.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "76a632297dc1746f",
+      "_key": "!tables.results!5181606683305e89.76a632297dc1746f",
+      "type": "text",
+      "name": "",
+      "description": "Excavador cubierto de hollín de las minas de las Unalaya y leal al Halcón.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e8055ca618d57bf0",
+      "_key": "!tables.results!5181606683305e89.e8055ca618d57bf0",
+      "type": "text",
+      "name": "",
+      "description": "Uno de los cazadores de simios de Ire, harto de la política de Norburg.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "518356f09dd4e4d8",
+      "_key": "!tables.results!5181606683305e89.518356f09dd4e4d8",
+      "type": "text",
+      "name": "",
+      "description": "Un extranjero de Kath, expulsado de la selva ancestral por los templos de los Ogdru.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d0ea669873687afb",
+      "_key": "!tables.results!5181606683305e89.d0ea669873687afb",
+      "type": "text",
+      "name": "",
+      "description": "El último de una raza de niños soldado de Ardenmor, ansioso por limpiar ese nombre mancillado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3ab9d2bf6b834f33",
+      "_key": "!tables.results!5181606683305e89.3ab9d2bf6b834f33",
+      "type": "text",
+      "name": "",
+      "description": "Alumno de los fabricantes de barcos de Gilhelm, con la mirada curiosa ante un mundo aún por descubrir.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c4e313459eee06a1",
+      "_key": "!tables.results!5181606683305e89.c4e313459eee06a1",
+      "type": "text",
+      "name": "",
+      "description": "Un mendigo codicioso que quiere engañar a los buscadores de fortuna.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6c4ad7f89739b836",
+      "_key": "!tables.results!5181606683305e89.6c4ad7f89739b836",
+      "type": "text",
+      "name": "",
+      "description": "Un general retirado que busca algunos momentos de paz antes del final.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "8d2a100bb0d959a9",
+  "sort": 10000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 376"
+    }
+  }
+}

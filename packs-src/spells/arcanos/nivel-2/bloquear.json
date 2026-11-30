@@ -1,0 +1,51 @@
+{
+  "_id": "503a0414a4e4b958",
+  "_key": "!items!503a0414a4e4b958",
+  "name": "Bloquear",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "5b81f12190d2bec5",
+  "sort": 20000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Usando una varita, daga, pluma o garra, graba una runa arcana en puertas de metal, madera o piedra, candados o verjas. Esa puerta o candado solo se abrirá con un CONJURO de DESBLOQUEAR de igual o mayor GRADO DE PODER. Ningún medio convencional puede abrir o destruir el objeto cerrado.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 2,
+    "duration": "Según grado de poder 1. 1d4 rondas 2. 1d4 horas 3. 1d4 días 4. 1d4 años o hasta que un conjuro de desbloquear de igual grado de poder lo disipe",
+    "target": "Uno que se pueda tocar",
+    "flavorText": "El conjuro de BLOQUEAR puede ser realmente peligroso. Ni siquiera el lanzador puede liberar unos grilletes encantados de esta forma sin el correspondiente conjuro de DESBLOQUEAR. Es el triste caso de Herman Zinn, que languideció encadenado durante cuatro largos años tras haber practicado esta magia en su laboratorio. Fue descubierto décadas después por unos aventureros, quienes hallaron un esqueleto solitario en lo alto de una torre de libros y reliquias, desplomado junto a los grilletes grabados. La magia puede ser extraña y cruel."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 343"
+    }
+  }
+}

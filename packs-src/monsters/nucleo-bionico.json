@@ -1,0 +1,89 @@
+{
+  "_id": "c66d5f7377360611",
+  "_key": "!actors!c66d5f7377360611",
+  "name": "Núcleo biónico",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/nucleo-bionico.webp",
+  "system": {
+    "description": "Ordenadores cúbicos biomecánicos. Se desconoce tanto su origen como su propósito, pero suelen aparecer en tiempos de calamidad o desastre.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 0,
+      "max": 0,
+      "damage": 0,
+      "value": 0
+    },
+    "extraAction": "No hace tiradas; Indestructible",
+    "extraHealth": "Indestructible",
+    "monsterActions": [
+      {
+        "name": "Espera",
+        "description": "Se vuelve inerte. Está en silencio, latente."
+      },
+      {
+        "name": "Crecer",
+        "description": "El núcleo biónico lanza LA GARRA DE LOS OGDRU sin COSTE y aumenta su tamaño al DOBLE (o puede invocar 1d8 tentáculos)."
+      },
+      {
+        "name": "Revelar",
+        "description": "Todas las criaturas en 1,5 km reciben una visión proyectada en sus mentes por el núcleo biónico."
+      },
+      {
+        "name": "Conductos",
+        "description": "Se abren conductos y ventilaciones en el núcleo, saliendo aire caliente a chorro. Esto también regenera cualquier daño que haya recibido."
+      },
+      {
+        "name": "Portal",
+        "description": "Lanza el conjuro PORTAL, regresando a una ubicación anterior."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Núcleo biónico",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/nucleo-bionico.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 134",
+      "statsRaw": "NO HACE TIRADAS, INDESTRUCTIBLE",
+      "heartsRaw": ""
+    }
+  }
+}

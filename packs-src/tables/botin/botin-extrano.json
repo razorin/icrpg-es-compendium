@@ -1,0 +1,1622 @@
+{
+  "_id": "d8510728f4cf3b29",
+  "_key": "!tables!d8510728f4cf3b29",
+  "name": "Botín extraño",
+  "img": "icons/svg/chest.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "a124d87608fedaab",
+      "_key": "!tables.results!d8510728f4cf3b29.a124d87608fedaab",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Parásito traductor</strong>: Objeto, aumenta el apetito, hablas y entiendes cualquier idioma hablado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9b6c73cce5e241e4",
+      "_key": "!tables.results!d8510728f4cf3b29.9b6c73cce5e241e4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Muñeca de mí mismo</strong>: Objeto, igual a ti, tira INT, pregúntale para obtener una respuesta verdadera.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "45fba2e5a838ebdb",
+      "_key": "!tables.results!d8510728f4cf3b29.45fba2e5a838ebdb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Raíz de mono</strong>: Comida, 1 uso, +5 DES, 4 RONDAS, haces ruidos de mono al hablar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bee8e08b4bc73c59",
+      "_key": "!tables.results!d8510728f4cf3b29.bee8e08b4bc73c59",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ave corredora sedada</strong>: Criatura, ha sido drogada y se vuelve furiosa al despertar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8e796722353f3414",
+      "_key": "!tables.results!d8510728f4cf3b29.8e796722353f3414",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fusta bumerán</strong>: Arma, una fusta de 3,6 m, cuero, puede ser arrojada y atrapada de nuevo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b4955b5a264923ca",
+      "_key": "!tables.results!d8510728f4cf3b29.b4955b5a264923ca",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de aletas</strong>: Objeto, +1 DEF, nadas al triple de la velocidad normal.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5cb8ea68eb778fee",
+      "_key": "!tables.results!d8510728f4cf3b29.5cb8ea68eb778fee",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bolsa de dedos</strong>: Objeto, un saco de cuero lleno de 2d20 dedos de diversas formas de vida.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9f1519d7f2593432",
+      "_key": "!tables.results!d8510728f4cf3b29.9f1519d7f2593432",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sombrero de cabeza de lagarto</strong>: Armadura, cuero, +1 DEF, te asemejas a un lagarto, convincente.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8802e50a2d862644",
+      "_key": "!tables.results!d8510728f4cf3b29.8802e50a2d862644",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Barril de gar malogrado</strong>: Comida, 5 usos, gar mal elaborado, no tiene ni gota de alcohol.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6f7f943cd5fd733a",
+      "_key": "!tables.results!d8510728f4cf3b29.6f7f943cd5fd733a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gar de setas</strong>: Comida, 5 usos, gar elaborado con hongos. Brillas levemente y deliras 1d4 horas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "111e52e02121c184",
+      "_key": "!tables.results!d8510728f4cf3b29.111e52e02121c184",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Trampa superpegajosa</strong>: Objeto, si se toca, solo una tirada de FUE DIFÍCIL puede liberarte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5b1faffbbad6256a",
+      "_key": "!tables.results!d8510728f4cf3b29.5b1faffbbad6256a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bola ocular</strong>: Objeto, disparatado y enérgico ojo que rebota, mira a través de él con INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e00491179e7cf5e1",
+      "_key": "!tables.results!d8510728f4cf3b29.e00491179e7cf5e1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tablón de madera falso</strong>: Objeto, fabricado hueco para poder romperlo con poca fuerza.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3992e0d5992e53d0",
+      "_key": "!tables.results!d8510728f4cf3b29.3992e0d5992e53d0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espada escéptica</strong>: Arma, trampa, FUE DIFÍCIL para soltarla, habla y duda de tus acciones.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a669f904cae599ee",
+      "_key": "!tables.results!d8510728f4cf3b29.a669f904cae599ee",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Huevo gigante</strong>: Objeto, calor y tiempo para eclosionar, nace un monstruo al azar, vinculado a ti.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d3c0a7931f6188bc",
+      "_key": "!tables.results!d8510728f4cf3b29.d3c0a7931f6188bc",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Orejas de orejantúa</strong>: Objeto, par de orejas gigantes, solo fallas tiradas de escuchar con un 1.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "db6a1fa02eae3389",
+      "_key": "!tables.results!d8510728f4cf3b29.db6a1fa02eae3389",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Banjo raro de los Soggy Bottoms</strong>: Objeto, entretiene a cualquier pequeña muchedumbre.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f0c2f4f423da4987",
+      "_key": "!tables.results!d8510728f4cf3b29.f0c2f4f423da4987",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dados de sangre de Azael</strong>: Objeto, al tirarlos, los enemigos quedan fascinados 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "052a9bee947b3e34",
+      "_key": "!tables.results!d8510728f4cf3b29.052a9bee947b3e34",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arcotrampa</strong>: Arma, arco de broma, cuando se usa la flecha sale disparada contra el usuario.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "601cdc3104e056aa",
+      "_key": "!tables.results!d8510728f4cf3b29.601cdc3104e056aa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Calavera parlanchina</strong>: Objeto, humano, no cierra el pico. Si es arrojado, reaparece en otro lugar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d0d1646a8ac37ad7",
+      "_key": "!tables.results!d8510728f4cf3b29.d0d1646a8ac37ad7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Túnicas de Kazgat</strong>: Armadura, +2 DEF, inmune a viajes en el tiempo o distorsión temporal.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8f8ba70315c2499b",
+      "_key": "!tables.results!d8510728f4cf3b29.8f8ba70315c2499b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tubo del tiempo</strong>: Objeto, pasa un objeto a través de él y llegará al pasado en el momento elegido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0c77b29abc4b2592",
+      "_key": "!tables.results!d8510728f4cf3b29.0c77b29abc4b2592",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Panceta de belleza</strong>: Comida, 3 usos, +10 CAR 1d4 RONDAS. Tienes un aspecto y olor deliciosos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "78b86b7ab8656a8d",
+      "_key": "!tables.results!d8510728f4cf3b29.78b86b7ab8656a8d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cucaracha bomba</strong>: Objeto, insecto mecánico, ponlo en marcha, corre y explota en 1 TURNO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b7cc572ce9b093c3",
+      "_key": "!tables.results!d8510728f4cf3b29.b7cc572ce9b093c3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sándwich del amor</strong>: Comida, 1 uso, quien se lo come se enamora de una persona a tu elección.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1ece769ea0f03374",
+      "_key": "!tables.results!d8510728f4cf3b29.1ece769ea0f03374",
+      "type": "text",
+      "name": "",
+      "description": "<strong><em>Faber Mortiferum</em></strong>: Objeto, libro, pregunta al DJ con INT DIFÍCIL, recibes una respuesta verdadera.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4afc788f71f34aaf",
+      "_key": "!tables.results!d8510728f4cf3b29.4afc788f71f34aaf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Túnica generosa</strong>: Armadura, +5 DEF, 20 natural para quitártela, regalas tu EQUIPO a tus amigos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ed504d53bec11a08",
+      "_key": "!tables.results!d8510728f4cf3b29.ed504d53bec11a08",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bota de Grim</strong>: Objeto, úsala con una cuerda o sedal para pescar, garantiza una gran captura.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e07034debd63554c",
+      "_key": "!tables.results!d8510728f4cf3b29.e07034debd63554c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cuerda anudada</strong>: Objeto, una cuerda de 90 m de longitud enredada en nudos inextricables.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5785810b8caa69af",
+      "_key": "!tables.results!d8510728f4cf3b29.5785810b8caa69af",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Toalla verde</strong>: Objeto, ¡una toalla de color verde!",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "411acbb829607e07",
+      "_key": "!tables.results!d8510728f4cf3b29.411acbb829607e07",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Barco en una botella</strong>: Objeto, 1 uso, destrúyela y obtén un galeón completo, armas y suministros.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b7947982f93e05bb",
+      "_key": "!tables.results!d8510728f4cf3b29.b7947982f93e05bb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ojo de la muerte</strong>: Objeto, esfera de cristal, mira en su interior para ver el momento de tu muerte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "920341e172a98fe7",
+      "_key": "!tables.results!d8510728f4cf3b29.920341e172a98fe7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Araña de sangre</strong>: Objeto, la araña trepa por ti, cura 1 PG/RONDA, salvo si estás MORIBUNDO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "19dff9219e562022",
+      "_key": "!tables.results!d8510728f4cf3b29.19dff9219e562022",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Seda espectral</strong>: Objeto, rollo de tela satinada, ondula con una miríada de colores vibrantes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "94cf7e436e525a87",
+      "_key": "!tables.results!d8510728f4cf3b29.94cf7e436e525a87",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Parásito planeador</strong>: Objeto, tirada de FUE DIFÍCIL para quitártelo, te permite planear al caer.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f88c01efae7e529f",
+      "_key": "!tables.results!d8510728f4cf3b29.f88c01efae7e529f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Antorcha ¡Mírame!</strong>: Objeto, antorcha que arde mientras al menos 1 persona la esté mirando.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eb1634b129cacc05",
+      "_key": "!tables.results!d8510728f4cf3b29.eb1634b129cacc05",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cubo gelatinoso expansivo</strong>: Objeto, diminuto, crece sin parar una vez que se libera.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ddee5c38426f5cd1",
+      "_key": "!tables.results!d8510728f4cf3b29.ddee5c38426f5cd1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Viento de Saras</strong>: Objeto, botella de aire, brama como el viento cada vez que se descorcha.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7732835fb5814100",
+      "_key": "!tables.results!d8510728f4cf3b29.7732835fb5814100",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tectura Infinitessema</strong>: Objeto, una malévola, sintiente y diminuta mazmorra.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9453e03e9a803b97",
+      "_key": "!tables.results!d8510728f4cf3b29.9453e03e9a803b97",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Nota para mí mismo</strong>: Objeto, una carta escrita por ti en una dimensión alternativa, dirigida a ti.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        40,
+        40
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2cf47e2db8a6f91d",
+      "_key": "!tables.results!d8510728f4cf3b29.2cf47e2db8a6f91d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mano izquierda de Martín</strong>: Objeto, esta es la mano izquierda de Martín y la quiere de vuelta.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c567635569bb7091",
+      "_key": "!tables.results!d8510728f4cf3b29.c567635569bb7091",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Retrete de bolsillo</strong>: Objeto, un inodoro totalmente funcional, 5 cm de alto.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a84809b21b515bc4",
+      "_key": "!tables.results!d8510728f4cf3b29.a84809b21b515bc4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Aro del mago</strong>: Objeto, aro metálico, se «entrelaza» a cualquier otro anillo de un solo golpe seco.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        43,
+        43
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6281d9dd6c416903",
+      "_key": "!tables.results!d8510728f4cf3b29.6281d9dd6c416903",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vial de lágrimas de demonio</strong>: Comida, 1 uso, adquieres la forma de un demonio durante 1d4 días.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        44,
+        44
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1a2fdd7ce2896400",
+      "_key": "!tables.results!d8510728f4cf3b29.1a2fdd7ce2896400",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Brazo de cangrejo</strong>: Armadura, +2 DEF, pinza de cangrejo, se acopla de forma permanente.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ba92bd0f0befbf85",
+      "_key": "!tables.results!d8510728f4cf3b29.ba92bd0f0befbf85",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bote de gusano de seda</strong>: Objeto, contiene un gusano, produce 30 cm de hilo irrompible al día.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3ea8f7f6a1383863",
+      "_key": "!tables.results!d8510728f4cf3b29.3ea8f7f6a1383863",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piñata de cucaracha</strong>: Objeto, globo de papel que contiene 10.000 cucarachas hambrientas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        47,
+        47
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ed4bf38de23f8226",
+      "_key": "!tables.results!d8510728f4cf3b29.ed4bf38de23f8226",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Farol de Sett</strong>: Objeto, iluminado por una vela, al prenderla emite una oscuridad absoluta, CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        48,
+        48
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "58893b21ab18a160",
+      "_key": "!tables.results!d8510728f4cf3b29.58893b21ab18a160",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Verdadero bastón de la fealdad</strong>: Arma, inflige 5 o más a un objetivo, -5 CAR permanente.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        49,
+        49
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "486265cee840c6a1",
+      "_key": "!tables.results!d8510728f4cf3b29.486265cee840c6a1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Manos manazas</strong>: Armadura, +1 DEF, tus manos tienen 10 dedos, cada una funciona como 2 manos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        50,
+        50
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "32458b43db03eac5",
+      "_key": "!tables.results!d8510728f4cf3b29.32458b43db03eac5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Esporas de Chang</strong>: Objeto, frasco de esporas, al inhalarlas tu sentido del olfato se multiplica por mil.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        51,
+        51
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c97f6c736ad39b85",
+      "_key": "!tables.results!d8510728f4cf3b29.c97f6c736ad39b85",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bolsa de llaves</strong>: Objeto, al meter la mano, sacas una llave, 5 % de que sea la que quieres.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        52,
+        52
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "335588119612ed7f",
+      "_key": "!tables.results!d8510728f4cf3b29.335588119612ed7f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pisadas portátiles</strong>: Objeto, deja huellas sutiles donde quieras, son realistas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        53,
+        53
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "659caa80290a539d",
+      "_key": "!tables.results!d8510728f4cf3b29.659caa80290a539d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Xilóseo</strong>: Objeto, instrumento musical de hueso, quien lo escuche podría ansiar la muerte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        54,
+        54
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4fc0c36a0476ad59",
+      "_key": "!tables.results!d8510728f4cf3b29.4fc0c36a0476ad59",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Incienso de cuerda</strong>: Objeto, 5 usos, por el humo de este incienso se puede trepar, 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        55,
+        55
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9947a36ba2c164e8",
+      "_key": "!tables.results!d8510728f4cf3b29.9947a36ba2c164e8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Flautas del amanecer</strong>: Objeto, flauta mágica. La haces sonar con CAR, amanece.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        56,
+        56
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "713a9c6075df862a",
+      "_key": "!tables.results!d8510728f4cf3b29.713a9c6075df862a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Minicopia</strong>: Objeto, capaz de simular cualquier objeto del tamaño de un melón cantalupo o menor.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6f9b272a430127d2",
+      "_key": "!tables.results!d8510728f4cf3b29.6f9b272a430127d2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Carne asfixiante</strong>: Comida, 1 uso, al que la come le produce arcadas y ahogo hasta desmayarse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        58,
+        58
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3215d2eafbe40d6f",
+      "_key": "!tables.results!d8510728f4cf3b29.3215d2eafbe40d6f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Borla cómica</strong>: Objeto, sujétala a un casco o sombrero, provoca risa a todos los que la vean.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        59,
+        59
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bc39978408c63a75",
+      "_key": "!tables.results!d8510728f4cf3b29.bc39978408c63a75",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tamiz de todas las cosas</strong>: Objeto, de cocina. Lo que pasa por él se convierte en otra cosa.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        60,
+        60
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "19bf7240ab14a595",
+      "_key": "!tables.results!d8510728f4cf3b29.19bf7240ab14a595",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dientes de Krynn</strong>: Objeto, collar, 8 dientes, cada uno aún hambriento de su presa favorita.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        61,
+        61
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ab3ff1e41f51d001",
+      "_key": "!tables.results!d8510728f4cf3b29.ab3ff1e41f51d001",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Esmeralda hambrienta</strong>: Objeto, tiene una boca difícil de percibir, come MONEDAS cuando puede.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "735bc422205d3b3a",
+      "_key": "!tables.results!d8510728f4cf3b29.735bc422205d3b3a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>¡Ven aquí, pececito!</strong>: Objeto, cuerno sencillo, invoca un pez desde CUALQUIER masa de agua.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eb66b9e95dbe6eef",
+      "_key": "!tables.results!d8510728f4cf3b29.eb66b9e95dbe6eef",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gorro acogedor</strong>: Armadura, +2 DEF, mullido y de pelito, tan cálido que te hace inmune al frío.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        64,
+        64
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "761e707ee4fdfdcd",
+      "_key": "!tables.results!d8510728f4cf3b29.761e707ee4fdfdcd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de sequía</strong>: Objeto, nunca te mojarás ni te tocará ningún líquido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        65,
+        65
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d7278ce51e2eb777",
+      "_key": "!tables.results!d8510728f4cf3b29.d7278ce51e2eb777",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Grieta portátil</strong>: Objeto, coloca esta grieta sobre un objeto y se agrietará.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        66,
+        66
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "57973319f769db39",
+      "_key": "!tables.results!d8510728f4cf3b29.57973319f769db39",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra esponja</strong>: Objeto, una roca capaz de absorber hasta 400 l de líquido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        67,
+        67
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "15e297787dc43485",
+      "_key": "!tables.results!d8510728f4cf3b29.15e297787dc43485",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de los espejos</strong>: Objeto, interactúa con objetos y estructuras como si estuvieran invertidos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        68,
+        68
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "85c1d142f9e93ff3",
+      "_key": "!tables.results!d8510728f4cf3b29.85c1d142f9e93ff3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bolitas de rana</strong>: Objeto, en contacto con la humedad, cada una se convierte en 1d20 ranas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        69,
+        69
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eb9fed35237be481",
+      "_key": "!tables.results!d8510728f4cf3b29.eb9fed35237be481",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cebo para bichos</strong>: Comida, 3 usos, atrae a los insectos en un radio de 1,5 km.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        70,
+        70
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "93c210b84c2718ab",
+      "_key": "!tables.results!d8510728f4cf3b29.93c210b84c2718ab",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Energía errática</strong>: ¡Un personaje al azar recibe un extraño rayo!, gana 2 puntos de CARACTERÍSTICA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        71,
+        71
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1e7477f5718c137c",
+      "_key": "!tables.results!d8510728f4cf3b29.1e7477f5718c137c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mapa dimensional</strong>: Objeto, despliégalo, muestra una versión 3D y en movimiento del entorno.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        72,
+        72
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f4c91dcf3bf859b7",
+      "_key": "!tables.results!d8510728f4cf3b29.f4c91dcf3bf859b7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gafas volátiles</strong>: Armadura, +1 DEF, al tirar SUPREMO, tira dos veces. Si sale un 1, anula ambas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        73,
+        73
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "05221ad3f901d3f7",
+      "_key": "!tables.results!d8510728f4cf3b29.05221ad3f901d3f7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mano en un palo</strong>: Objeto, permite abrir cofres o puertas, o comprobar trampas a distancia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        74,
+        74
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "441db83859785c53",
+      "_key": "!tables.results!d8510728f4cf3b29.441db83859785c53",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vino de dragón</strong>: Comida, 3 usos, después de beber, suenas, hueles e intimidas como un draco.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        75,
+        75
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c669efb58a86464c",
+      "_key": "!tables.results!d8510728f4cf3b29.c669efb58a86464c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mono tamborilero</strong>: Objeto, toca el diminuto tambor al apoyarlo, se detiene al guardarlo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        76,
+        76
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c675b274557c5cde",
+      "_key": "!tables.results!d8510728f4cf3b29.c675b274557c5cde",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Colección de tatuajes</strong>: Objeto, un pequeño cofre de pirata lleno de retazos de piel tatuada.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        77,
+        77
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "76a87b0a502f80c3",
+      "_key": "!tables.results!d8510728f4cf3b29.76a87b0a502f80c3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tesoro de goma</strong>: Objeto, una colección de MONEDAS falsas, joyas y baratijas hechas de resina.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        78,
+        78
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1a5fb908152828ae",
+      "_key": "!tables.results!d8510728f4cf3b29.1a5fb908152828ae",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Trenza mortal</strong>: Arma, mágica, gran trenza de pelo que se mueve y azota como un ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        79,
+        79
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "789a7bfc7de3d929",
+      "_key": "!tables.results!d8510728f4cf3b29.789a7bfc7de3d929",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vórtice en una botella</strong>: Objeto, vórtice poderoso, si se libera, succiona todo a alcance LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        80,
+        80
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bb27003c2cfaafad",
+      "_key": "!tables.results!d8510728f4cf3b29.bb27003c2cfaafad",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Larry</strong>: CRIATURA, pequeña, te debe la vida, no se puede determinar qué es.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        81,
+        81
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a3bdcd71509b012b",
+      "_key": "!tables.results!d8510728f4cf3b29.a3bdcd71509b012b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Coco espeluznante</strong>: Objeto, coco horrible que se asemeja a un rostro humano.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        82,
+        82
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8d0fd8f3c29e707c",
+      "_key": "!tables.results!d8510728f4cf3b29.8d0fd8f3c29e707c",
+      "type": "text",
+      "name": "",
+      "description": "Si se está jugando en ALFHEIM, tira una vez en la TABLA de @UUID[Compendium.icrpg-es-compendium.tables.RollTable.40ab819ccc000d54]{Botín de ciencia ficción}.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        83,
+        83
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8c4324e3feb1c4de",
+      "_key": "!tables.results!d8510728f4cf3b29.8c4324e3feb1c4de",
+      "type": "text",
+      "name": "",
+      "description": "Si se está jugando en WARP SHELL, tira una vez en la TABLA de @UUID[Compendium.icrpg-es-compendium.tables.RollTable.a31c89e9baba51f9]{Botín antiguo}.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        84,
+        84
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "192aa360efcb80ed",
+      "_key": "!tables.results!d8510728f4cf3b29.192aa360efcb80ed",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sangre de dios</strong>: Comida, 1 uso, aumenta cualquier CARACTERÍSTICA en 2.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        85,
+        85
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c2f60693d8dd00a9",
+      "_key": "!tables.results!d8510728f4cf3b29.c2f60693d8dd00a9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ruedamóvil</strong>: Vehículo, 1 MÓDULO, artilugio de una rueda que puede llevar a 5 pasajeros.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        86,
+        86
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9a40e0623adc14f0",
+      "_key": "!tables.results!d8510728f4cf3b29.9a40e0623adc14f0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pájaros de barba</strong>: Criatura, familia de pájaros que vive en la barba más cercana y te sigue.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        87,
+        87
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "400fd528ab14a68d",
+      "_key": "!tables.results!d8510728f4cf3b29.400fd528ab14a68d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Abejas</strong>: Criatura, miles de abejas, tantísimas abejas, completamente locas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        88,
+        88
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b407330c60bc56ec",
+      "_key": "!tables.results!d8510728f4cf3b29.b407330c60bc56ec",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Plancha magnética</strong>: Objeto, madera para construcción, con +5 FUE de atracción magnética.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        89,
+        89
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bbfdc7f81a006bd6",
+      "_key": "!tables.results!d8510728f4cf3b29.bbfdc7f81a006bd6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>El mejor tabaco conocido</strong>: Comida, 10 usos, sencillamente el mejor tabaco del universo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        90,
+        90
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "680a09e65e2257e9",
+      "_key": "!tables.results!d8510728f4cf3b29.680a09e65e2257e9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Semilla regeneradora</strong>: Comida, 1 uso, aplica en un miembro cercenado/muñón, crece en 1d4 días.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        91,
+        91
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bd7634bdd28aac42",
+      "_key": "!tables.results!d8510728f4cf3b29.bd7634bdd28aac42",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Una sola verdad</strong>: Objeto, 1 uso, di o describe una única verdad, cualquier verdad. Ahora es verdad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "04d190dc27ec840e",
+      "_key": "!tables.results!d8510728f4cf3b29.04d190dc27ec840e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Alma de un rey</strong>: Objeto, chispa que brilla en un cristal, es el alma eterna de un rey olvidado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        93,
+        93
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4ef91f879650ac2f",
+      "_key": "!tables.results!d8510728f4cf3b29.4ef91f879650ac2f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Estandarte del infinito</strong>: Objeto, gran bandera ondeante, exhibe cualquier cosa que elijas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        94,
+        94
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "08f76b3710e3ad8e",
+      "_key": "!tables.results!d8510728f4cf3b29.08f76b3710e3ad8e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cubo de Kelligan</strong>: Objeto, rompecabezas, al alinear los colores y símbolos, altera la realidad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        95,
+        95
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a85719a4039257e5",
+      "_key": "!tables.results!d8510728f4cf3b29.a85719a4039257e5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Traje de cuero</strong>: Armadura, se ajusta bajo tu armadura, te concede 10 PG desechables.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        96,
+        96
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "30a0e8220e8ab931",
+      "_key": "!tables.results!d8510728f4cf3b29.30a0e8220e8ab931",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Varita de géneros</strong>: Objeto, con un toque, cambia el género de cualquier criatura.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ffaf06877a72357f",
+      "_key": "!tables.results!d8510728f4cf3b29.ffaf06877a72357f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Caja fría</strong>: Objeto, un cofre pequeño, su interior está siempre tan frío como el hielo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e4db96ff19511f57",
+      "_key": "!tables.results!d8510728f4cf3b29.e4db96ff19511f57",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Camino plegable</strong>: Objeto, despliega 1,5 km en cualquier lugar, tiene el ancho de un carromato.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        99,
+        99
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3e110453fd3d228b",
+      "_key": "!tables.results!d8510728f4cf3b29.3e110453fd3d228b",
+      "type": "text",
+      "name": "",
+      "description": "Tira dos veces en esta TABLA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d100",
+  "folder": "3a7989f3956262c3",
+  "sort": 27000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 394"
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "_id": "6f12ad257a8c64f2",
+  "_key": "!tables!6f12ad257a8c64f2",
+  "name": "Cita de los héroes de Alfheim",
+  "img": "icons/svg/cowled.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "45124adc1728da4b",
+      "_key": "!tables.results!6f12ad257a8c64f2.45124adc1728da4b",
+      "type": "text",
+      "name": "",
+      "description": "«Por mi vida que, si está en mi mano, SOBREVIVIRÁS».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "153801c6fd1d2981",
+      "_key": "!tables.results!6f12ad257a8c64f2.153801c6fd1d2981",
+      "type": "text",
+      "name": "",
+      "description": "«Esta es mi lucha. No se me negará mi destino».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4a05c28e55bddf76",
+      "_key": "!tables.results!6f12ad257a8c64f2.4a05c28e55bddf76",
+      "type": "text",
+      "name": "",
+      "description": "«¿Así que esto es todo lo que ese infame puede conjurar? ¡Ja! ¡Entonces acabemos con ello!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7cd26b8d886de61d",
+      "_key": "!tables.results!6f12ad257a8c64f2.7cd26b8d886de61d",
+      "type": "text",
+      "name": "",
+      "description": "«¿A esto lo llaman monstruos? ¡Un juego de niños!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f640fd3ba388d8c1",
+      "_key": "!tables.results!6f12ad257a8c64f2.f640fd3ba388d8c1",
+      "type": "text",
+      "name": "",
+      "description": "«¡Al castillo! ¿Eh? ¿Vamos bajo tierra? ¡A la mazmorra!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f2d3d6816e10e208",
+      "_key": "!tables.results!6f12ad257a8c64f2.f2d3d6816e10e208",
+      "type": "text",
+      "name": "",
+      "description": "«Una espada es más que un arma. Es una extensión de tu voluntad».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d94eca353f76647b",
+      "_key": "!tables.results!6f12ad257a8c64f2.d94eca353f76647b",
+      "type": "text",
+      "name": "",
+      "description": "«¡Un verdadero enano siempre apura su jarra y nunca deja caer su escudo!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9c1c089b58fbfaa3",
+      "_key": "!tables.results!6f12ad257a8c64f2.9c1c089b58fbfaa3",
+      "type": "text",
+      "name": "",
+      "description": "«Si valoras tu vida, harías bien en retroceder, forastero».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7439a8c03d3ef629",
+      "_key": "!tables.results!6f12ad257a8c64f2.7439a8c03d3ef629",
+      "type": "text",
+      "name": "",
+      "description": "«¡Estamos condenados!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b34bf6a01bddbc8a",
+      "_key": "!tables.results!6f12ad257a8c64f2.b34bf6a01bddbc8a",
+      "type": "text",
+      "name": "",
+      "description": "«50 monedas y el cofre de un hombre muerto... ¡Ron, ron, ron, la botella de ron!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b0b5b41a56acc1a2",
+      "_key": "!tables.results!6f12ad257a8c64f2.b0b5b41a56acc1a2",
+      "type": "text",
+      "name": "",
+      "description": "«Si fracasamos, Alfheim fracasará. No puedo permitir que eso suceda».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e9ec64e13a4eb7ae",
+      "_key": "!tables.results!6f12ad257a8c64f2.e9ec64e13a4eb7ae",
+      "type": "text",
+      "name": "",
+      "description": "«Claro, iré a tu maldita cruzada, pero quiero el pago POR ADELANTADO».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e8b42f487b9999fb",
+      "_key": "!tables.results!6f12ad257a8c64f2.e8b42f487b9999fb",
+      "type": "text",
+      "name": "",
+      "description": "«¿Gerblins? ¡No! ¿Agua? ¿Como un puente? ¿¡Enredaderas!? ¡Imposible! ¡Nunca lo lograremos!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6b06c6e284ef23c9",
+      "_key": "!tables.results!6f12ad257a8c64f2.6b06c6e284ef23c9",
+      "type": "text",
+      "name": "",
+      "description": "«Tuve una visión. Los mismos dioses nos convocan».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6ed5a5e95de170c0",
+      "_key": "!tables.results!6f12ad257a8c64f2.6ed5a5e95de170c0",
+      "type": "text",
+      "name": "",
+      "description": "«Más allá del tiempo, hay un lugar de puro poder mágico. De ahí vengo».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "db716112c3b060b3",
+      "_key": "!tables.results!6f12ad257a8c64f2.db716112c3b060b3",
+      "type": "text",
+      "name": "",
+      "description": "«Corazón de Hierro brilla con más fuerza que nunca, para la ruina de todos. ¡A la batalla!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "421e1f7cf60612da",
+      "_key": "!tables.results!6f12ad257a8c64f2.421e1f7cf60612da",
+      "type": "text",
+      "name": "",
+      "description": "«Ahh, el cálido resplandor de la puesta de sol, el dorado gar y la buena compañía. ¡Hurra!».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e643bbec8f42d903",
+      "_key": "!tables.results!6f12ad257a8c64f2.e643bbec8f42d903",
+      "type": "text",
+      "name": "",
+      "description": "«Mi gente y la tuya siempre han sido enemigos. Nunca más».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "49013d1017c8df74",
+      "_key": "!tables.results!6f12ad257a8c64f2.49013d1017c8df74",
+      "type": "text",
+      "name": "",
+      "description": "«Soy el último de los míos».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f21ab6eab25549a1",
+      "_key": "!tables.results!6f12ad257a8c64f2.f21ab6eab25549a1",
+      "type": "text",
+      "name": "",
+      "description": "«¿Dónde dices que está el dragón?».",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "8d2a100bb0d959a9",
+  "sort": 12000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 377"
+    }
+  }
+}

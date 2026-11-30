@@ -1,0 +1,51 @@
+{
+  "_id": "8148bde84b99c5ee",
+  "_key": "!items!8148bde84b99c5ee",
+  "name": "Bendición de Durandel",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "22ef3660853248eb",
+  "sort": 38000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Al reforzar las vibraciones armónicas naturales de un ser vivo, blindas el alma misma del objetivo contra cualquier ataque o daño de MAGIA. El objetivo es inmune a toda MAGIA dañina. Ese objetivo aún puede utilizar su propia MAGIA o CONJUROS.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 1,
+    "duration": "1 ronda/grado de poder",
+    "target": "Uno que se pueda tocar/grado de poder",
+    "flavorText": "Por un momento, el imponente poder arcano del cosmos no prestó atención a mi humilde alma. Ninguna atadura me retenía, ningún proyectil me atravesaba, ninguna sangre demoníaca podía envenenar mis venas."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 349"
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "_id": "6cba5a6e7726a8a8",
+  "_key": "!tables!6cba5a6e7726a8a8",
+  "name": "Héroes de Alfheim",
+  "img": "icons/svg/cowled.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "58ca60d0ced63a1f",
+      "_key": "!tables.results!6cba5a6e7726a8a8.58ca60d0ced63a1f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arquero elfo</strong>: La esencia de la tradición élfica: mortal, preciso. Créalo con DES y MAGIA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3c9333193d2d1289",
+      "_key": "!tables.results!6cba5a6e7726a8a8.3c9333193d2d1289",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guardián enano</strong>: El combatiente acorazado más duro de Alfheim. Créalo con CON y DEFENSA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "36e00913c2b2bb9e",
+      "_key": "!tables.results!6cba5a6e7726a8a8.36e00913c2b2bb9e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ladrón de la gente pequeña</strong>: Rápido, invisible y ratero de élite. Créalo con DES y ESFUERZO BÁSICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fb564d9ad6a89bff",
+      "_key": "!tables.results!6cba5a6e7726a8a8.fb564d9ad6a89bff",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guerrero humano</strong>: Un combatiente versátil con corazón de león. Créalo con DAÑO DE ARMA y FUE.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d4100fa2f7de51c4",
+      "_key": "!tables.results!6cba5a6e7726a8a8.d4100fa2f7de51c4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Defensor del pueblo de las colinas</strong>: Muro de músculo, con gran amor por la naturaleza. Créalo con PG y ESFUERZO BÁSICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0f0f6da515c6c6a4",
+      "_key": "!tables.results!6cba5a6e7726a8a8.0f0f6da515c6c6a4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Asesino elfo</strong>: La daga despiadada de nuestro tiempo. Créalo con DES y DAÑO DE ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c5342e7e8f3a2e09",
+      "_key": "!tables.results!6cba5a6e7726a8a8.c5342e7e8f3a2e09",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Soldado enano</strong>: Corpulento portador de martillo, siempre firme. Créalo con DAÑO DE ARMA y CON.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fafc451a8aeba4f8",
+      "_key": "!tables.results!6cba5a6e7726a8a8.fafc451a8aeba4f8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arquero de la gente pequeña</strong>: ¿De dónde salió esa flecha? ¡Allí! ¡En los árboles! Créalo con DES y SAB.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ca17182aabba348b",
+      "_key": "!tables.results!6cba5a6e7726a8a8.ca17182aabba348b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mago humano</strong>: Erudito y sabio atraído por el conocimiento arcano. Créalo con INT y MAGIA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "32f5116be0fe5544",
+      "_key": "!tables.results!6cba5a6e7726a8a8.32f5116be0fe5544",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Explorador del pueblo de las colinas</strong>: Parecido a un oso, lobo o alce. Créalo con SAB y ESFUERZO BÁSICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eead861ac54b753a",
+      "_key": "!tables.results!6cba5a6e7726a8a8.eead861ac54b753a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mago elfo</strong>: Ser ancestral con secretos y corazón oscuro. Créalo con INT y ESFUERZO SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8b1302836e9cc181",
+      "_key": "!tables.results!6cba5a6e7726a8a8.8b1302836e9cc181",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Comandante enano</strong>: Ningún guerrero tiene tanto valor. Créalo con CAR y DEFENSA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1adc266a47dffa07",
+      "_key": "!tables.results!6cba5a6e7726a8a8.1adc266a47dffa07",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sacerdote de la gente pequeña</strong>: Un seguidor de la fe de tamaño pequeño y alma grande. Créalo con SAB y MAGIA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "080fe53351feb0cf",
+      "_key": "!tables.results!6cba5a6e7726a8a8.080fe53351feb0cf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Líder humano</strong>: Estratégico, astuto, con experiencia en la guerra. Créalo con CAR y ESFUERZO de ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "513a0bb5c66c4b76",
+      "_key": "!tables.results!6cba5a6e7726a8a8.513a0bb5c66c4b76",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sacerdote del pueblo de las colinas</strong>: Gigante gentil, usa el poder de los árboles y las piedras. Créalo con SAB y FUE.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5d3b5971762e2306",
+      "_key": "!tables.results!6cba5a6e7726a8a8.5d3b5971762e2306",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Explorador elfo</strong>: Acróbata rápido como el rayo. Créalo con DES y SAB.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d3d333272dd48a10",
+      "_key": "!tables.results!6cba5a6e7726a8a8.d3d333272dd48a10",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Forastero enano</strong>: Un enano gris es duro como el hierro. Créalo con DEFENSA y ESFUERZO BÁSICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c82a141bdff07a14",
+      "_key": "!tables.results!6cba5a6e7726a8a8.c82a141bdff07a14",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Explorador de la gente pequeña</strong>: Rapidísimo y escurridizo. Créalo con DES y ESFUERZO de ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "225327b011ed1efa",
+      "_key": "!tables.results!6cba5a6e7726a8a8.225327b011ed1efa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arquero humano</strong>: Una máquina de disparos rápidos y mortales. Créalo con DES y ESFUERZO SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "278b2e9dbd868fdf",
+      "_key": "!tables.results!6cba5a6e7726a8a8.278b2e9dbd868fdf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Nómada del pueblo de las colinas</strong>: ¡Cavernícola! Buen amigo. Créalo con CON y ESFUERZO BÁSICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "8d2a100bb0d959a9",
+  "sort": 9000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 376"
+    }
+  }
+}

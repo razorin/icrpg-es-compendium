@@ -1,0 +1,51 @@
+{
+  "_id": "b967e39a9c0930fd",
+  "_key": "!items!b967e39a9c0930fd",
+  "name": "Rapidez",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "b39f0c627e2f630c",
+  "sort": 11000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Crea 1 uso de una POCIÓN de velocidad. Tu movimiento es casi imperceptible. En tu turno te MUEVES el doble de tu distancia normal y haces una ACCIÓN, incluso después de un doble MOVIMIENTO.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 1,
+    "duration": "1 ronda/grado de poder",
+    "target": "Uno mismo",
+    "flavorText": "La rapidez se puede aprender por el método tradicional o, simplemente, por un rayo impactando en tu cerebro."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 341"
+    }
+  }
+}

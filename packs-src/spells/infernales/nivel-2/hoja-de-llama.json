@@ -1,0 +1,51 @@
+{
+  "_id": "79d53f3739bd838a",
+  "_key": "!items!79d53f3739bd838a",
+  "name": "Hoja de llama",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "51367b1a40f30fb2",
+  "sort": 76000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Elige un arma cuerpo a cuerpo que puedas ver. Invoca la dimensión Llamaradas y baña el arma en fuego. El arma ahora inflige daño de MAGIA, quema a sus víctimas con 1d6 adicional en la siguiente RONDA y prende fuego a todo lo inflamable.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 2,
+    "duration": "1 ronda/grado de poder",
+    "target": "Uno visible",
+    "flavorText": "Alcé a Azotacuervos por encima de mí y Anaxamon cubrió la hoja con fuego. Los gerblins huyeron. Los gerblins murieron."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 362"
+    }
+  }
+}

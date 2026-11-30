@@ -1,0 +1,51 @@
+{
+  "_id": "d5e3de11bfe9f648",
+  "_key": "!items!d5e3de11bfe9f648",
+  "name": "Transfusión",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "c651933891aa48e3",
+  "sort": 90000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Tu poder sobre el plasma vital te permite extraer sangre de una criatura viva y transferirla a otra. Ambos sujetos deben estar por encima de 0 PG y a alcance CERCA entre sí. El donante siente un dolor terrible y absorbe daño de MAGIA, 1d10 por GRADO DE PODER, sin poder resistirse. El receptor se cura el DOBLE de esa cantidad.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 3,
+    "duration": "Instantáneo",
+    "target": "Dos visibles, ambos CERCA uno de otro",
+    "flavorText": "La sangre brotaba de sus poros, de sus ojos y se filtraba a través de los anillos de su cota de malla. Era algo espantoso de contemplar."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 367"
+    }
+  }
+}

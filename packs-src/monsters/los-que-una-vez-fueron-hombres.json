@@ -1,0 +1,77 @@
+{
+  "_id": "383b41f4dfcd5270",
+  "_key": "!actors!383b41f4dfcd5270",
+  "name": "Los que una vez fueron hombres",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/los-que-una-vez-fueron-hombres.webp",
+  "system": {
+    "description": "Los devotos de los Ogdru se bañan en lodo en las profundidades del mundo y, lentamente, se vuelven monstruos de ojos grandes. Se funden con el agua negra y matan para alimentar a su horrible amo con los cuerpos de los inocentes.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 2,
+    "health": {
+      "hearts": 2,
+      "max": 20,
+      "damage": 0,
+      "value": 20
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Garra urticante",
+        "description": "Un conjunto irregular de garras palmeadas donde antes había manos. Una herida de ARMA infligida con este ataque arde y pica sin cesar."
+      },
+      {
+        "name": "Ahogar",
+        "description": "¡Por los dioses, cómo te arrastran hasta el fondo! Desaparecen en la negrura, llevándote bajo el agua. Mientras permanezcas sumergido, sufres daño de ARMA cada RONDA. Hay que hacer una tirada de CON para aguantar la respiración y anular el daño, o una tirada de FUE para liberarse. Si el objetivo recibe daño de esta forma 2 veces, queda aturdido durante 1 RONDA."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Los que una vez fueron hombres",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/los-que-una-vez-fueron-hombres.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4800000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 143",
+      "statsRaw": "+2 TODAS LAS TIRADAS",
+      "heartsRaw": "♥ ♥"
+    }
+  }
+}

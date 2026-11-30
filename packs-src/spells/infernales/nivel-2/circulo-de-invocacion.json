@@ -1,0 +1,51 @@
+{
+  "_id": "20d540137ba4132d",
+  "_key": "!items!20d540137ba4132d",
+  "name": "Círculo de invocación",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "51367b1a40f30fb2",
+  "sort": 83000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Dibuja un glifo circular en cualquier superficie, luego pronuncia el nombre de una criatura o monstruo que hayas visto. Aparece uno de ellos por cada GRADO DE PODER, en 1d4 RONDAS. El único monstruo inmune a esta invocación es PORTAL VORAZ.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 2,
+    "duration": "El glifo desaparece tras la invocación",
+    "target": "Uno que se pueda tocar",
+    "flavorText": "¡Por todos los dioses!, el muy necio convocó a cuatro enjambres de diablillos. ¡Una locura!"
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 365"
+    }
+  }
+}

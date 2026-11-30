@@ -1,0 +1,51 @@
+{
+  "_id": "4410bb346e60b3d7",
+  "_key": "!items!4410bb346e60b3d7",
+  "name": "Aprendizaje de sangre",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "c651933891aa48e3",
+  "sort": 86000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Derramas una gota de tu propia sangre y grabas nuevos CONJUROS en tu alma. Al crear un CONJURO, lanza APRENDIZAJE DE SANGRE en lugar de las tiradas convencionales de CREACIÓN DE CONJUROS (ver pág. 321). Esto te permite usar 1d12 de ESFUERZO SUPREMO por cada GRADO DE PODER, en lugar del habitual d10 de ESFUERZO MÁGICO.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 3,
+    "duration": "Instantáneo",
+    "target": "Crear un conjuro",
+    "flavorText": "Garland era el esqueleto pálido y demacrado de un hombre. Había entregado su sangre para desentrañar numerosos secretos y nunca se recuperó del todo de sus estudios."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 366"
+    }
+  }
+}

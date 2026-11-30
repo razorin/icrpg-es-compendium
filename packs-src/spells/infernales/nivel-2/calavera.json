@@ -1,0 +1,51 @@
+{
+  "_id": "a0765aa11fb42dc9",
+  "_key": "!items!a0765aa11fb42dc9",
+  "name": "Calavera",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "51367b1a40f30fb2",
+  "sort": 82000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Recoge, estudia y embruja el cráneo de una criatura con un CONJURO. Para hacerlo, debes usar un GRADO DE PODER por cada CORAZÓN COMPLETO que tenga la criatura. Mientras la calavera esté contigo, las tiradas que hagas con respecto a esa clase de criatura son FÁCILES. Además, al infligirle daño, añade un dado adicional del tipo de daño que estés usando.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 2,
+    "duration": "Permanente",
+    "target": "Uno fallecido que se pueda tocar",
+    "flavorText": "Los hechiceros de la calavera de Skar portan grandes cinturones y collares de macabros trofeos. Robar o destruir estos objetos provocará su ira como pueblo."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 365"
+    }
+  }
+}

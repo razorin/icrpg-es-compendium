@@ -1,0 +1,81 @@
+{
+  "_id": "487decd42643b59a",
+  "_key": "!actors!487decd42643b59a",
+  "name": "Fantasma",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/fantasma.webp",
+  "system": {
+    "description": "Cuando alguien pierde su vida en una tragedia repentina, espantosa o atroz, puede convertirse en un fantasma. Son la encarnación de la ira, desorientados y confundidos en un mundo de ecos y rutina, incapaces de escapar de su propia tortura. Emiten un terrible frío antinatural, son realmente inmateriales, y continúan atormentando a los vivos hasta que se repare el daño original.",
+    "attributes": {
+      "all": 2,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 6
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 1,
+      "max": 10,
+      "damage": 0,
+      "value": 10
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Aterrorizar",
+        "description": "El objetivo debe superar una PRUEBA de CAR o pasa su próximo TURNO huyendo de la aparición."
+      },
+      {
+        "name": "Visiones",
+        "description": "Todas las criaturas vivas a alcance LEJOS deben superar una tirada de INT o perder su siguiente TURNO por completo, sumidas en la desesperación y la pena."
+      },
+      {
+        "name": "Atraer",
+        "description": "A menos que el objetivo haya superado la tirada de INT tras ver al fantasma, su próximo MOVIMIENTO será dirigirse a donde el fantasma le indique. A menudo, engañan a los vivos para que sufran terribles destinos."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Fantasma",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/fantasma.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 132",
+      "statsRaw": "+2 CARACTERÍSTICAS, +6 ESFUERZO SUPREMO",
+      "heartsRaw": "♥"
+    }
+  }
+}

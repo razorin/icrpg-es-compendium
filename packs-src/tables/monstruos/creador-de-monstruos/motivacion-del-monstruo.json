@@ -1,0 +1,342 @@
+{
+  "_id": "70b04a76d54769c0",
+  "_key": "!tables!70b04a76d54769c0",
+  "name": "Motivación del monstruo",
+  "img": "icons/svg/skull.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "f2eba9f32282b28b",
+      "_key": "!tables.results!70b04a76d54769c0.f2eba9f32282b28b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Alimentarse</strong>: Buscará cualquier cosa comestible en cualquier lugar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e3514ffe32d728da",
+      "_key": "!tables.results!70b04a76d54769c0.e3514ffe32d728da",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Búsqueda de intrusos</strong>: Patrulla una zona fija.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "beac2c8cf82b9460",
+      "_key": "!tables.results!70b04a76d54769c0.beac2c8cf82b9460",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Agazapado</strong>: No se moverá hasta que el paso de alguien lo haga abalanzarse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "aa9142d724ab0f4e",
+      "_key": "!tables.results!70b04a76d54769c0.aa9142d724ab0f4e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escapar</strong>: ¡Solo quiere huir! Golpeará, morderá o lanzará zarpazos en su camino hacia la libertad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3f1a6245336fa769",
+      "_key": "!tables.results!70b04a76d54769c0.3f1a6245336fa769",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Buscar un objeto</strong>: No importa dónde se encuentre el objeto, será atraído hasta allí.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "af9a9c028786d2d6",
+      "_key": "!tables.results!70b04a76d54769c0.af9a9c028786d2d6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Torturar</strong>: Los instintos sádicos no se limitan a las «formas de vida superiores» de nuestro mundo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "87a1e26f4745572b",
+      "_key": "!tables.results!70b04a76d54769c0.87a1e26f4745572b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Desconcertar</strong>: Juega con su presa, confundiéndola y aterrorizándola.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c76e2d26a227fce1",
+      "_key": "!tables.results!70b04a76d54769c0.c76e2d26a227fce1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Imitar</strong>: Esta criatura puede adoptar la forma de otros y usarlo para dividir a los insensatos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e802d884310e96d2",
+      "_key": "!tables.results!70b04a76d54769c0.e802d884310e96d2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mutilar</strong>: No ansía la muerte, solo incapacita a su presa y sigue adelante.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dfb3a534069568e0",
+      "_key": "!tables.results!70b04a76d54769c0.dfb3a534069568e0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Reconocimiento</strong>: Bestias exploradoras enviadas para vigilar o escuchar, por orden de sus amos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d5fa1c9e1eea8a3b",
+      "_key": "!tables.results!70b04a76d54769c0.d5fa1c9e1eea8a3b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vigilar</strong>: Se mantendrá firme en un solo lugar y nunca flaqueará.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b41c47007cb85954",
+      "_key": "!tables.results!70b04a76d54769c0.b41c47007cb85954",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Matar</strong>: Tiene un objetivo en mente y lo perseguirá hasta matarlo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cc5520821bd5090e",
+      "_key": "!tables.results!70b04a76d54769c0.cc5520821bd5090e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Acaparar</strong>: Roba y encuentra cosas, y las apila en una guarida oscura en algún lugar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e40de84a0ef541a9",
+      "_key": "!tables.results!70b04a76d54769c0.e40de84a0ef541a9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Reproducirse</strong>: Ignora todas las preocupaciones salvo la de multiplicarse, tan rápido como sea posible.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "64c6935cd92e266c",
+      "_key": "!tables.results!70b04a76d54769c0.64c6935cd92e266c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sobrevivir</strong>: Esta criatura puede ser muy difícil de matar. Solo busca vivir un día más.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c4f3652b89be8cc3",
+      "_key": "!tables.results!70b04a76d54769c0.c4f3652b89be8cc3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Crecimiento</strong>: Siente el impulso de tensarse e hincharse hasta alcanzar un tamaño descomunal, incluso en mitad del peligro.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "71144f64d02fc2c7",
+      "_key": "!tables.results!70b04a76d54769c0.71144f64d02fc2c7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Adherirse</strong>: Una bestia parásita cuya única prioridad es aferrarse a una víctima y dejar que la naturaleza siga su curso.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "92660a22b7843756",
+      "_key": "!tables.results!70b04a76d54769c0.92660a22b7843756",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hacerse el muerto</strong>: Una táctica primitiva, pero aún efectiva.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a1ec73e01789529e",
+      "_key": "!tables.results!70b04a76d54769c0.a1ec73e01789529e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hibernación</strong>: Esta criatura, agotada, busca un lugar tranquilo y seguro. Pobres de aquellos que se crucen en su camino.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bc0c04abb421994b",
+      "_key": "!tables.results!70b04a76d54769c0.bc0c04abb421994b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anidar</strong>: Está creando un hogar y allí mantendrá una ventaja absoluta ante cualquier amenaza.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "c99537de3216db78",
+  "sort": 19000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 382"
+    }
+  }
+}

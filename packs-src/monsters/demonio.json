@@ -1,0 +1,85 @@
+{
+  "_id": "3078c3229200922d",
+  "_key": "!actors!3078c3229200922d",
+  "name": "Demonio",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/demonio.webp",
+  "system": {
+    "description": "Adoptan numerosas formas, pero todos acatan las leyes antiguas de su especie. Son inteligentes, pero carecen de misericordia, remordimiento o comprensión sobre ser redimido. Viven en un estado constante de rabia, dolor y furia ciega.",
+    "attributes": {
+      "all": 4,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 2,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 2,
+      "max": 20,
+      "damage": 0,
+      "value": 20
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Garras afiladas",
+        "description": "Destripadoras MÁGICAS."
+      },
+      {
+        "name": "Grito",
+        "description": "1d4 demonios más aparecen de cualquier masa de humo u oscuridad cercana."
+      },
+      {
+        "name": "Caminar por el humo",
+        "description": "Pueden desplazarse a través de cualquier masa de humo como un solo movimiento. Es su hogar y los cura con MAGIA."
+      },
+      {
+        "name": "Nombre verdadero",
+        "description": "Si se descubre de alguna manera el verdadero nombre de un demonio, podrá obedecer órdenes."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Demonio",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/demonio.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 127",
+      "statsRaw": "+4 CARACTERÍSTICAS, +2 ESFUERZO",
+      "heartsRaw": "♥ ♥"
+    }
+  }
+}

@@ -1,0 +1,1622 @@
+{
+  "_id": "ec5a86f51da98c9a",
+  "_key": "!tables!ec5a86f51da98c9a",
+  "name": "Seleccionador de monstruos",
+  "img": "icons/svg/skull.svg",
+  "description": "<p><em>*** Las entradas alternativas para cada monstruo son creación del DJ. Se usa el mismo monstruo, potenciado con la tabla @UUID[Compendium.icrpg-es-compendium.tables.RollTable.f9256cfc2e2b3dc5]{Mejora del monstruo} (ver pág. 383) o la creatividad del DJ para que sea un mayor desafío.</em></p>",
+  "results": [
+    {
+      "_id": "34accec54f1b92c8",
+      "_key": "!tables.results!ec5a86f51da98c9a.34accec54f1b92c8",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.b6c42e3d4963d606]{Agnar} (pág. 120)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/agnar.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a44f37a78297ae77",
+      "_key": "!tables.results!ec5a86f51da98c9a.a44f37a78297ae77",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Agnar alfa</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fe6469b0701f6cb6",
+      "_key": "!tables.results!ec5a86f51da98c9a.fe6469b0701f6cb6",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.315b5f34d08c759b]{Ángel} (pág. 120)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/angel.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "61d1d1540ce82389",
+      "_key": "!tables.results!ec5a86f51da98c9a.61d1d1540ce82389",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ángel implacable</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a94fa07cda9dd3d3",
+      "_key": "!tables.results!ec5a86f51da98c9a.a94fa07cda9dd3d3",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.2d317e35d28fb35d]{Vengador} (pág. 121)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/vengador.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "370e4fdc1f47da40",
+      "_key": "!tables.results!ec5a86f51da98c9a.370e4fdc1f47da40",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vengador terrible</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d848a480a75c7ff5",
+      "_key": "!tables.results!ec5a86f51da98c9a.d848a480a75c7ff5",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.7887c6757784c4e6]{Hombres hormiga} (pág. 121)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/hombres-hormiga.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d0089dc1e95e8edf",
+      "_key": "!tables.results!ec5a86f51da98c9a.d0089dc1e95e8edf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>General hombre hormiga</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7d1dcc1689fbc838",
+      "_key": "!tables.results!ec5a86f51da98c9a.7d1dcc1689fbc838",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.49f48116bdd8f96d]{Banshee} (pág. 122)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/banshee.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ba18e6cce49b9509",
+      "_key": "!tables.results!ec5a86f51da98c9a.ba18e6cce49b9509",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Trío banshee</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "07d97774b0759835",
+      "_key": "!tables.results!ec5a86f51da98c9a.07d97774b0759835",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.fdbe9e3d0045ebcc]{Draco negro} (pág. 122)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/draco-negro.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1adf959504ceec4e",
+      "_key": "!tables.results!ec5a86f51da98c9a.1adf959504ceec4e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Draco negro anciano</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "585e3a76454fd45a",
+      "_key": "!tables.results!ec5a86f51da98c9a.585e3a76454fd45a",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.4054dbf525a92433]{Horror ciego} (pág. 123)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/horror-ciego.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ecfe0af208436443",
+      "_key": "!tables.results!ec5a86f51da98c9a.ecfe0af208436443",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Nido de horror ciego</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "213da8d273165c32",
+      "_key": "!tables.results!ec5a86f51da98c9a.213da8d273165c32",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.4271a75cb1df41a9]{Gusano perforante} (pág. 123)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/gusano-perforante.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7825be49aad9d4e2",
+      "_key": "!tables.results!ec5a86f51da98c9a.7825be49aad9d4e2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Colonia de gusanos perforantes</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "25e2d17cb120d5df",
+      "_key": "!tables.results!ec5a86f51da98c9a.25e2d17cb120d5df",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.316aa4ff320ed7bb]{Cerebro horrendo} (pág. 124)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/cerebro-horrendo.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a9e260cc0b2f9c97",
+      "_key": "!tables.results!ec5a86f51da98c9a.a9e260cc0b2f9c97",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Conspiración de cerebros horrendos</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e5fd6a77a07a0670",
+      "_key": "!tables.results!ec5a86f51da98c9a.e5fd6a77a07a0670",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.c7b32a78980b7681]{Cangrejo carroñero} (pág. 124)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/cangrejo-carronero.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4d540704b96ad79f",
+      "_key": "!tables.results!ec5a86f51da98c9a.4d540704b96ad79f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cangrejo carroñero gigante</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4719bc113fb9921e",
+      "_key": "!tables.results!ec5a86f51da98c9a.4719bc113fb9921e",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.8c086d1e19bd3e73]{Acechador cavernario} (pág. 125)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/acechador-cavernario.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c9960c356e722356",
+      "_key": "!tables.results!ec5a86f51da98c9a.c9960c356e722356",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Nidada de acechadores</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b44d4a66dd805a57",
+      "_key": "!tables.results!ec5a86f51da98c9a.b44d4a66dd805a57",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.b6cdecffdb2fe3b4]{Progenie de Azatoth} (pág. 125)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/progenie-de-azatoth.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dce2e1fec1d18a89",
+      "_key": "!tables.results!ec5a86f51da98c9a.dce2e1fec1d18a89",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Efigie de Azatoth</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eb11642ae2ced431",
+      "_key": "!tables.results!ec5a86f51da98c9a.eb11642ae2ced431",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.8fc69f9d0c8070b1]{Devorador} (pág. 126)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/devorador.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "333058a10fa668d8",
+      "_key": "!tables.results!ec5a86f51da98c9a.333058a10fa668d8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Colmena de devoradores</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dc9baff91db01284",
+      "_key": "!tables.results!ec5a86f51da98c9a.dc9baff91db01284",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.8b7224b1be6d907b]{Gusano del cristal} (pág. 126)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/gusano-del-cristal.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a861805150adbe3e",
+      "_key": "!tables.results!ec5a86f51da98c9a.a861805150adbe3e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cámara de crías del gusano del cristal</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a92104b7ff13c5de",
+      "_key": "!tables.results!ec5a86f51da98c9a.a92104b7ff13c5de",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.3078c3229200922d]{Demonio} (pág. 127)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/demonio.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e9ba820a128e75da",
+      "_key": "!tables.results!ec5a86f51da98c9a.e9ba820a128e75da",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Archidemonio</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "36e59c44281ff804",
+      "_key": "!tables.results!ec5a86f51da98c9a.36e59c44281ff804",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.f74ce09530a7c8ed]{Demonio del polvo} (pág. 127)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/demonio-del-polvo.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8850268dcecbeef2",
+      "_key": "!tables.results!ec5a86f51da98c9a.8850268dcecbeef2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tormenta de demonio del polvo</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "620b0d6f338c9c98",
+      "_key": "!tables.results!ec5a86f51da98c9a.620b0d6f338c9c98",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.9b49031af673b662]{Cuernoatroz} (pág. 128)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/cuernoatroz.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "850bc2cef282f281",
+      "_key": "!tables.results!ec5a86f51da98c9a.850bc2cef282f281",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cuernoatroz anciano</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2c787a2ab9dcadb4",
+      "_key": "!tables.results!ec5a86f51da98c9a.2c787a2ab9dcadb4",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.baf1ff8f3e7bc44e]{Bestia de ojos} (pág. 128)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/bestia-de-ojos.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "026e2e53620420e0",
+      "_key": "!tables.results!ec5a86f51da98c9a.026e2e53620420e0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Consejo de bestias de ojos</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3ddfc6e80f398270",
+      "_key": "!tables.results!ec5a86f51da98c9a.3ddfc6e80f398270",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.adcb6ca6e1f29cf6]{Depredador} (pág. 129)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/depredador.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "055f5c0fce0fca9b",
+      "_key": "!tables.results!ec5a86f51da98c9a.055f5c0fce0fca9b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Enjambre de depredadores</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6a6a20924c941192",
+      "_key": "!tables.results!ec5a86f51da98c9a.6a6a20924c941192",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.4ceafb16d277d7b7]{Infernal} (pág. 129)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/infernal.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3f91826fd5edaa6c",
+      "_key": "!tables.results!ec5a86f51da98c9a.3f91826fd5edaa6c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>¡Infernales!</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        40,
+        40
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "13895dcb0940000a",
+      "_key": "!tables.results!ec5a86f51da98c9a.13895dcb0940000a",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.024e354a41e9981b]{Engendro de llamas} (pág. 130)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/engendro-de-llamas.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9e9a9959eaf61ff3",
+      "_key": "!tables.results!ec5a86f51da98c9a.9e9a9959eaf61ff3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Infierno de engendro de llamas</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f706d8f1f861a308",
+      "_key": "!tables.results!ec5a86f51da98c9a.f706d8f1f861a308",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.31af3cadd0c7c868]{Calavera llameante} (pág. 130)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/calavera-llameante.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        43,
+        43
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "752773e5b97c063b",
+      "_key": "!tables.results!ec5a86f51da98c9a.752773e5b97c063b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vórtice de calaveras llameantes</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        44,
+        44
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "32252e15fd48162e",
+      "_key": "!tables.results!ec5a86f51da98c9a.32252e15fd48162e",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.58163cbc6c8c546a]{Volimos} (pág. 131)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/volimos.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "73a8d2405ce31e00",
+      "_key": "!tables.results!ec5a86f51da98c9a.73a8d2405ce31e00",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tantísimos volimos</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a40a9de7f547bc1d",
+      "_key": "!tables.results!ec5a86f51da98c9a.a40a9de7f547bc1d",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.dff322ea1bf4704b]{Gargoleth} (pág. 131)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/gargoleth.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        47,
+        47
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "073370c7ed27efd6",
+      "_key": "!tables.results!ec5a86f51da98c9a.073370c7ed27efd6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Titán gargoleth</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        48,
+        48
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ccf99edb08bbb3c8",
+      "_key": "!tables.results!ec5a86f51da98c9a.ccf99edb08bbb3c8",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.487decd42643b59a]{Fantasma} (pág. 132)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/fantasma.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        49,
+        49
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a58aaffac3401a14",
+      "_key": "!tables.results!ec5a86f51da98c9a.a58aaffac3401a14",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fantasma despiadado</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        50,
+        50
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1f96cf27d41386b3",
+      "_key": "!tables.results!ec5a86f51da98c9a.1f96cf27d41386b3",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.9d77495645e65dbd]{Traidores gerblin} (pág. 132)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/traidores-gerblin.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        51,
+        51
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0e5e2bffcd8c0b2f",
+      "_key": "!tables.results!ec5a86f51da98c9a.0e5e2bffcd8c0b2f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Rey rebelde gerblin</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        52,
+        52
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2250c08083a04119",
+      "_key": "!tables.results!ec5a86f51da98c9a.2250c08083a04119",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.c78fa3febc5c6694]{Hellion} (pág. 133)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/hellion.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        53,
+        53
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cb8217c0d486a6a6",
+      "_key": "!tables.results!ec5a86f51da98c9a.cb8217c0d486a6a6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hellion infundido de YOG</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        54,
+        54
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ed646c2e4978045a",
+      "_key": "!tables.results!ec5a86f51da98c9a.ed646c2e4978045a",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.c6b3aafa121ff869]{Diablillos} (pág. 133)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/diablillos.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        55,
+        55
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "092c74e7e68f2c7d",
+      "_key": "!tables.results!ec5a86f51da98c9a.092c74e7e68f2c7d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tornado de diablillos</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        56,
+        56
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ba7e312b21495050",
+      "_key": "!tables.results!ec5a86f51da98c9a.ba7e312b21495050",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.938e82c395ca8cdb]{Portal voraz} (pág. 134)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/portal-voraz.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9a365a846c63bfb9",
+      "_key": "!tables.results!ec5a86f51da98c9a.9a365a846c63bfb9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Convergencia de portales voraces</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        58,
+        58
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "10cb5b4137d0af3d",
+      "_key": "!tables.results!ec5a86f51da98c9a.10cb5b4137d0af3d",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.c66d5f7377360611]{Núcleo biónico} (pág. 134)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/nucleo-bionico.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        59,
+        59
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5631990ca846de29",
+      "_key": "!tables.results!ec5a86f51da98c9a.5631990ca846de29",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Núcleo biónico gigante</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        60,
+        60
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b88c77668340051c",
+      "_key": "!tables.results!ec5a86f51da98c9a.b88c77668340051c",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.04c6da3241887de5]{Minotauro} (pág. 135)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/minotauro.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        61,
+        61
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1f0488f007045095",
+      "_key": "!tables.results!ec5a86f51da98c9a.1f0488f007045095",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Demonio minotauro</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f216daccfe6499cc",
+      "_key": "!tables.results!ec5a86f51da98c9a.f216daccfe6499cc",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.66d24a7131633828]{Ogro} (pág. 135)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/ogro.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ac6c14120ef0999e",
+      "_key": "!tables.results!ec5a86f51da98c9a.ac6c14120ef0999e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tribu ogra</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        64,
+        64
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2378b62f5cea9d78",
+      "_key": "!tables.results!ec5a86f51da98c9a.2378b62f5cea9d78",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.a09f47d52b4353d0]{Extraño} (pág. 136)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/extrano.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        65,
+        65
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a4550563b6dc8bee",
+      "_key": "!tables.results!ec5a86f51da98c9a.a4550563b6dc8bee",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Meca extraño</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        66,
+        66
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "061145ec147a0b5c",
+      "_key": "!tables.results!ec5a86f51da98c9a.061145ec147a0b5c",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.12a8b82a91763c70]{Mole fásica} (pág. 136)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/mole-fasica.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        67,
+        67
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b56df7f60df03c1e",
+      "_key": "!tables.results!ec5a86f51da98c9a.b56df7f60df03c1e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Supermole fásica</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        68,
+        68
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0b001b65b1646e40",
+      "_key": "!tables.results!ec5a86f51da98c9a.0b001b65b1646e40",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.c85a8611127c6fd8]{Primordial} (pág. 137)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/primordial.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        69,
+        69
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "20d514865171406a",
+      "_key": "!tables.results!ec5a86f51da98c9a.20d514865171406a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Alto consejo primordial</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        70,
+        70
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "78b69a538c6d5bfc",
+      "_key": "!tables.results!ec5a86f51da98c9a.78b69a538c6d5bfc",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.ef598b6b782f47db]{Asesino espinoso} (pág. 137)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/asesino-espinoso.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        71,
+        71
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "abfbd4bc60b7ef53",
+      "_key": "!tables.results!ec5a86f51da98c9a.abfbd4bc60b7ef53",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Maraña de asesinos espinosos</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        72,
+        72
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a23ee3c7ef988ddd",
+      "_key": "!tables.results!ec5a86f51da98c9a.a23ee3c7ef988ddd",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.bf27c96997a34eee]{Anillos} (pág. 138)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/anillos.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        73,
+        73
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ca98f57a01a72510",
+      "_key": "!tables.results!ec5a86f51da98c9a.ca98f57a01a72510",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Columna de anillos</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        74,
+        74
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b6376a66eb5fd0b6",
+      "_key": "!tables.results!ec5a86f51da98c9a.b6376a66eb5fd0b6",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.4257416791b96164]{Espantapájaros} (pág. 138)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/espantapajaros.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        75,
+        75
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0732cf2f81b4bbca",
+      "_key": "!tables.results!ec5a86f51da98c9a.0732cf2f81b4bbca",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Caminante espantapájaros</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        76,
+        76
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e26084b4a1af9e19",
+      "_key": "!tables.results!ec5a86f51da98c9a.e26084b4a1af9e19",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.33fd882056431e00]{Serafín} (pág. 139)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/serafin.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        77,
+        77
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a588288051176512",
+      "_key": "!tables.results!ec5a86f51da98c9a.a588288051176512",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Serafín semidiós</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        78,
+        78
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d3550a08599c8d60",
+      "_key": "!tables.results!ec5a86f51da98c9a.d3550a08599c8d60",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.c9d13bbe29fd7fde]{Azote sombrío} (pág. 139)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/azote-sombrio.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        79,
+        79
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "28332094df647241",
+      "_key": "!tables.results!ec5a86f51da98c9a.28332094df647241",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Manada de azotes sombríos</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        80,
+        80
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8e6210ff5e3a4dc4",
+      "_key": "!tables.results!ec5a86f51da98c9a.8e6210ff5e3a4dc4",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.47a8dbf62b67067f]{Esqueleto} (pág. 140)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/esqueleto.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        81,
+        81
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ad909943b76b2c4e",
+      "_key": "!tables.results!ec5a86f51da98c9a.ad909943b76b2c4e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ejército de esqueletos</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        82,
+        82
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "54af51df87a0b20e",
+      "_key": "!tables.results!ec5a86f51da98c9a.54af51df87a0b20e",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.ac4f8fd1a09330b3]{Cubo gelatinoso} (pág. 140)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/cubo-gelatinoso.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        83,
+        83
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "89756ce00acfc229",
+      "_key": "!tables.results!ec5a86f51da98c9a.89756ce00acfc229",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Orbe gelatinoso</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        84,
+        84
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8d2fb4151e21f30c",
+      "_key": "!tables.results!ec5a86f51da98c9a.8d2fb4151e21f30c",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.10eb438e5cf1021c]{Hombres serpiente} (pág. 141)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/hombres-serpiente.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        85,
+        85
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e82fa67a1e477c1d",
+      "_key": "!tables.results!ec5a86f51da98c9a.e82fa67a1e477c1d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Reina serpiente</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        86,
+        86
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "95142d832b58e5c2",
+      "_key": "!tables.results!ec5a86f51da98c9a.95142d832b58e5c2",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.1675b86f3a8ff6d7]{Enjambre} (pág. 141)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/enjambre.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        87,
+        87
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ef360caeb0ae895c",
+      "_key": "!tables.results!ec5a86f51da98c9a.ef360caeb0ae895c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Enjambre gigante</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        88,
+        88
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7ecc02a8d311bc34",
+      "_key": "!tables.results!ec5a86f51da98c9a.7ecc02a8d311bc34",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.5b8ff486e3d2d2a6]{Tentáculo} (pág. 142)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/tentaculo.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        89,
+        89
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3e00c9e1fe816ca1",
+      "_key": "!tables.results!ec5a86f51da98c9a.3e00c9e1fe816ca1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dagun, señor de las profundidades</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        90,
+        90
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "54552441f6c2bb1a",
+      "_key": "!tables.results!ec5a86f51da98c9a.54552441f6c2bb1a",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.c3be204eaa7590cd]{Terror} (pág. 142)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/terror.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        91,
+        91
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d76c993a387e05a9",
+      "_key": "!tables.results!ec5a86f51da98c9a.d76c993a387e05a9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Rebaño de terrores</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b7e7bf76eb05616a",
+      "_key": "!tables.results!ec5a86f51da98c9a.b7e7bf76eb05616a",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.2eb4b1f0279076a9]{Árbol de la muerte} (pág. 143)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/arbol-de-la-muerte.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        93,
+        93
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "49115544e2dd3f5c",
+      "_key": "!tables.results!ec5a86f51da98c9a.49115544e2dd3f5c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bosque de la muerte</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        94,
+        94
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "18723a729a9d88f0",
+      "_key": "!tables.results!ec5a86f51da98c9a.18723a729a9d88f0",
+      "type": "text",
+      "name": "",
+      "description": "@UUID[Compendium.icrpg-es-compendium.monsters.Actor.383b41f4dfcd5270]{Los que una vez fueron hombres} (pág. 143)",
+      "img": "modules/icrpg-es-compendium/assets/monsters/los-que-una-vez-fueron-hombres.webp",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        95,
+        95
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0b7a0922f541c7e3",
+      "_key": "!tables.results!ec5a86f51da98c9a.0b7a0922f541c7e3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tritón gigante</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        96,
+        96
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c1e87e6c3b949b59",
+      "_key": "!tables.results!ec5a86f51da98c9a.c1e87e6c3b949b59",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Antihéroe</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "151cb6c4a2a55abb",
+      "_key": "!tables.results!ec5a86f51da98c9a.151cb6c4a2a55abb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Grupo de antihéroes</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "67e7bf8851ad99ab",
+      "_key": "!tables.results!ec5a86f51da98c9a.67e7bf8851ad99ab",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Antihéroe supremo</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        99,
+        99
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6e6191ba12c3bf53",
+      "_key": "!tables.results!ec5a86f51da98c9a.6e6191ba12c3bf53",
+      "type": "text",
+      "name": "",
+      "description": "<strong>El mal supremo</strong> ***",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d100",
+  "folder": "72e3adf8646eda15",
+  "sort": 17000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 380"
+    }
+  }
+}

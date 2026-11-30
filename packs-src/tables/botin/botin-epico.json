@@ -1,0 +1,1622 @@
+{
+  "_id": "0456fbbcda42489f",
+  "_key": "!tables!0456fbbcda42489f",
+  "name": "Botín épico",
+  "img": "icons/svg/chest.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "bc78c38860ea19c4",
+      "_key": "!tables.results!0456fbbcda42489f.bc78c38860ea19c4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra del corazón</strong>: Objeto, añade 1 CORAZÓN a tu máximo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d0dd6815d44018f4",
+      "_key": "!tables.results!0456fbbcda42489f.d0dd6815d44018f4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fajín del guerrero</strong>: Armadura, +1 DEF, cuando estás MORIBUNDO, suma +2 a tu tirada.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e6a08ea27f4082a2",
+      "_key": "!tables.results!0456fbbcda42489f.e6a08ea27f4082a2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Monedas del rey</strong>: Ganas 3 MONEDAS DEL HÉROE, puedes darlas a otros jugadores por actos heroicos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9984995a33063195",
+      "_key": "!tables.results!0456fbbcda42489f.9984995a33063195",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gema de energía</strong>: Objeto, hace MÁGICA un arma si se acopla, daña a todos los enemigos en CONTACTO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "810dc5503ec29645",
+      "_key": "!tables.results!0456fbbcda42489f.810dc5503ec29645",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Joya géminis</strong>: Objeto, conéctala con cualquier CONJURO de INT, este se lanza dos veces al usarla.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b48d861551c89941",
+      "_key": "!tables.results!0456fbbcda42489f.b48d861551c89941",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pulsera de salamandra</strong>: Objeto, regenera 1 PG cada RONDA, salvo que estés MORIBUNDO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "84a8fc23b6f775e4",
+      "_key": "!tables.results!0456fbbcda42489f.84a8fc23b6f775e4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Brazales de escarcha</strong>: Armadura, +3 DEF, inmune al daño por efectos nocivos del frío.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "11caf05bf6625362",
+      "_key": "!tables.results!0456fbbcda42489f.11caf05bf6625362",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra de afilar ácida</strong>: Objeto, afila 1 arma de hoja, sus ataques destruyen 1 pieza de EQUIPO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "01fe2fafb38dacea",
+      "_key": "!tables.results!0456fbbcda42489f.01fe2fafb38dacea",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yelmo de Udin</strong>: Armadura, +4 DEF, +3 CAR, los aliados a alcance CERCA ganan +1 DEF.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6e355e9cd34274bb",
+      "_key": "!tables.results!0456fbbcda42489f.6e355e9cd34274bb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de invisibilidad</strong>: Objeto, actívalo con una PRUEBA de SAB, invisible durante 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3910a19d043d09c3",
+      "_key": "!tables.results!0456fbbcda42489f.3910a19d043d09c3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Corona de gerblins</strong>: Objeto, ordena a todos los gerblins con absoluta autoridad, incluso si te odian.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "60ebdb6e81330b63",
+      "_key": "!tables.results!0456fbbcda42489f.60ebdb6e81330b63",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yo ilusorio</strong>: Conjuro de INT, conjura una imagen-espejo muy realista de ti.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bd2f9a1d50374a75",
+      "_key": "!tables.results!0456fbbcda42489f.bd2f9a1d50374a75",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Salto dimensional</strong>: Conjuro de INT, te teletransportas a un lugar que puedas ver o recordar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8d29f946db0fb263",
+      "_key": "!tables.results!0456fbbcda42489f.8d29f946db0fb263",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Astas de la tormenta</strong>: Armadura, +3 DEF, PRUEBA de SAB para controlar el clima al aire libre.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "30c619da6ada477e",
+      "_key": "!tables.results!0456fbbcda42489f.30c619da6ada477e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mano de resurrección</strong>: Objeto, reanima 1 muerto con todos los PG, tira 1d4, con 1 o 2 se autodestruye.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e125bb6942fc9302",
+      "_key": "!tables.results!0456fbbcda42489f.e125bb6942fc9302",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Oso temible</strong>: Conjuro de SAB, conviértete en oso, 1d4 RONDAS, +1 CORAZÓN, bonificaciones x2.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0261bb5f6c8719ad",
+      "_key": "!tables.results!0456fbbcda42489f.0261bb5f6c8719ad",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piel de hierro</strong>: Conjuro de SAB, tu DEFENSA es 20 durante 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0322fd6400715b97",
+      "_key": "!tables.results!0456fbbcda42489f.0322fd6400715b97",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gar lupulado</strong>: Comida, cura todos los PG, todas las PRUEBAS son FÁCILES durante 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "816a68fa4cca59f4",
+      "_key": "!tables.results!0456fbbcda42489f.816a68fa4cca59f4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bomba enana</strong>: Arma, la mecha arde 1d4 RONDAS, explota con 4d12 PG a cualquier enemigo CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "48d22d5c7586a5de",
+      "_key": "!tables.results!0456fbbcda42489f.48d22d5c7586a5de",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Capucha del miedo</strong>: Armadura, +3 DEF, los enemigos huyen si no superan una PRUEBA de SAB.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "12a6f6c9ef0922de",
+      "_key": "!tables.results!0456fbbcda42489f.12a6f6c9ef0922de",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tiara de diamantes</strong>: Objeto, una corona que vale más que una pequeña ciudad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "27aa00b9433d9179",
+      "_key": "!tables.results!0456fbbcda42489f.27aa00b9433d9179",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Rosa de marfil</strong>: Objeto, entrégala a una persona, esa persona te protegerá con su vida.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1f3389916b7701df",
+      "_key": "!tables.results!0456fbbcda42489f.1f3389916b7701df",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Diente de agnar</strong>: Objeto, acóplalo a un arma, hace daño SUPREMO con cualquier tirada de 15+.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bf1cad476eb64503",
+      "_key": "!tables.results!0456fbbcda42489f.bf1cad476eb64503",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espiral de magma</strong>: Objeto, humo y fuego, PRUEBAS de FUE FÁCILES o ESFUERZO de FUE SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8e903911eb4b629b",
+      "_key": "!tables.results!0456fbbcda42489f.8e903911eb4b629b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Botas de rana</strong>: Armadura, +2 DEF, cuando te muevas a alcance LEJOS, salta con facilidad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4d9e1e99654ba0d2",
+      "_key": "!tables.results!0456fbbcda42489f.4d9e1e99654ba0d2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Casaca heroica</strong>: Objeto, si gritas «¡Hurra!», quien responda «¡Hurra!» tira FÁCIL el siguiente turno.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0abcecbb1481bea0",
+      "_key": "!tables.results!0456fbbcda42489f.0abcecbb1481bea0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Canción de la montaña</strong>: Conjuro de INT, ¡canta!, para resistir la persuasión -5 CAR, alcance LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e8b2f1c85f8701ac",
+      "_key": "!tables.results!0456fbbcda42489f.e8b2f1c85f8701ac",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pistola arpón</strong>: Arma, mágica, ataca para agarrar a 1 enemigo con un +5 FUE si quiere escapar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0110588496dd469a",
+      "_key": "!tables.results!0456fbbcda42489f.0110588496dd469a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arco rastreador</strong>: Arma, mágica, si conoces el nombre del objetivo, nunca fallas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9c49342fa0a19d3e",
+      "_key": "!tables.results!0456fbbcda42489f.9c49342fa0a19d3e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cubo gelatinoso mascota</strong>: Criatura, se cree que eres su padre, 7,5 cm de lado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "05836497e6037efb",
+      "_key": "!tables.results!0456fbbcda42489f.05836497e6037efb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gerblin mascota</strong>: Criatura, este desdichado pequeñajo mal equipado ha jurado no dejarte jamás.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7d6a3c1ddb922067",
+      "_key": "!tables.results!0456fbbcda42489f.7d6a3c1ddb922067",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espada de fuego</strong>: Arma, mágica, +3 INTENTOS y ESFUERZO, inflamable, 1d4 de daño, 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9d231179a59c65bd",
+      "_key": "!tables.results!0456fbbcda42489f.9d231179a59c65bd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ola furiosa</strong>: Conjuro de SAB, si estás CERCA del mar, invocas 1 ola gigante, impacta en 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3cf712e0295e6b89",
+      "_key": "!tables.results!0456fbbcda42489f.3cf712e0295e6b89",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Inversión gravitatoria</strong>: Conjuro de INT, invierte la gravedad, alcance LEJOS, durante 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c2cb4136d1a88aa7",
+      "_key": "!tables.results!0456fbbcda42489f.c2cb4136d1a88aa7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yelmo horrendo</strong>: Armadura, +3 DEF, ganas el conjuro ESTALLIDO PSÍQUICO de un cerebro horrendo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "162da82737632420",
+      "_key": "!tables.results!0456fbbcda42489f.162da82737632420",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Trípode del artillero</strong>: Objeto, +5 INTENTOS y ESFUERZO al disparar a objetivos más allá de LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4598cf98f504c8d5",
+      "_key": "!tables.results!0456fbbcda42489f.4598cf98f504c8d5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vigilante</strong>: Objeto, pequeño ojo de cristal, ubícalo y observa lo que capta en un radio de 1,5 km.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7b8c83d09a30f5c9",
+      "_key": "!tables.results!0456fbbcda42489f.7b8c83d09a30f5c9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cheddar de Dobb</strong>: Comida, 3 uds., añádelo a cualquier COMIDA para duplicar sus efectos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8bf211d1092faf16",
+      "_key": "!tables.results!0456fbbcda42489f.8bf211d1092faf16",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Disco de Yalfonso</strong>: Objeto, un disco de energía que levita sin fricción y soporta hasta 90 kg.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7dee11addbf7cf2f",
+      "_key": "!tables.results!0456fbbcda42489f.7dee11addbf7cf2f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arnés de batalla de Ramthas</strong>: Armadura, +1 DEF, obtienes 3 espacios más en el EQUIPO equipado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        40,
+        40
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6f71dd71a9fa2e31",
+      "_key": "!tables.results!0456fbbcda42489f.6f71dd71a9fa2e31",
+      "type": "text",
+      "name": "",
+      "description": "<strong>¡Más huecos!</strong>: Objeto, obtienes 10 espacios más en el EQUIPO CARGADO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fc1da9b103112e2e",
+      "_key": "!tables.results!0456fbbcda42489f.fc1da9b103112e2e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Llamada de Aram</strong>: Objeto, cuerno de guerra, hazlo sonar, se escucha a 8 km, +3 CAR.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "50fd8dc3448bb915",
+      "_key": "!tables.results!0456fbbcda42489f.50fd8dc3448bb915",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sopa genética</strong>: Comida, convierte al que la toma en una nueva FORMA DE VIDA aleatoria al instante.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        43,
+        43
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7b1906b7762e2fa5",
+      "_key": "!tables.results!0456fbbcda42489f.7b1906b7762e2fa5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cuerda rúnica</strong>: Objeto, CUALQUIER tirada que use esta cuerda es FÁCIL, 15 m de longitud.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        44,
+        44
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b2b5164176c9f845",
+      "_key": "!tables.results!0456fbbcda42489f.b2b5164176c9f845",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra de Thoor</strong>: Objeto, de pequeño tamaño, solo el saqueador puede levantarla o moverla.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f72eebe93c72a2e3",
+      "_key": "!tables.results!0456fbbcda42489f.f72eebe93c72a2e3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gafas de rayo de gnomo</strong>: Armadura, +2 DEF, dispara un rayo de daño SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c90473b74a4b1f28",
+      "_key": "!tables.results!0456fbbcda42489f.c90473b74a4b1f28",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Garras salvajes</strong>: Arma, mágica, cuchillas retráctiles, +3 INTENTOS, tira ESFUERZO dos veces al dañar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        47,
+        47
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cba9ac819e201781",
+      "_key": "!tables.results!0456fbbcda42489f.cba9ac819e201781",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cinturón del glotón</strong>: Armadura, +4 DEF, nunca fallarás otra PRUEBA de CON.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        48,
+        48
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6ef627c66d2fb73c",
+      "_key": "!tables.results!0456fbbcda42489f.6ef627c66d2fb73c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Libro del infinito</strong>: Objeto, tienes un recuerdo perfecto de cada dato que has conocido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        49,
+        49
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5a346bb01a204a3b",
+      "_key": "!tables.results!0456fbbcda42489f.5a346bb01a204a3b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Amuleto del trueno</strong>: Objeto, al tirar SUPREMO, vuelve a tirar cualquier resultado menor que 6.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        50,
+        50
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2fd7ed7cd8879da1",
+      "_key": "!tables.results!0456fbbcda42489f.2fd7ed7cd8879da1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Maravilloso saco de Lemninkainen</strong>: Objeto, aumenta los espacios de tu EQUIPO CARGADO a 20.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        51,
+        51
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3dc16f8dd54bde87",
+      "_key": "!tables.results!0456fbbcda42489f.3dc16f8dd54bde87",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Akintu</strong>: Objeto, extraña estatua tiki que trae buena suerte, si sacas un 19, trátalo como un 20.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        52,
+        52
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6402b2713c4dff1e",
+      "_key": "!tables.results!0456fbbcda42489f.6402b2713c4dff1e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sándwich encantado</strong>: Comida, no se estropea, 5 bocados, 1 = 1d8 PG, cuando se termina +1 CON.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        53,
+        53
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "983f12f81668da2e",
+      "_key": "!tables.results!0456fbbcda42489f.983f12f81668da2e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Búfalo celestial</strong>: Objeto, montura que desciende del cielo, transporta 8 personas y 10 de BOTÍN.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        54,
+        54
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "24c6e5d1ac55b75e",
+      "_key": "!tables.results!0456fbbcda42489f.24c6e5d1ac55b75e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Colmillo Rojo</strong>: Arma, mágica, espadón, te curas la mitad del daño que inflijas con esta arma.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        55,
+        55
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a92e901d60ff2f20",
+      "_key": "!tables.results!0456fbbcda42489f.a92e901d60ff2f20",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dardos de cristal</strong>: Munición, mágica, 3 uds., inmovilizan, en 1d4 RONDAS explotan y causan 2d12.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        56,
+        56
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c8d2c32492b6bc27",
+      "_key": "!tables.results!0456fbbcda42489f.c8d2c32492b6bc27",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Corazón de la Tierra</strong>: Objeto, un enorme rubí, la joya más grande y rara del mundo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9940fe12524cc12e",
+      "_key": "!tables.results!0456fbbcda42489f.9940fe12524cc12e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fundidor de metales</strong>: Objeto, máx. potencia en 1d4 RONDAS, vaporiza objetos metálicos, CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        58,
+        58
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "89fbb077f1782642",
+      "_key": "!tables.results!0456fbbcda42489f.89fbb077f1782642",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Trampa fantasmal</strong>: Objeto, retiene a 5 seres incorpóreos, para liberarse realizar una PRUEBA de DES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        59,
+        59
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "65b3eaaa6f8e0dff",
+      "_key": "!tables.results!0456fbbcda42489f.65b3eaaa6f8e0dff",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Armadura de adamantino</strong>: Armadura, +8 DEF, ignora daño por debajo de 3, ocupa 5 espacios.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        60,
+        60
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f53ff2db22c6056f",
+      "_key": "!tables.results!0456fbbcda42489f.f53ff2db22c6056f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Brazo mecánico</strong>: Objeto, prótesis, +3 FUE, todas las PRUEBAS de FUE son FÁCILES, -1 CAR.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        61,
+        61
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "44e39c0d53112aec",
+      "_key": "!tables.results!0456fbbcda42489f.44e39c0d53112aec",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Zumo de Safo</strong>: Comida, +8 INT, triplica el ESFUERZO de tu próximo CONJURO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dc2e329a65a91b15",
+      "_key": "!tables.results!0456fbbcda42489f.dc2e329a65a91b15",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Traje Styll</strong>: Armadura, +4 DEF, no complementar, respiras en cualquier lugar, cura 1 PG/RONDA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "37e22204b903b9ef",
+      "_key": "!tables.results!0456fbbcda42489f.37e22204b903b9ef",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Brazalete de Thoor</strong>: Objeto, +2 FUE.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        64,
+        64
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cac4a37fe043d65b",
+      "_key": "!tables.results!0456fbbcda42489f.cac4a37fe043d65b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de rapidez</strong>: Objeto, +2 DES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        65,
+        65
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "630c48727679e627",
+      "_key": "!tables.results!0456fbbcda42489f.630c48727679e627",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cota del borracho</strong>: Armadura, +2 DEF, +2 CON, no fallas PRUEBAS relacionadas con el gar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        66,
+        66
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "10c04281d86b6f46",
+      "_key": "!tables.results!0456fbbcda42489f.10c04281d86b6f46",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cristal del sabio</strong>: Objeto, +2 INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        67,
+        67
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6d45824cf2333cbe",
+      "_key": "!tables.results!0456fbbcda42489f.6d45824cf2333cbe",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Efigie de Osric</strong>: Objeto, +2 SAB.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        68,
+        68
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d0c52bed1d933a8b",
+      "_key": "!tables.results!0456fbbcda42489f.d0c52bed1d933a8b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gorjal reluciente</strong>: Armadura, +1 DEF, +2 CAR.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        69,
+        69
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0f38c2002ce908fa",
+      "_key": "!tables.results!0456fbbcda42489f.0f38c2002ce908fa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Daga de lo invisible</strong>: Arma, mágica, si no detecta tu ataque, la víctima (tamaño humano) cae a 0 PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        70,
+        70
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cc85bf3ecbe20522",
+      "_key": "!tables.results!0456fbbcda42489f.cc85bf3ecbe20522",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pala del verdugo</strong>: Arma, mágica, con un 20, decapita a cualquier objetivo (tamaño humano).",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        71,
+        71
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bf535aa103edd82e",
+      "_key": "!tables.results!0456fbbcda42489f.bf535aa103edd82e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Los Ocultos</strong>: CONJURO de INT, los aliados CERCA son invisibles 1d4 RONDAS, visibles al alejarse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        72,
+        72
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "055c0e41e49b3d08",
+      "_key": "!tables.results!0456fbbcda42489f.055c0e41e49b3d08",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yelmo del exterminador</strong>: Armadura, +2 DEF, +6 ESFUERZO de ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        73,
+        73
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "585d0990d1980337",
+      "_key": "!tables.results!0456fbbcda42489f.585d0990d1980337",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ojo de Idimmu</strong>: Objeto, amuleto, +6 ESFUERZO MÁGICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        74,
+        74
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fc8cbdcbf4868623",
+      "_key": "!tables.results!0456fbbcda42489f.fc8cbdcbf4868623",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bendición de los dioses</strong>: Objeto, a OTRO JUGADOR, recompensa de hito de su elección, 1 uso.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        75,
+        75
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "420cd08cfe3dde93",
+      "_key": "!tables.results!0456fbbcda42489f.420cd08cfe3dde93",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Setas del tiempo</strong>: Comida, SALTA el siguiente turno del DJ.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        76,
+        76
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6eca8bc60eb01159",
+      "_key": "!tables.results!0456fbbcda42489f.6eca8bc60eb01159",
+      "type": "text",
+      "name": "",
+      "description": "Tira dos veces en la tabla de @UUID[Compendium.icrpg-es-compendium.tables.RollTable.a31c89e9baba51f9]{Botín antiguo}.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        77,
+        77
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8f6e01d5f654b4ce",
+      "_key": "!tables.results!0456fbbcda42489f.8f6e01d5f654b4ce",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Rayo reductor</strong>: Conjuro de INT, reduce 1 objetivo a 0,001 de su tamaño, dura 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        78,
+        78
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4bf5a50e94b3f3aa",
+      "_key": "!tables.results!0456fbbcda42489f.4bf5a50e94b3f3aa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Crecimiento de gigante</strong>: Conjuro de SAB, aumenta 1 objetivo x5 su tamaño, dura 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        79,
+        79
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8102a6a4935c5c37",
+      "_key": "!tables.results!0456fbbcda42489f.8102a6a4935c5c37",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Muro del bastión de Osric</strong>: Conjuro de SAB, crea un gran muro de castillo con rocas o adoquines.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        80,
+        80
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7a472ee07e4b137e",
+      "_key": "!tables.results!0456fbbcda42489f.7a472ee07e4b137e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Destruir a los muertos</strong>: Conjuro de INT, aniquila 1 no muerto por cada PG sacrificado, LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        81,
+        81
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b1a09dc7988eb772",
+      "_key": "!tables.results!0456fbbcda42489f.b1a09dc7988eb772",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Barco fantasma</strong>: Objeto, conjura un galeón negro sin tripulación, permanece 1d4 semanas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        82,
+        82
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "af8279f60701d05e",
+      "_key": "!tables.results!0456fbbcda42489f.af8279f60701d05e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sangre de dragón</strong>: Comida, te crecen alas y exhalas fuego, durante 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        83,
+        83
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f68ee6bc428cd849",
+      "_key": "!tables.results!0456fbbcda42489f.f68ee6bc428cd849",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gungnir</strong>: Arma, mágica, lanza, condena al objetivo, +10 CAR en 1,5 km.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        84,
+        84
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d2e2110880add288",
+      "_key": "!tables.results!0456fbbcda42489f.d2e2110880add288",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Portal cósmico</strong>: Objeto, abre un portal, accedes a CUALQUIER mundo, 8 PG para atravesarlo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        85,
+        85
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "64888137f4363583",
+      "_key": "!tables.results!0456fbbcda42489f.64888137f4363583",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Invulnerabilidad</strong>: Conjuro de SAB, unge al objetivo, no se puede dañar durante 1d8 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        86,
+        86
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7278b4f0d8fe9496",
+      "_key": "!tables.results!0456fbbcda42489f.7278b4f0d8fe9496",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sherherezazahd</strong>: Objeto, espada fantasmal, añade ESFUERZO MÁGICO a todos los ataques.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        87,
+        87
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "48b59cacc000e68f",
+      "_key": "!tables.results!0456fbbcda42489f.48b59cacc000e68f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Portal temporal</strong>: Objeto, acceso a CUALQUIER momento en la ubicación actual, envejece 10 años.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        88,
+        88
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b5f77eb181026247",
+      "_key": "!tables.results!0456fbbcda42489f.b5f77eb181026247",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gar apestoso</strong>: Comida, sueltas un eructo venenoso, reduces a 1 criatura a alcance CERCA a 1 CORAZÓN.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        89,
+        89
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c1339b48b3b5707f",
+      "_key": "!tables.results!0456fbbcda42489f.c1339b48b3b5707f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Camino vital</strong>: Objeto, dejas un rastro de flores, los que andan por él se curan 2 PG/RONDA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        90,
+        90
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f31ce399ee72b146",
+      "_key": "!tables.results!0456fbbcda42489f.f31ce399ee72b146",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Martillo del infierno</strong>: Arma, mágica, cualquier ESFUERZO afecta a todos los enemigos a alcance CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        91,
+        91
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f2ec3d1e979e09fd",
+      "_key": "!tables.results!0456fbbcda42489f.f2ec3d1e979e09fd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Alas de Gabriel</strong>: Armadura, +5 DEF, plegables, vuelas a voluntad, movimiento máximo x2.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ab051633550f01a7",
+      "_key": "!tables.results!0456fbbcda42489f.ab051633550f01a7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pozo de los deseos</strong>: Objeto, inamovible al usarlo, 1 DESEO al AÑO, se hace realidad en 1d4 días.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        93,
+        93
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e5a2b22e62478eb4",
+      "_key": "!tables.results!0456fbbcda42489f.e5a2b22e62478eb4",
+      "type": "text",
+      "name": "",
+      "description": "<strong><em>Sobre la maestría</em></strong>: Objeto, libro, 3 páginas, aprendes una recompensa de hito por página.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        94,
+        94
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5f8e4760d50802cf",
+      "_key": "!tables.results!0456fbbcda42489f.5f8e4760d50802cf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Estrella de Unadai</strong>: Comida, obtienes +1 a todas las CARACTERÍSTICAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        95,
+        95
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dd2819a434fc45f3",
+      "_key": "!tables.results!0456fbbcda42489f.dd2819a434fc45f3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Visión de la perfección</strong>: Trampa, revélasela a un ser MALVADO, PRUEBA DIFÍCIL CAR o se vuelve BUENO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        96,
+        96
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1208b32600961e5c",
+      "_key": "!tables.results!0456fbbcda42489f.1208b32600961e5c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Agua de la vida</strong>: Comida, mueres, vuelve a la vida 1d4 RONDAS después con 2 CORAZONES extras.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d3e222bb24c44cfb",
+      "_key": "!tables.results!0456fbbcda42489f.d3e222bb24c44cfb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hidromiel de Udin</strong>: Comida, quienes beben se despiertan al día siguiente con 1 CORAZÓN extra.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bc64bb87ee7b1d60",
+      "_key": "!tables.results!0456fbbcda42489f.bc64bb87ee7b1d60",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escudo angelical</strong>: Armadura, +6 DEF, tú y tus aliados CERCA ignoráis cualquier daño de 5 o menos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        99,
+        99
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3d85e1cbe5b35696",
+      "_key": "!tables.results!0456fbbcda42489f.3d85e1cbe5b35696",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Necronomicón</strong>: Objeto, crea 1 CONJURO de INT o SAB con una PRUEBA DIFÍCIL de INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d100",
+  "folder": "3a7989f3956262c3",
+  "sort": 26000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 392"
+    }
+  }
+}

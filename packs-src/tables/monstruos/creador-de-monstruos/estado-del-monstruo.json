@@ -1,0 +1,342 @@
+{
+  "_id": "fdf9ad464cdebb91",
+  "_key": "!tables!fdf9ad464cdebb91",
+  "name": "Estado del monstruo",
+  "img": "icons/svg/skull.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "7fb2c4f002f796f9",
+      "_key": "!tables.results!fdf9ad464cdebb91.7fb2c4f002f796f9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Atormentado</strong>: Experimentan con él o le torturan con algún propósito horrible.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9b6321ef1996503b",
+      "_key": "!tables.results!fdf9ad464cdebb91.9b6321ef1996503b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Prisionero</strong>: Encadenado o enjaulado por sus amos para controlar su furia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "209c7e21af3d147d",
+      "_key": "!tables.results!fdf9ad464cdebb91.209c7e21af3d147d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Encolerizado</strong>: La criatura está fuera de control por la rabia. Haces que empeore.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3a3712a05c72a7c9",
+      "_key": "!tables.results!fdf9ad464cdebb91.3a3712a05c72a7c9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mejorado</strong>: Han implantado COSAS en esta bestia... cosas mortíferas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b9cc5b1691f1e607",
+      "_key": "!tables.results!fdf9ad464cdebb91.b9cc5b1691f1e607",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Moribundo</strong>: Está casi muerto y aun así se niega a rendirse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5045edd2697400e3",
+      "_key": "!tables.results!fdf9ad464cdebb91.5045edd2697400e3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Enjambre</strong>: Son muchos, y algo los sacude en un frenesí salvaje.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "67c3dc546c68391a",
+      "_key": "!tables.results!fdf9ad464cdebb91.67c3dc546c68391a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Alimentándose</strong>: Este es un mal momento para interrumpirlo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5372b6f0dcf1352b",
+      "_key": "!tables.results!fdf9ad464cdebb91.5372b6f0dcf1352b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Inactivo</strong>: Yace dormido. Deberíamos poder evitarlo sin que nos detecte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "071cf5e01a46c6cb",
+      "_key": "!tables.results!fdf9ad464cdebb91.071cf5e01a46c6cb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cibernético</strong>: ¿Eso de ahí son SISTEMAS HIDRÁULICOS?",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f51c083eefd5041d",
+      "_key": "!tables.results!fdf9ad464cdebb91.f51c083eefd5041d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Inscrito con runas</strong>: Alguna magia ha grabado símbolos brillantes en la carne de la bestia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "68b839e5e298cb5d",
+      "_key": "!tables.results!fdf9ad464cdebb91.68b839e5e298cb5d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mutado</strong>: ¡Y pensé que el último era feo!",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "571631348a2bb293",
+      "_key": "!tables.results!fdf9ad464cdebb91.571631348a2bb293",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Confundido</strong>: Se tambalea, desesperado por recuperar el sentido o aliviar el vértigo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cabf929c69a922b5",
+      "_key": "!tables.results!fdf9ad464cdebb91.cabf929c69a922b5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hambriento</strong>: El estado natural de todo ser vivo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "57ef596b42f8084e",
+      "_key": "!tables.results!fdf9ad464cdebb91.57ef596b42f8084e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Oculto</strong>: Sale de su escondrijo y se abalanza sobre su presa, eligiendo a los pequeños o débiles.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3e19772a1b4b425d",
+      "_key": "!tables.results!fdf9ad464cdebb91.3e19772a1b4b425d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Camuflado</strong>: ¡Están saliendo de las malditas paredes!",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b2be36cf3df3378b",
+      "_key": "!tables.results!fdf9ad464cdebb91.b2be36cf3df3378b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ardiendo</strong>: Está en llamas, ya sea por su propio poder o algún fallo extraño, y prende todo lo que toca.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4604adfb9678356a",
+      "_key": "!tables.results!fdf9ad464cdebb91.4604adfb9678356a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Se divide</strong>: Algún tipo de metagénesis celular... pero ¿CÓMO?",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7cf95ebaa8bbc32d",
+      "_key": "!tables.results!fdf9ad464cdebb91.7cf95ebaa8bbc32d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Irrumpiendo</strong>: ¡Bum! Se abre camino a través de una verja, pared o puerta.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4f994c6f7fb02e58",
+      "_key": "!tables.results!fdf9ad464cdebb91.4f994c6f7fb02e58",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cambiante</strong>: Una criatura se está convirtiendo en otra y, por un tiempo, tiene las capacidades de ambas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b8fd488c01bc35a1",
+      "_key": "!tables.results!fdf9ad464cdebb91.b8fd488c01bc35a1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Muerto viviente</strong>: Alguien ya lo mató, y algún maldito idiota lo trajo de vuelta.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "c99537de3216db78",
+  "sort": 18000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 382"
+    }
+  }
+}

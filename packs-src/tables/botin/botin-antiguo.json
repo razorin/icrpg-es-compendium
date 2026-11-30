@@ -1,0 +1,1622 @@
+{
+  "_id": "a31c89e9baba51f9",
+  "_key": "!tables!a31c89e9baba51f9",
+  "name": "Botín antiguo",
+  "img": "icons/svg/chest.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "d7d7d0ad3d1589bf",
+      "_key": "!tables.results!a31c89e9baba51f9.d7d7d0ad3d1589bf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bollos rancios</strong>: Comida, cura 5 PG, pero tienen un sabor asqueroso.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3a131a46f4b858bd",
+      "_key": "!tables.results!a31c89e9baba51f9.3a131a46f4b858bd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Levitación</strong>: Conjuro de INT, encanta a un objetivo, flota hasta 2 m de alto durante 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b38190d55c4a2972",
+      "_key": "!tables.results!a31c89e9baba51f9.b38190d55c4a2972",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Identificar</strong>: Conjuro de INT, el lanzador no hace tirada, otorga +3 a una tirada de INT/Investigar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0147e59694628acf",
+      "_key": "!tables.results!a31c89e9baba51f9.0147e59694628acf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>10 flechas mágicas</strong>: Munición, daño mágico con arco, se recuperan, se rompen con fallo crítico.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b4b5c4109b9fd3c9",
+      "_key": "!tables.results!a31c89e9baba51f9.b4b5c4109b9fd3c9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Picoteo rápido</strong>: Comida, gana un MOVIMIENTO adicional tras tu próximo MOVIMIENTO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3666878d37cb9492",
+      "_key": "!tables.results!a31c89e9baba51f9.3666878d37cb9492",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bocaditos de araña</strong>: Comida, cura 2d6 PG, pero básicamente estás comiéndote un bicho.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4b2d16b4d493cf3c",
+      "_key": "!tables.results!a31c89e9baba51f9.4b2d16b4d493cf3c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Festín de alitas de pollo</strong>: Comida, cura a todos los aliados 1d8 si están en CONTACTO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6c9eb13550a71a51",
+      "_key": "!tables.results!a31c89e9baba51f9.6c9eb13550a71a51",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Armadura de fe</strong>: Conjuro de SAB, da a un objetivo +3 DEF durante 1 turno.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2365bda7345a37b3",
+      "_key": "!tables.results!a31c89e9baba51f9.2365bda7345a37b3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espada de plata</strong>: Arma, +1 ESFUERZO, propiedades de plata.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "db67e3d5c4d71b6a",
+      "_key": "!tables.results!a31c89e9baba51f9.db67e3d5c4d71b6a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Red</strong>: Arma, PRUEBA de FUE o quedas enredado; PRUEBAS DIFÍCILES y solo puedes moverte a CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5bab91d46be1a790",
+      "_key": "!tables.results!a31c89e9baba51f9.5bab91d46be1a790",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Disfraces</strong>: Objeto, siempre que engañes a un extraño, haz ESFUERZO SUPREMO y PRUEBAS FÁCILES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e4cb6b387bcca513",
+      "_key": "!tables.results!a31c89e9baba51f9.e4cb6b387bcca513",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Chaleco de mithril</strong>: Armadura, resta 2 a todo el daño de ARMA que recibas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fe7d8d6081ca321a",
+      "_key": "!tables.results!a31c89e9baba51f9.fe7d8d6081ca321a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Amuleto de Égida</strong>: Objeto, tira 1d8 al morir.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1b6e18e7b3155cf6",
+      "_key": "!tables.results!a31c89e9baba51f9.1b6e18e7b3155cf6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Esencia de Iradrum</strong>: Comida, en las 24 horas siguientes, si caes a 0 PG, recuperas al instante 1 PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a9f2c794dcdb3ff9",
+      "_key": "!tables.results!a31c89e9baba51f9.a9f2c794dcdb3ff9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tocino de Ire</strong>: Comida, cura 3d12.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e03eedc7800a5263",
+      "_key": "!tables.results!a31c89e9baba51f9.e03eedc7800a5263",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Botas de aleta</strong>: Armadura, +1 DEF, duplica el ESFUERZO y alcance al nadar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a981b5db307df774",
+      "_key": "!tables.results!a31c89e9baba51f9.a981b5db307df774",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gar rojo</strong>: Comida, cura todos los PG, ignoras el daño recibido en el siguiente ataque.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ab6f4bb7389ed29d",
+      "_key": "!tables.results!a31c89e9baba51f9.ab6f4bb7389ed29d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Capa de sombras</strong>: Armadura, +1 DEF, tiradas FÁCILES al escabullirse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f806e6e3acdb4e10",
+      "_key": "!tables.results!a31c89e9baba51f9.f806e6e3acdb4e10",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escudo del león</strong>: Armadura, +2 DEF al portador y los aliados que están a alcance CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "66c677040d600577",
+      "_key": "!tables.results!a31c89e9baba51f9.66c677040d600577",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yelmo de demonio</strong>: Armadura, +1 DEF, +3 CAR al intimidar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "38ac59f7ca4e0872",
+      "_key": "!tables.results!a31c89e9baba51f9.38ac59f7ca4e0872",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Toque sanador</strong>: Conjuro de SAB, toca para curar a un aliado con ESFUERZO MÁGICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c9f2408e9eb3d96e",
+      "_key": "!tables.results!a31c89e9baba51f9.c9f2408e9eb3d96e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Explosión sanadora</strong>: Conjuro de SAB, cura a todos los aliados CERCA con doble ESFUERZO MÁGICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c8fefd9b0a6af297",
+      "_key": "!tables.results!a31c89e9baba51f9.c8fefd9b0a6af297",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hiedrapresa</strong>: Conjuro de SAB, atraes a un monstruo o aliado CERCA, tirada FUE para resistirse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "da848ac92a4f9f41",
+      "_key": "!tables.results!a31c89e9baba51f9.da848ac92a4f9f41",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Rayo</strong>: Conjuro de INT, consume 1-12 PG, explosión mágica, x2 contra armadura metálica.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5f73ff9932d7d99d",
+      "_key": "!tables.results!a31c89e9baba51f9.5f73ff9932d7d99d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Explosión de hielo</strong>: Conjuro de INT, inflige daño MÁGICO e inmoviliza al objetivo durante 1 turno.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "60b1a11f457aef41",
+      "_key": "!tables.results!a31c89e9baba51f9.60b1a11f457aef41",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bomba arcana</strong>: Conjuro de INT, orbe brillante, explota en 1d4 RONDAS, 2d12 de daño, CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "59bff84a9edd8b76",
+      "_key": "!tables.results!a31c89e9baba51f9.59bff84a9edd8b76",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hacha de batalla maltrecha</strong>: Arma, -2 a los INTENTOS, siempre tira ESFUERZO SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "df750767e2c05adb",
+      "_key": "!tables.results!a31c89e9baba51f9.df750767e2c05adb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bola de fuego</strong>: Conjuro de INT, explosión contra todos los objetivos CERCA de una ubicación.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fc4d771a7d503d48",
+      "_key": "!tables.results!a31c89e9baba51f9.fc4d771a7d503d48",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Botas de garra</strong>: Armadura, camina en cualquier superficie y dirección sin tirada.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "08203a0f1ec62125",
+      "_key": "!tables.results!a31c89e9baba51f9.08203a0f1ec62125",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra del corazón</strong>: Objeto, añade 1 corazón a tu máximo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6721e1d049bf26b6",
+      "_key": "!tables.results!a31c89e9baba51f9.6721e1d049bf26b6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vínculo</strong>: Conjuro de SAB, encanta 1 objeto, este hace ESFUERZO MÁGICO y +1 por corazón gastado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "41d73a54059450bf",
+      "_key": "!tables.results!a31c89e9baba51f9.41d73a54059450bf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Grimorio encantado</strong>: Objeto, considera un 19+ natural como impacto crítico al lanzar conjuros.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1d398a653ae67c37",
+      "_key": "!tables.results!a31c89e9baba51f9.1d398a653ae67c37",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Amuleto del guerrero</strong>: Objeto, usa ESFUERZO MÁGICO con cualquier arma.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "aefb9c73bdbb9244",
+      "_key": "!tables.results!a31c89e9baba51f9.aefb9c73bdbb9244",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escudo divino</strong>: Conjuro de SAB, encanta 1 objetivo visible, absorbe 10 puntos de ESFUERZO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fa2fea9b263ed757",
+      "_key": "!tables.results!a31c89e9baba51f9.fa2fea9b263ed757",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bastón de los elementos</strong>: Objeto, x3 ESFUERZO MÁGICO elemental hecho con CONJUROS de INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8eedbe072749f132",
+      "_key": "!tables.results!a31c89e9baba51f9.8eedbe072749f132",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Capa de Aras</strong>: Armadura, desvía un ataque de ARMA contra ti por turno.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "403d137a185ab8fd",
+      "_key": "!tables.results!a31c89e9baba51f9.403d137a185ab8fd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guanteletes de plata</strong>: Armadura, +3 FUE al sujetar o agarrar, propiedades de plata.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3d059cf5997577d6",
+      "_key": "!tables.results!a31c89e9baba51f9.3d059cf5997577d6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gancho de hierro</strong>: Arma, usa 1 turno para atraer a 1 objetivo a tu ubicación, alcance LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c26ec75aec0b3049",
+      "_key": "!tables.results!a31c89e9baba51f9.c26ec75aec0b3049",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Expulsar no muertos</strong>: Conjuro de SAB, 1 RONDA, repele 1d8 no muertos, nunca llegan CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "77c1e9dd4f73c3ce",
+      "_key": "!tables.results!a31c89e9baba51f9.77c1e9dd4f73c3ce",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Esquirla de terror</strong>: Objeto, mantenlo en alto, las criaturas pueden resistirse con SAB o huyen 1 turno.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        40,
+        40
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6c087c4f0c014376",
+      "_key": "!tables.results!a31c89e9baba51f9.6c087c4f0c014376",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Resurrección</strong>: Conjuro de SAB, tirada DIFÍCIL, el fallecido al que tocas revive en 4 RONDAS, 1 PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "629fbf26588fed40",
+      "_key": "!tables.results!a31c89e9baba51f9.629fbf26588fed40",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Orbe de dragón</strong>: Objeto, explosión, 4d12 de daño de fuego MÁGICO, alcance LEJOS. Se destruye.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0c4bec3a5b9e7154",
+      "_key": "!tables.results!a31c89e9baba51f9.0c4bec3a5b9e7154",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yelmo de dragón</strong>: Armadura, +2 DEF, el portador es inmune al daño de fuego.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        43,
+        43
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "63f0b8b5130512ff",
+      "_key": "!tables.results!a31c89e9baba51f9.63f0b8b5130512ff",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de fantasmas</strong>: Objeto, tira INT, crea 1 clon CERCA que realice el mismo ataque o acción.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        44,
+        44
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cb8554ffff139aba",
+      "_key": "!tables.results!a31c89e9baba51f9.cb8554ffff139aba",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Corona de la locura</strong>: Objeto, haz que 1 objetivo haga una acción aleatoria (tirada del DJ).",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "255fb0b2de8e5e43",
+      "_key": "!tables.results!a31c89e9baba51f9.255fb0b2de8e5e43",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Alas de roc ahumadas</strong>: Comida, volar durante 4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4b457f2ecd00a606",
+      "_key": "!tables.results!a31c89e9baba51f9.4b457f2ecd00a606",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gar negro</strong>: Comida, +10 DEF durante 4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        47,
+        47
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7f471aca2f670b3b",
+      "_key": "!tables.results!a31c89e9baba51f9.7f471aca2f670b3b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Beso de la reina</strong>: Comida, tu próxima acción es un éxito crítico automático.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        48,
+        48
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "76eb1851e4121765",
+      "_key": "!tables.results!a31c89e9baba51f9.76eb1851e4121765",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Afilado</strong>: Conjuro de INT, añade +2 ESFUERZO a un arma, una vez por arma.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        49,
+        49
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "652662fa3692c55e",
+      "_key": "!tables.results!a31c89e9baba51f9.652662fa3692c55e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escudo de púas</strong>: Armadura, si el ataque enemigo falla, responde con daño de ARMA (sin bonificadores).",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        50,
+        50
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3640a2e1a1951735",
+      "_key": "!tables.results!a31c89e9baba51f9.3640a2e1a1951735",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arco de águilas</strong>: Arma, usa 1 turno adicional para apuntar y hacer el doble de daño.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        51,
+        51
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "732c08a134172624",
+      "_key": "!tables.results!a31c89e9baba51f9.732c08a134172624",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Enjambre</strong>: Conjuro de SAB, área visible, inflige daño MÁGICO a objetivos en CONTACTO, 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        52,
+        52
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a2686a077e4ed763",
+      "_key": "!tables.results!a31c89e9baba51f9.a2686a077e4ed763",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Reparador</strong>: Conjuro de INT, repara al instante un objeto o arma estropeados.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        53,
+        53
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "19a3320f4885019c",
+      "_key": "!tables.results!a31c89e9baba51f9.19a3320f4885019c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escudo de calavera</strong>: Armadura, +2 DEF, se puede utilizar como un arma MÁGICA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        54,
+        54
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "21b54d12ac622a72",
+      "_key": "!tables.results!a31c89e9baba51f9.21b54d12ac622a72",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Lanza de plata</strong>: Arma, mágica, +3 a los INTENTOS de DES cuando se arroja, propiedades de plata.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        55,
+        55
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0f3ce575ae2c505c",
+      "_key": "!tables.results!a31c89e9baba51f9.0f3ce575ae2c505c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yunque enano</strong>: Objeto, cada 1d12 días puedes crear 1 arma con +3 INTENTOS y ESFUERZO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        56,
+        56
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2b7fe92448b4264d",
+      "_key": "!tables.results!a31c89e9baba51f9.2b7fe92448b4264d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Libro de habilidades</strong>: Objeto, con 3 éxitos, ganas +1 permanente a un tipo específico de INTENTO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b337446f78ac1d28",
+      "_key": "!tables.results!a31c89e9baba51f9.b337446f78ac1d28",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de fuego</strong>: Objeto, duplica todo el daño de fuego infligido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        58,
+        58
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c167396c21a6f4b4",
+      "_key": "!tables.results!a31c89e9baba51f9.c167396c21a6f4b4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espada llameante</strong>: Arma, mágica, +1d4 de daño de fuego durante 1d4 RONDAS al impactar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        59,
+        59
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6b6da6db391c8870",
+      "_key": "!tables.results!a31c89e9baba51f9.6b6da6db391c8870",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tirabuzón de genio</strong>: Objeto, usa ESFUERZO SUPREMO con cualquier tirada de INT con éxito.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        60,
+        60
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1dff4b962cbe1828",
+      "_key": "!tables.results!a31c89e9baba51f9.1dff4b962cbe1828",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cáliz de Udin</strong>: Objeto, duplica los efectos de cualquier comida consumida.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        61,
+        61
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "629497f4aa6987a6",
+      "_key": "!tables.results!a31c89e9baba51f9.629497f4aa6987a6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de Aras</strong>: Objeto, al recuperarte, llena 1 CORAZÓN junto a tu RECUPERACIÓN normal.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8484d1623582e6fd",
+      "_key": "!tables.results!a31c89e9baba51f9.8484d1623582e6fd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra del corazón</strong>: Objeto, añade 1 CORAZÓN a tu máximo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "30fd60a08b60daa6",
+      "_key": "!tables.results!a31c89e9baba51f9.30fd60a08b60daa6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Intercambio</strong>: Conjuro de INT, intercambia ubicación con un aliado que puedas ver.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        64,
+        64
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2e886a3de67e40ec",
+      "_key": "!tables.results!a31c89e9baba51f9.2e886a3de67e40ec",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Máscara de Mofune</strong>: Armadura, +1 DEF, tira ESFUERZO SUPREMO al intimidar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        65,
+        65
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1c240920aa393063",
+      "_key": "!tables.results!a31c89e9baba51f9.1c240920aa393063",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de poder</strong>: Objeto, duplica todo el ESFUERZO MÁGICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        66,
+        66
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "28b103d3832f4cb4",
+      "_key": "!tables.results!a31c89e9baba51f9.28b103d3832f4cb4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sello del rey</strong>: Objeto, tienes la última palabra sobre las decisiones del grupo, te aman por ello.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        67,
+        67
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2234742b4d61370c",
+      "_key": "!tables.results!a31c89e9baba51f9.2234742b4d61370c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Martillo enano</strong>: Arma, mágica, tira doble ESFUERZO SUPREMO con un 20 natural.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        68,
+        68
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "07e6b675e1042d13",
+      "_key": "!tables.results!a31c89e9baba51f9.07e6b675e1042d13",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ganzúas de ladrón</strong>: Objeto, +3 a los INTENTOS y duplica ESFUERZO al abrir cofres.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        69,
+        69
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c63732136c4cf4db",
+      "_key": "!tables.results!a31c89e9baba51f9.c63732136c4cf4db",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de gigantes</strong>: Objeto, +1 FUE, +1 DEF.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        70,
+        70
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eeb9e66b739faa9c",
+      "_key": "!tables.results!a31c89e9baba51f9.eeb9e66b739faa9c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Botas maestras</strong>: Objeto, +1 DES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        71,
+        71
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d43fad07a034c74b",
+      "_key": "!tables.results!a31c89e9baba51f9.d43fad07a034c74b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Jarra del rey</strong>: Objeto, +1 CON.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        72,
+        72
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d7f582d660f3054b",
+      "_key": "!tables.results!a31c89e9baba51f9.d7f582d660f3054b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Amuleto de los secretos</strong>: Objeto, +1 INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        73,
+        73
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3bebf6f94a82b9bd",
+      "_key": "!tables.results!a31c89e9baba51f9.3bebf6f94a82b9bd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cuentas de meditación</strong>: Objeto, +1 SAB.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        74,
+        74
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e1ef217da0720317",
+      "_key": "!tables.results!a31c89e9baba51f9.e1ef217da0720317",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ropa de calidad</strong>: Objeto, +1 CAR.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        75,
+        75
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f77e72b25b701593",
+      "_key": "!tables.results!a31c89e9baba51f9.f77e72b25b701593",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Kit de armadura</strong>: Objeto, +2 DEF.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        76,
+        76
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7c357052599b1266",
+      "_key": "!tables.results!a31c89e9baba51f9.7c357052599b1266",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra de fuego</strong>: Objeto, +1 ESFUERZO MÁGICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        77,
+        77
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "373b4a529f4cda51",
+      "_key": "!tables.results!a31c89e9baba51f9.373b4a529f4cda51",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Kit de armas</strong>: Objeto, +2 ESFUERZO DE ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        78,
+        78
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0f830328a2a6cb5c",
+      "_key": "!tables.results!a31c89e9baba51f9.0f830328a2a6cb5c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Catalejo de diamante</strong>: Objeto, +6 SAB en INTENTOS de exploración.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        79,
+        79
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f5b258515321b8f0",
+      "_key": "!tables.results!a31c89e9baba51f9.f5b258515321b8f0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de furia</strong>: Objeto, +3 en ESFUERZO SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        80,
+        80
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5b7e0fa0ff260d5e",
+      "_key": "!tables.results!a31c89e9baba51f9.5b7e0fa0ff260d5e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bastión sagrado</strong>: Conjuro de SAB, toca a 1 aliado, inmune a ESFUERZO NO MÁGICO, 4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        81,
+        81
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b4e0bb93ccfa0197",
+      "_key": "!tables.results!a31c89e9baba51f9.b4e0bb93ccfa0197",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tormenta</strong>: Conjuro de SAB, todo a alcance LEJOS explota con una lluvia de MAGIA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        82,
+        82
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ae42231ea20e00d3",
+      "_key": "!tables.results!a31c89e9baba51f9.ae42231ea20e00d3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cecina del condado</strong>: Comida, regenera 1d12 PG durante las próximas 4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        83,
+        83
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "613e8b8f15b25f42",
+      "_key": "!tables.results!a31c89e9baba51f9.613e8b8f15b25f42",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cota de malla de adamantina</strong>: Armadura, +4 DEF.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        84,
+        84
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "01aca84e66573cb0",
+      "_key": "!tables.results!a31c89e9baba51f9.01aca84e66573cb0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Robavidas</strong>: Arma, mágica, cura la mitad de cualquier daño causado a objetivos vivos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        85,
+        85
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "177a793ee0b1a305",
+      "_key": "!tables.results!a31c89e9baba51f9.177a793ee0b1a305",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Brazaletes de vigor</strong>: Armadura, +1 DEF, tira 1d8 para cualquier ESFUERZO BÁSICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        86,
+        86
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2de2b0d83f468dca",
+      "_key": "!tables.results!a31c89e9baba51f9.2de2b0d83f468dca",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cinturón de hierro cubretripas</strong>: Armadura, + 1 DEF, si fallas CON, inténtalo una vez más.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        87,
+        87
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "53c82274907e12c6",
+      "_key": "!tables.results!a31c89e9baba51f9.53c82274907e12c6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cerveza mortuoria</strong>: Comida, regresa de la muerte con 10 PG. Tras beberla, su efecto dura 1 día.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        88,
+        88
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cc2689471dfc305b",
+      "_key": "!tables.results!a31c89e9baba51f9.cc2689471dfc305b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cerveza vital</strong>: Comida, beber en combate. Un aliado que te toque se cura 1d12 PG, una vez.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        89,
+        89
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ae44511e53389c2d",
+      "_key": "!tables.results!a31c89e9baba51f9.ae44511e53389c2d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gafas de inventor</strong>: Armadura, +1 DEF, crear o reparar máquinas siempre es FÁCIL.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        90,
+        90
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e1d9b29cca7efb86",
+      "_key": "!tables.results!a31c89e9baba51f9.e1d9b29cca7efb86",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pluma de caída</strong>: Objeto, no sufres daño por caída sea cual sea la altura.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        91,
+        91
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f2d0715071372948",
+      "_key": "!tables.results!a31c89e9baba51f9.f2d0715071372948",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Alteratiempo</strong>: Objeto, el DJ debe relanzar 1 dado de TEMPORIZADOR que acabe de lanzar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2dc429af961e2373",
+      "_key": "!tables.results!a31c89e9baba51f9.2dc429af961e2373",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Maza del trueno</strong>: Arma, mágica, un objetivo golpeado queda aturdido su siguiente TURNO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        93,
+        93
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4cd841851e13baa2",
+      "_key": "!tables.results!a31c89e9baba51f9.4cd841851e13baa2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Corcel relámpago</strong>: Objeto, invoca un corcel volador. Lo que te llevaría 1 día, te lleva 1 RONDA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        94,
+        94
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0cfa822a155a0a44",
+      "_key": "!tables.results!a31c89e9baba51f9.0cfa822a155a0a44",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de suerte extraña</strong>: Objeto, si sacas un 1 dos veces, tu error causa algo beneficioso.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        95,
+        95
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8798f30f95d98dc8",
+      "_key": "!tables.results!a31c89e9baba51f9.8798f30f95d98dc8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo del lanzaconjuros</strong>: Objeto, si sacas un crítico al lanzar, prepara otro conjuro al instante.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        96,
+        96
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "148c8260d8f5e482",
+      "_key": "!tables.results!a31c89e9baba51f9.148c8260d8f5e482",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Botas de celeridad</strong>: Armadura, +1 DEF, tras una acción puedes volver a moverte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "afb235f09ed32f74",
+      "_key": "!tables.results!a31c89e9baba51f9.afb235f09ed32f74",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de asesinos</strong>: Objeto, tras un ataque de ARMA exitoso vuelve a atacar con ESFUERZO SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0378b0f259f88602",
+      "_key": "!tables.results!a31c89e9baba51f9.0378b0f259f88602",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Corona astral</strong>: Armadura, +2 DEF, con un crítico en un conjuro puedes lanzarlo desde un aliado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        99,
+        99
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a86206ca9f608e01",
+      "_key": "!tables.results!a31c89e9baba51f9.a86206ca9f608e01",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Festín de reyes</strong>: Comida, todos los aliados recuperan sus PG por completo y reciben 1 cofre.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d100",
+  "folder": "3a7989f3956262c3",
+  "sort": 22000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 384"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "178231232f9252e0",
+  "_key": "!items!178231232f9252e0",
+  "name": "Cambiar la luna",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "e101b84e881966bc",
+  "sort": 51000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Altera el estado temporal de los planetas para cambiar la fase lunar. Una luna creciente puede volverse llena o una luna llena desvanecerse hasta su fase de luna nueva. El efecto es visible para todos los que miran hacia arriba, y no es una ilusión.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 2,
+    "duration": "1 noche/grado de poder",
+    "target": "Una sola luna",
+    "flavorText": "Entrometerse con fuerzas tan titánicas como CAMBIAR LA LUNA es algo estúpido y arriesgado."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 353"
+    }
+  }
+}

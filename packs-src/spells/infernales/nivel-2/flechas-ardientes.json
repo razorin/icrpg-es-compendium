@@ -1,0 +1,51 @@
+{
+  "_id": "c09fb466dc0948ee",
+  "_key": "!items!c09fb466dc0948ee",
+  "name": "Flechas ardientes",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "51367b1a40f30fb2",
+  "sort": 74000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Condensas la esencia de una llama abierta en puntas de fle- cha. Estas flechas ahora infligen daño de MAGIA y prenden cualquier material inflamable. Brillan en el carcaj y duran hasta que se usan.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 2,
+    "duration": "Hasta que se disparen",
+    "target": "1d10 flechas/grado de poder",
+    "flavorText": "Merra soltó su andanada, disparando flecha tras flecha como una ráfaga centelleante. Cuando terminó, el gigante cayó desplomado. Estábamos ante una verdadera maestra."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 361"
+    }
+  }
+}

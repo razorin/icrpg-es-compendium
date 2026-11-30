@@ -1,0 +1,85 @@
+{
+  "_id": "c9d13bbe29fd7fde",
+  "_key": "!actors!c9d13bbe29fd7fde",
+  "name": "Azote sombrío",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/azote-sombrio.webp",
+  "system": {
+    "description": "Los azotes sombríos cazan en manada, son letales, parecidos a panteras, con la capacidad de desplazarse en estado de fase entre dos ubicaciones. Estas criaturas son bestias naturales, pero algo las ha dotado de capacidades que superan las de cualquier lobo o tigre de Kath.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 3,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 2,
+    "health": {
+      "hearts": 2,
+      "max": 20,
+      "damage": 0,
+      "value": 20
+    },
+    "extraAction": "2 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Azotar",
+        "description": "ARMA, alcance CERCA."
+      },
+      {
+        "name": "Abalanzarse",
+        "description": "El azote sombrío salta sobre su presa y la inmoviliza con FUE."
+      },
+      {
+        "name": "Teletransporte",
+        "description": "Se mueve a alcance CERCA sin recorrer el espacio entre ambos puntos."
+      },
+      {
+        "name": "Objetivos intermitentes",
+        "description": "El azote sombrío entra, por momentos, en estado de FASE. Cada RONDA, los ataques contra él son DIFÍCILES hasta que recibe un primer impacto."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Azote sombrío",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/azote-sombrio.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 4000000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 139",
+      "statsRaw": "+5 DES, +2 TODAS LAS TIRADAS, 2 ACCIONES/TURNO",
+      "heartsRaw": "♥ ♥"
+    }
+  }
+}

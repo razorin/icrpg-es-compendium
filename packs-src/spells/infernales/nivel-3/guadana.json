@@ -1,0 +1,51 @@
+{
+  "_id": "fcd20a12ff7042f8",
+  "_key": "!items!fcd20a12ff7042f8",
+  "name": "Guadaña",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "c651933891aa48e3",
+  "sort": 88000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "El arma de la parca. Materializas un arma de filo de pura oscuridad. Cualquier criatura alcanzada por un ataque de FUE que use esta hoja oscura cae a 0 PG de inmediato. Además, el objetivo debe superar una PRUEBA de CON o pierde 1d6 puntos de CARACTERÍSTICA. Si el ataque falla, el arma se desvanece al instante.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 3,
+    "duration": "1d4 rondas/grado de poder",
+    "target": "Uno en CONTACTO",
+    "flavorText": "El ansia de matar con esta hoja del mal consumió a nuestro guerrero. Ahora más que un hombre era la parca, y llegamos a temerlo en aquellos túneles."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 367"
+    }
+  }
+}

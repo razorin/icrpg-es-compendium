@@ -1,0 +1,51 @@
+{
+  "_id": "98b1528aa6dbb8c5",
+  "_key": "!items!98b1528aa6dbb8c5",
+  "name": "Maravilla acuática",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "e101b84e881966bc",
+  "sort": 53000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Usa cualquier cantidad de agua que tengas a alcance CERCA y conjura un ser de agua elemental pura. La criatura crece, añadiendo 1 CORAZÓN cada RONDA hasta 4 CORAZONES como máximo. Lucha para ti, con +2 en todas las tiradas. Se comporta como el agua.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 2,
+    "duration": "Concentración (ser de agua)",
+    "target": "Cualquier agua a ALCANCE CERCA",
+    "flavorText": "Garland nos derrotó con sus maravillas acuáticas. Esas cosas eran implacables y las llamaba, simplemente, «burbujas»."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 354"
+    }
+  }
+}

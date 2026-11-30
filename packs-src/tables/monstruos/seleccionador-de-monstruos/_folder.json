@@ -1,0 +1,12 @@
+{
+  "_id": "72e3adf8646eda15",
+  "_key": "!folders!72e3adf8646eda15",
+  "name": "Seleccionador de monstruos",
+  "type": "RollTable",
+  "folder": "05a49c39ddddf761",
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "description": "",
+  "flags": {}
+}

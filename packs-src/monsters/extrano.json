@@ -1,0 +1,89 @@
+{
+  "_id": "a09f47d52b4353d0",
+  "_key": "!actors!a09f47d52b4353d0",
+  "name": "Extraño",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/extrano.webp",
+  "system": {
+    "description": "Un conjunto de ojos brillantes se materializó en la nube de gas. Después, aparecieron unas piernas de acero y unas extrañas mangueras metálicas. La gente de mi pueblo huyó despavorida ante aquella visión de otro mundo, yo me quedé paralizado.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 3,
+    "health": {
+      "hearts": 3,
+      "max": 30,
+      "damage": 0,
+      "value": 30
+    },
+    "extraAction": "1 acción/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Armas de fuego",
+        "description": "Materializa un ARMA DE FUEGO cualquiera y dispara."
+      },
+      {
+        "name": "Nube de gas",
+        "description": "Emite una nube de gas verde de alcance LEJOS, tóxica para cualquier FORMA DE VIDA, incluidas las máquinas. Supera una PRUEBA de CON o recibe 1d8 de daño durante 1d4 RONDAS."
+      },
+      {
+        "name": "Membrana, conjuro de INT",
+        "description": "Crea una burbuja impenetrable espaciotemporal alrededor de un objeto de hasta 3 m de diámetro. En su interior, el tiempo se ralentiza."
+      },
+      {
+        "name": "Estasis",
+        "description": "Usando un chorro de gas, paraliza a un único objetivo a alcance CERCA, dejándolo en un estado de hipersueño para su posterior estudio. Tirada de CON DIFÍCIL para liberarse."
+      },
+      {
+        "name": "Puerta estelar",
+        "description": "Abre un agujero de gusano de una fracción de segundo a casi cualquier lugar en el universo."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Extraño",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/extrano.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 3300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 136",
+      "statsRaw": "+3 TODAS LAS TIRADAS, 1 ACCIÓN/TURNO",
+      "heartsRaw": "♥ ♥ ♥"
+    }
+  }
+}

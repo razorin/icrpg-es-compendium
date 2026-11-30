@@ -1,0 +1,51 @@
+{
+  "_id": "a3fdf5ff3fe01c60",
+  "_key": "!items!a3fdf5ff3fe01c60",
+  "name": "Muerte",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "46aba57faf928217",
+  "sort": 91000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Drenas la sangre de un objetivo que puedas ver, matándolo al instante. Reduce 1 CORAZÓN hasta 0 PG por cada GRADO DE PODER. Si este CONJURO se lanza sobre una criatura con 0 PG, muere por completo, dejando solo una especie de corteza desecada e incolora.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 4,
+    "duration": "Instantáneo",
+    "target": "Uno visible",
+    "flavorText": "Aquellos que emplean el CONJURO de MUERTE se ensombrecen, palidecen y aprenden a odiar la saludable luz del día."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 368"
+    }
+  }
+}

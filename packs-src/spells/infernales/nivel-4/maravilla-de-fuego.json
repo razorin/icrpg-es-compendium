@@ -1,0 +1,51 @@
+{
+  "_id": "905653d3116c434d",
+  "_key": "!items!905653d3116c434d",
+  "name": "Maravilla de fuego",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "46aba57faf928217",
+  "sort": 92000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Elige una criatura viva que puedas ver. La inmolas con fuego mágico, transformándola en una fuerza de la naturaleza envuelta en llamas. Su apariencia es la de una bestia cornuda, cubierta de fuego, con 1 CORAZÓN, +2 a las tiradas y 2 m de altura, por cada GRADO DE PODER. No puede hablar.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 4,
+    "duration": "1 ronda/grado de poder",
+    "target": "Uno visible",
+    "flavorText": "Entrar en Llamaradas en forma de una maravilla de fuego hace que este estado se vuelva permanente. Es una existencia atormentada y abrasadora sin fin. Terrible."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 368"
+    }
+  }
+}

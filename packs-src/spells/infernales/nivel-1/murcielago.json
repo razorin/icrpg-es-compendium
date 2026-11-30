@@ -1,0 +1,51 @@
+{
+  "_id": "940596eae85d6a63",
+  "_key": "!items!940596eae85d6a63",
+  "name": "Murciélago",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "9c1a14de46d28450",
+  "sort": 65000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Te transformas en un murciélago (considera tu EQUIPO como parte de ti en la conversión). Puedes volar, orientarte en la oscuridad total y tienes 1 PG. Si bajas a 0 PG, vuelves a tu forma original con tus PG totales anteriores. También puedes regresar a tu forma normal a voluntad.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 1,
+    "duration": "Hasta 0 pg o revertir a voluntad",
+    "target": "Uno mismo",
+    "flavorText": "Algunos hechiceros comienzan a preferir la forma de un murciélago y adoptan extraños hábitos nocturnos en su versión humana. Comen colgados bocabajo, prefieren una vida nocturna o incluso beben sangre. Y peor aún, algunos simplemente permanecen como murciélagos para siempre."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 358"
+    }
+  }
+}

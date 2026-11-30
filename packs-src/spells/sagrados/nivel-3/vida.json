@@ -1,0 +1,51 @@
+{
+  "_id": "2ecdf8567abb3759",
+  "_key": "!items!2ecdf8567abb3759",
+  "name": "Vida",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "b4ce01b6041a2603",
+  "sort": 56000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "La palabra de poder «vida» es realmente potente. Proclama esta palabra con furor y cura 1 CORAZÓN por GRADO DE PODER de una criatura que puedas ver. El objetivo también añade su CON a la cantidad recuperada.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 3,
+    "duration": "Instantáneo",
+    "target": "Uno a la vista",
+    "flavorText": "El viejo Hinar era medio árbol. Esa parte de él, incluso después de haber presenciado la vida y la muerte tantas veces, podía otorgar un gran don de curación en momentos de necesidad."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 355"
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "_id": "c5b974db6eae854b",
+  "_key": "!tables!c5b974db6eae854b",
+  "name": "Héroes de Warp Shell",
+  "img": "icons/svg/cowled.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "197d6c52ef43f598",
+      "_key": "!tables.results!c5b974db6eae854b.197d6c52ef43f598",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tanque mecha</strong>: Reforzado, a prueba de balas y sin miedo a nada. Créalo con PG y DEFENSA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f3d046bff133234a",
+      "_key": "!tables.results!c5b974db6eae854b.f3d046bff133234a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ronin reptiloide</strong>: Asesino bien equipado y sin escrúpulos. Créalo con ESFUERZO de ARMA y DES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ac93a2db4cb72b8f",
+      "_key": "!tables.results!c5b974db6eae854b.ac93a2db4cb72b8f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ladrón con armadura fantasma</strong>: Un asesino impasible oculto en un camuflaje digital. Créalo con ESFUERZO MÁGICO y ESFUERZO de ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "22c17ed0583d8140",
+      "_key": "!tables.results!c5b974db6eae854b.22c17ed0583d8140",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Artillero geno</strong>: Tipo duro con rifle bláster, solo trata de sobrevivir. Créalo con DES y ESFUERZO SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ba8b88e310e9d764",
+      "_key": "!tables.results!c5b974db6eae854b.ba8b88e310e9d764",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Explorador xill</strong>: Una fluctuante amalgama de poder mágico. Créalo con INT y ESFUERZO MÁGICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9b6dc9bbb2ff94a9",
+      "_key": "!tables.results!c5b974db6eae854b.9b6dc9bbb2ff94a9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Batidor mecha</strong>: Hay mechas diseñados para ser veloces. Créalo con DES y SAB.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2efff91c8fea4a22",
+      "_key": "!tables.results!c5b974db6eae854b.2efff91c8fea4a22",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Francotirador reptiloide</strong>: Porta fusiles de riel. Mala cosa. Créalo con ESFUERZO SUPREMO y DE ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cdc2d0ee2864cbb5",
+      "_key": "!tables.results!c5b974db6eae854b.cdc2d0ee2864cbb5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Primordial con armadura fantasma</strong>: Antiguo gaseoso. Créalo con INT y ESFUERZO BÁSICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "28e570dc6af30fb7",
+      "_key": "!tables.results!c5b974db6eae854b.28e570dc6af30fb7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Titán geno</strong>: La sangre antigua todavía hace fuertes a algunos hombres. Créalo con FUE y DEFENSA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3c7023a40a2e6dd9",
+      "_key": "!tables.results!c5b974db6eae854b.3c7023a40a2e6dd9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Forastero xill</strong>: ¿Qué... es... esa... COSA? Créalo con ESFUERZO SUPREMO e INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ca1e0ae88f9eaa61",
+      "_key": "!tables.results!c5b974db6eae854b.ca1e0ae88f9eaa61",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sacerdote kitt</strong>: Alguien humilde con acceso a atisbos de la verdad. Créalo con SAB y CAR.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9b7df10511f7b355",
+      "_key": "!tables.results!c5b974db6eae854b.9b7df10511f7b355",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tanque reptiloide</strong>: Más escamas que carne. Créalo con DEFENSA y ESFUERZO de ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "12c46131418fa705",
+      "_key": "!tables.results!c5b974db6eae854b.12c46131418fa705",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cosmonauta kitt</strong>: Tecnoartesano y viajero del tiempo todo en uno. Créalo con DES e INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "765fa0329d9b4b97",
+      "_key": "!tables.results!c5b974db6eae854b.765fa0329d9b4b97",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mercenario geno</strong>: Los hombres pueden tener los corazones más negros... Créalo con ESFUERZO de ARMA y FUE.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "01f32c54992e40b3",
+      "_key": "!tables.results!c5b974db6eae854b.01f32c54992e40b3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tanque xill</strong>: Una especie de masa quitinosa. Difícil de golpear y de matar. Créalo con DEFENSA e INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c3887ed5fe44c086",
+      "_key": "!tables.results!c5b974db6eae854b.c3887ed5fe44c086",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Titán mecha</strong>: El más noble de los guardianes mecánicos. Créalo con SAB y DEFENSA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bf4d4808e9b699ff",
+      "_key": "!tables.results!c5b974db6eae854b.bf4d4808e9b699ff",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sacerdote reptiloide</strong>: Apaciguar la mente reptiliana no es fácil. Créalo con SAB y ESFUERZO MÁGICO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "db9540061f0a7158",
+      "_key": "!tables.results!c5b974db6eae854b.db9540061f0a7158",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Geno errante</strong>: Marginado por su propia gente. Créalo con DES y ESFUERZO de ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7315d8d0969280e0",
+      "_key": "!tables.results!c5b974db6eae854b.7315d8d0969280e0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Superviviente geno</strong>: De alguna manera, sobrevivió a la singularidad. Créalo con SAB y SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "26acd31c8ce4577e",
+      "_key": "!tables.results!c5b974db6eae854b.26acd31c8ce4577e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sacerdote xill</strong>: ¡Cuánta belleza encuentran en la fealdad estos eruditos! Créalo con CAR y SUPREMO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "8d2a100bb0d959a9",
+  "sort": 13000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 378"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "9f99022c93d54187",
+  "_key": "!items!9f99022c93d54187",
+  "name": "Esfera de Garland",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "51367b1a40f30fb2",
+  "sort": 77000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Conjura una esfera flotante sin luz, de 2 m de diámetro. La esfera se puede lanzar en línea recta hasta alcance LEJOS, o permanecer inmóvil. A menos que todos los que están CERCA de ella, excepto tú, superen una tirada de DES, quedarán envueltos en un campo de corrosión antimagia. Esta corrosión anula las propiedades mágicas de TODO el EQUIPO mágico.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 2,
+    "duration": "1 ronda/grado de poder",
+    "target": "Lanzada a ALCANCE LEJOS, radio CERCA",
+    "flavorText": "Pasó a nuestro lado, silenciosa y negra como la brea, pero girando y llena de maldad. Las espadas llameantes se apagaron, las reliquias se convirtieron en chatarra. ¡Maldito seas, Garland!"
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 362"
+    }
+  }
+}

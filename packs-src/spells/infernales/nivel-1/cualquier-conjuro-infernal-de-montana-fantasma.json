@@ -1,0 +1,51 @@
+{
+  "_id": "08d6bfea1c1354e5",
+  "_key": "!items!08d6bfea1c1354e5",
+  "name": "Cualquier conjuro infernal de Montaña Fantasma",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "9c1a14de46d28450",
+  "sort": 63000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Elige cualquier conjuro de la lista de CONJUROS INFERNALES de Montaña Fantasma (ver pág. 238). Usa el sentido común o colabora con tu DJ para determinar los efectos de lanzarlo con mayor GRADO DE PODER, ampliando la DURACIÓN y los OBJETIVOS específicos según sea necesario. El DJ puede considerar que esta opción no está disponible.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 1,
+    "duration": "",
+    "target": "",
+    "flavorText": ""
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 358"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "dff322ea1bf4704b",
+  "_key": "!actors!dff322ea1bf4704b",
+  "name": "Gargoleth",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/gargoleth.webp",
+  "system": {
+    "description": "Un gigante voraz e insaciable de las profundidades. Devora barcos enteros y merodea la oscuridad en busca de algo de lo que alimentarse. La creación más terrible de la naturaleza. Muchos marineros han desaparecido buscando un medio mágico para ahuyentarlo o controlarlo.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 8,
+    "health": {
+      "hearts": 6,
+      "max": 60,
+      "damage": 0,
+      "value": 60
+    },
+    "extraAction": "3 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Tentáculo",
+        "description": "Impacta a todos los objetivos a alcance CERCA respecto al punto de ataque. Inflige daño a la embarcación o MÓDULO, con ESFUERZO SUPREMO."
+      },
+      {
+        "name": "Pico triturador",
+        "description": "Esfuerzo SUPREMO sobre un solo objetivo a alcance CERCA. Si el objetivo se reduce a 0 PG, es devorado entero."
+      },
+      {
+        "name": "Maremoto",
+        "description": "Puede convulsionar su cuerpo para formar una ola enorme. Las criaturas en su trayectoria deben superar una PRUEBA DIFÍCIL de FUE o serán barridas."
+      },
+      {
+        "name": "Tempestad",
+        "description": "Esta bestia es tan poderosa que, cuando se acerca, el estado de la mar llega a ser peligroso. Toda la navegación se convierte en DIFÍCIL."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Gargoleth",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/gargoleth.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 131",
+      "statsRaw": "+8 TODAS LAS TIRADAS, 3 ACCIONES/TURNO",
+      "heartsRaw": "♥ ♥ ♥ ♥ ♥ ♥"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "66c0742cefd2d1b7",
+  "_key": "!items!66c0742cefd2d1b7",
+  "name": "Aliento de Udin",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "22ef3660853248eb",
+  "sort": 36000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Invoca al Padre Todopoderoso para crear un muro de viento huracanado en una forma que tú controles. Se requiere una tirada DIFÍCIL de FUE para penetrarlo o resistirse; de lo contrario, empuja a todos los objetos y criaturas a una distancia CERCA.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 1,
+    "duration": "Concentración (viento)",
+    "target": "ALCANCE CERCA, radio CERCA",
+    "flavorText": "El aire en calma estalló en un vendaval arcano, arrastrando a los bandidos, arrancando los techos de paja y haciendo volar cada guijarro del suelo donde Aldin permanecía en pie, sereno."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 348"
+    }
+  }
+}

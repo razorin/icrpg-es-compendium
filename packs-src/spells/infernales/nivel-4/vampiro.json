@@ -1,0 +1,51 @@
+{
+  "_id": "7f6d015bc4babd95",
+  "_key": "!items!7f6d015bc4babd95",
+  "name": "Vampiro",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "46aba57faf928217",
+  "sort": 95000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Este CONJURO solo se puede lanzar con un GRADO DE PODER de 4. Al hacerlo, conviertes a una criatura viva o muerta que puedas ver en un vampiro. Aprender este CONJURO te maldice con el vampirismo. Este es un estado permanente, con todos los detalles y ornamentos del mito de los vampiros en todas sus formas.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 4,
+    "duration": "Permanente",
+    "target": "Uno mismo o un solo mordisco",
+    "flavorText": "La mayoría cree que Dragool fue el primer vampiro, pero hay monstruos mucho más antiguos, en los lugares más sombríos, que portan un don horrendo."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 369"
+    }
+  }
+}

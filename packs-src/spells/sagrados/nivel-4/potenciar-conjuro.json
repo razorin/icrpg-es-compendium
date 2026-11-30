@@ -1,0 +1,51 @@
+{
+  "_id": "676a7a286b164536",
+  "_key": "!items!676a7a286b164536",
+  "name": "Potenciar conjuro",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "cd515d94cda8f6a9",
+  "sort": 60000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Con este lanzamiento, mejoras cualquier CONJURO que conozcas, creando uno nuevo de mayor efecto. Al dejar abiertas tantas posibilidades, cada lanzamiento de POTENCIAR CONJURO debe ser autorizado por el DJ. Potenciar un conjuro puede incluso requerir ciertos objetos, ingredientes o ubicaciones para lograrlo. Para una pequeña mejora podría valer con una sola tirada, mientras que una mejora legendaria podría requerir días de ESFUERZO.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 4,
+    "duration": "Variable",
+    "target": "Variable",
+    "flavorText": "La forma más poderosa de magia es aquella que se potencia a sí misma, creando más de la nada y expandiendo los límites para siempre."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 356"
+    }
+  }
+}

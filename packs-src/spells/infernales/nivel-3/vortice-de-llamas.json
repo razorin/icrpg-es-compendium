@@ -1,0 +1,51 @@
+{
+  "_id": "40e1f7de3158e356",
+  "_key": "!items!40e1f7de3158e356",
+  "name": "Vórtice de llamas",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "c651933891aa48e3",
+  "sort": 84000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Crea un furioso torbellino de fuego puro. El vórtice mide 9 m de altura y se desliza aleatoriamente por una área, quemando cualquier cosa que toque con calor MÁGICO, 1d10 por cada GRADO DE PODER. Solo puede disiparse con un vendaval, la lluvia o la ausencia de aire.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 3,
+    "duration": "Concentración (torbellino de fuego)",
+    "target": "Se mueve aleatoriamente",
+    "flavorText": "Huíamos de la terrible biblioteca de Olfan y aquel demonio de fuego seguía arremolinándose, quemando libros y estanterías en un torbellino infernal de llamas y cenizas."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 365"
+    }
+  }
+}

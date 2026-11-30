@@ -1,0 +1,1622 @@
+{
+  "_id": "39700c0a6f854c51",
+  "_key": "!tables!39700c0a6f854c51",
+  "name": "Botín mágico",
+  "img": "icons/svg/chest.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "f3951e7457906404",
+      "_key": "!tables.results!39700c0a6f854c51.f3951e7457906404",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bastón del caminante</strong>: Objeto, muévete a alcance LEJOS y aun así tienes una acción.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "417b6fd1ea552066",
+      "_key": "!tables.results!39700c0a6f854c51.417b6fd1ea552066",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espejo de conjuros</strong>: Objeto, supera INT, 1 CONJURO contra ti se refleja en una dirección aleatoria.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "80ea2581c3d9ac04",
+      "_key": "!tables.results!39700c0a6f854c51.80ea2581c3d9ac04",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Corona del ojo</strong>: Armadura, +1 DEF, refractiva, el portador no puede ser sorprendido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bb0d2eee691445a6",
+      "_key": "!tables.results!39700c0a6f854c51.bb0d2eee691445a6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Manual de persuasión</strong>: Objeto, +3 CAR para cualquier INTENTO que use el lenguaje o el habla.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b04e72b09968b41c",
+      "_key": "!tables.results!39700c0a6f854c51.b04e72b09968b41c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guijarro de sangre</strong>: Objeto, tiradas de conjuro DIFÍCILES, con éxito pagas -1 GRADO DE PODER.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "246263d271733ca0",
+      "_key": "!tables.results!39700c0a6f854c51.246263d271733ca0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Portadora de la noche</strong>: Arma, mágica, daga, las víctimas heridas quedan cegadas 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bdc90f3b579a50a7",
+      "_key": "!tables.results!39700c0a6f854c51.bdc90f3b579a50a7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Trampa del agorero</strong>: Objeto, se activa con un cable común, lanza APOCALÍPTICA con GRADO DE PODER 4.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2f64978d5da6611d",
+      "_key": "!tables.results!39700c0a6f854c51.2f64978d5da6611d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Daga de hielo</strong>: Arma, cuchillo Kris, si inflige 6+ de daño, la víctima queda congelada 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a0aac1c09b155c96",
+      "_key": "!tables.results!39700c0a6f854c51.a0aac1c09b155c96",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gafas tintadas de rojo</strong>: Objeto, si ves un objeto de color rojo, lo puedes prender con tirada de INT.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9fdb330de1aad9d0",
+      "_key": "!tables.results!39700c0a6f854c51.9fdb330de1aad9d0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Giroscopio de caída</strong>: Objeto, al caer, tira CON para cambiar tu campo de gravedad, dura 1 RONDA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "147b2e513530aa0c",
+      "_key": "!tables.results!39700c0a6f854c51.147b2e513530aa0c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fragmentos de Ka’a</strong>: Munición, flecha, 3 uds., cada una explota con DOBLE SUPREMO al impactar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "aebd88ed740c339e",
+      "_key": "!tables.results!39700c0a6f854c51.aebd88ed740c339e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Protoartefacto</strong>: Objeto, 2 usos, mete la mano en este extraño objeto y saca un BOTÍN al azar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "287250b3afc02b89",
+      "_key": "!tables.results!39700c0a6f854c51.287250b3afc02b89",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Manto de alimaña</strong>: Armadura, +2 DEF, conviértete en un animalito, +5 DES, deshazlo a voluntad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fbfbb656302fb6b8",
+      "_key": "!tables.results!39700c0a6f854c51.fbfbb656302fb6b8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bastón del alba</strong>: Objeto, usa DES para CONJUROS de GRADO DE PODER 1 de ataque a distancia, 2 PA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "debeebf653a0145b",
+      "_key": "!tables.results!39700c0a6f854c51.debeebf653a0145b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Flauta del olvido</strong>: Objeto, toca una melodía, los oyentes olvidan dónde están, 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "43b27a2d96495976",
+      "_key": "!tables.results!39700c0a6f854c51.43b27a2d96495976",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Zuecos de Zeke</strong>: Armadura, +1 DEF, cómodos, añade +3 a tus tiradas de RECUPERACIÓN.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dd18d36624d362c1",
+      "_key": "!tables.results!39700c0a6f854c51.dd18d36624d362c1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tiza para portales</strong>: Objeto, 3 usos, dibuja una puerta dimensional, conduce a otra... en cualquier lugar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "670f92b385ceb6e9",
+      "_key": "!tables.results!39700c0a6f854c51.670f92b385ceb6e9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Prisión espejo</strong>: Objeto, trampa, ves tu reflejo y quedas atrapado durante 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "778fb9e71e4828ca",
+      "_key": "!tables.results!39700c0a6f854c51.778fb9e71e4828ca",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guantes robaconjuros</strong>: Armadura, +2 DEF, tira DES y roba 1 CONJURO sufrido en la última RONDA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "68a1d8574ae17249",
+      "_key": "!tables.results!39700c0a6f854c51.68a1d8574ae17249",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sombrero de Presto</strong>: Armadura, +2 DEF, 1 vez/ubicación, haz una tirada en BOTÍN EXTRAÑO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8e40c34f750c17e9",
+      "_key": "!tables.results!39700c0a6f854c51.8e40c34f750c17e9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tarro de pixies de fuego</strong>: Objeto, 10 pixies, bolas de fuego, vuelan rápido, 1 PG, luchan por ti.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "43a47e2b0019aa8d",
+      "_key": "!tables.results!39700c0a6f854c51.43a47e2b0019aa8d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Varita de desarme</strong>: Objeto, ataca con DES a 1 enemigo que veas, su ARMA sale por los aires.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d07bb273e3fb74fc",
+      "_key": "!tables.results!39700c0a6f854c51.d07bb273e3fb74fc",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Matadragones</strong>: Arma, lanza, CERCA, SUPREMO, un daño natural de 8+ «explota» contra dragones.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "919fc514878280d1",
+      "_key": "!tables.results!39700c0a6f854c51.919fc514878280d1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Filacteria</strong>: CONJURO de SAB, guarda tu alma en un objeto pequeño, si permanece intacto, no mueres.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bd5fa65acad44038",
+      "_key": "!tables.results!39700c0a6f854c51.bd5fa65acad44038",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Oreja de Garland</strong>: Objeto, trompetilla dorada que te permite escuchar TODO en 1,5 km.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f1e68bff6b1a3b52",
+      "_key": "!tables.results!39700c0a6f854c51.f1e68bff6b1a3b52",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tela de sombras</strong>: Armadura, +2 DEF. Crea una prenda. Tira INT, te haces plano, de cualquier color.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "80757987ef5f9a43",
+      "_key": "!tables.results!39700c0a6f854c51.80757987ef5f9a43",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dragón de fuegos artificiales</strong>: Objeto, 5 usos, provoca sobrecogimiento o júbilo a toda una aldea.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fc5f9256d8d0a2ab",
+      "_key": "!tables.results!39700c0a6f854c51.fc5f9256d8d0a2ab",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ajedrez fantasma</strong>: CONJURO de INT, controla 1d6 enemigos como piezas de tablero, 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "444f83c6f2c8ea82",
+      "_key": "!tables.results!39700c0a6f854c51.444f83c6f2c8ea82",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Esfera de proyectiles</strong>: CONJURO de INT, crea una esfera de cristal, atrae proyectiles durante 1d6 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1100151b3ebeb33c",
+      "_key": "!tables.results!39700c0a6f854c51.1100151b3ebeb33c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Kit de pociones</strong>: Objeto, creas pociones con 1 solo INGREDIENTE RARO en lugar de 3.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f8a2888802460a0f",
+      "_key": "!tables.results!39700c0a6f854c51.f8a2888802460a0f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de la suerte de Ingara</strong>: Objeto, 6 usos, convierte una tirada fallida en un éxito.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "607c5f0568d0c2e6",
+      "_key": "!tables.results!39700c0a6f854c51.607c5f0568d0c2e6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Trompeta del heraldo</strong>: Objeto, 2 usos, invoca un ángel que lucha a tu lado, 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "42f46c00a17f064c",
+      "_key": "!tables.results!39700c0a6f854c51.42f46c00a17f064c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vara de la madera</strong>: Objeto, bastón, convierte cualquier objeto en madera maciza, 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "71eade4e869e4ce9",
+      "_key": "!tables.results!39700c0a6f854c51.71eade4e869e4ce9",
+      "type": "text",
+      "name": "",
+      "description": "<strong><em>Kaleido Arcanum</em></strong>: Objeto, sus páginas se alinean de forma cósmica, haz preguntas sobre el color.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "12cb19f8d498a236",
+      "_key": "!tables.results!39700c0a6f854c51.12cb19f8d498a236",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pergamino de la vergüenza</strong>: Objeto, una criatura que ves se queda pasmada y avergonzada.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a3a84214d6c7e44e",
+      "_key": "!tables.results!39700c0a6f854c51.a3a84214d6c7e44e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Simbionte de cristal verde</strong>: Objeto, +8 DEF, flota en el aire (CONTACTO), intercepta ataques.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "255cc1a340970b7b",
+      "_key": "!tables.results!39700c0a6f854c51.255cc1a340970b7b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dial de alargamiento</strong>: Objeto, gíralo para estirar un objetivo que veas al doble de su longitud.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a5f24e935299d5d5",
+      "_key": "!tables.results!39700c0a6f854c51.a5f24e935299d5d5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Amuleto de dragones</strong>: Objeto, +1 DEF, ningún dragón te puede hacer daño mientras lo lleves.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0a9ed51d43e8c145",
+      "_key": "!tables.results!39700c0a6f854c51.0a9ed51d43e8c145",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Amuleto de Garland</strong>: Objeto, en tiradas sin bonificadores, obtienes +2.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9c3d6bcef9237ed2",
+      "_key": "!tables.results!39700c0a6f854c51.9c3d6bcef9237ed2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Raíz de maná</strong>: Comida, 3 usos, ganas 10 PG, solo útiles para absorber el COSTE de CONJUROS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        40,
+        40
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6746055ec245b288",
+      "_key": "!tables.results!39700c0a6f854c51.6746055ec245b288",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mecanismo de relojería</strong>: Objeto, usa magia curativa en seres mecánicos como si estuvieran vivos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "46b8f664922528b2",
+      "_key": "!tables.results!39700c0a6f854c51.46b8f664922528b2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cesta de mimbre para setas</strong>: Objeto, contiene 15 INGREDIENTES RAROS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b95abe88570d1819",
+      "_key": "!tables.results!39700c0a6f854c51.b95abe88570d1819",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vela fantasma</strong>: Objeto, 5 usos, enciéndela para atraer y revelar FANTASMAS en 1,5 km.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        43,
+        43
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "14ef34bac423da0f",
+      "_key": "!tables.results!39700c0a6f854c51.14ef34bac423da0f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Zanfoña de himnos de Olfan</strong>: Objeto, lanza cualquier CONJURO que potencie a aliados sin COSTE.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        44,
+        44
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9150a9e4e9c23483",
+      "_key": "!tables.results!39700c0a6f854c51.9150a9e4e9c23483",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Colmillo de azote sombrío</strong>: Objeto, estás en fase, las tiradas para evadir ataques son FÁCILES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bc0eb427f933273d",
+      "_key": "!tables.results!39700c0a6f854c51.bc0eb427f933273d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Campana de respiración</strong>: Objeto, permite respirar a 3 personas en cualquier entorno.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d5a7c1b6a96456f7",
+      "_key": "!tables.results!39700c0a6f854c51.d5a7c1b6a96456f7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Estrella de Aras</strong>: Arma, una guja que daña a múltiples enemigos y regresa.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        47,
+        47
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ce05b3acec320aa7",
+      "_key": "!tables.results!39700c0a6f854c51.ce05b3acec320aa7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Calavera de bruja</strong>: Objeto, revela su rostro, desatas un grito aterrador, CAR para resistir el miedo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        48,
+        48
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a330bb30ab26843d",
+      "_key": "!tables.results!39700c0a6f854c51.a330bb30ab26843d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Maza de cadena Krell</strong>: Arma, bola con pinchos en una cadena de 2,5 m, +6 ESFUERZO ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        49,
+        49
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dabad5b5bbe9bda7",
+      "_key": "!tables.results!39700c0a6f854c51.dabad5b5bbe9bda7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vara mental de gnomo</strong>: Objeto, altera tu voz, la luz y los ruidos para desconcertar a quien te ve.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        50,
+        50
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1eda6d221f31cfaa",
+      "_key": "!tables.results!39700c0a6f854c51.1eda6d221f31cfaa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Varita de podredumbre</strong>: Objeto, infesta una estructura de musgo y moho, colapsa en 1d4 días.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        51,
+        51
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "458db4d0ca1aaa83",
+      "_key": "!tables.results!39700c0a6f854c51.458db4d0ca1aaa83",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espada de la muerte</strong>: Arma, mágica, fantasmas y espectros obedecen tus órdenes, pero te odian.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        52,
+        52
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9cf8b909f78f51bc",
+      "_key": "!tables.results!39700c0a6f854c51.9cf8b909f78f51bc",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sangre de un archidemonio</strong>: 12 INGREDIENTES RAROS para hacer POCIONES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        53,
+        53
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "23e0efcf66e6733c",
+      "_key": "!tables.results!39700c0a6f854c51.23e0efcf66e6733c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escudo de Iradrum</strong>: Objeto, sintiente, absorbe 20 de daño por ubicación.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        54,
+        54
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2b9a20d95017c7aa",
+      "_key": "!tables.results!39700c0a6f854c51.2b9a20d95017c7aa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Collar de mareas</strong>: Objeto, invocas una ola gigante o unos rápidos, con una tirada de CAR.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        55,
+        55
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4aea16542ace2fd5",
+      "_key": "!tables.results!39700c0a6f854c51.4aea16542ace2fd5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Botas de carrera vertical</strong>: Armadura, +4 DEF, para desplazamientos LEJOS en vertical.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        56,
+        56
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "eaecc4d96d61a02f",
+      "_key": "!tables.results!39700c0a6f854c51.eaecc4d96d61a02f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Esfera de cuchillas</strong>: Objeto, te rodeas de cuchillas flotantes, los atacantes reciben daño de ARMA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dd3ae72fc93164fb",
+      "_key": "!tables.results!39700c0a6f854c51.dd3ae72fc93164fb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tinta de Alacar</strong>: Objeto, 3 usos, dibuja cualquier cosa, se hace real, 2d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        58,
+        58
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f631004a91b160ff",
+      "_key": "!tables.results!39700c0a6f854c51.f631004a91b160ff",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Túnica de múltiples bolsillos</strong>: Armadura, +2 DEF, el BOTÍN MÁGICO no ocupa huecos de CARGA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        59,
+        59
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4974539174143cb4",
+      "_key": "!tables.results!39700c0a6f854c51.4974539174143cb4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Abrojos de fuego</strong>: Objeto, 3 usos, sus espinas prenden todo lo que tocan y arden hasta consumirse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        60,
+        60
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "59d3da950493f990",
+      "_key": "!tables.results!39700c0a6f854c51.59d3da950493f990",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espora centinela</strong>: Criatura, guerrero micónido, no se mueve, pero lucha con una lanza, habla.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        61,
+        61
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f2e31a87d5207192",
+      "_key": "!tables.results!39700c0a6f854c51.f2e31a87d5207192",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Polvo de demonio</strong>: Objeto, 5 usos, prende este polvo inflamable e invoca un DEMONIO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ec793d333a94d3d9",
+      "_key": "!tables.results!39700c0a6f854c51.ec793d333a94d3d9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Collar de Balthus</strong>: Objeto, +5 DEF, collar con cierre, su portador debe obedecerte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "94ed1b978fd07f7a",
+      "_key": "!tables.results!39700c0a6f854c51.94ed1b978fd07f7a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Traje de maestría</strong>: Armadura, +5 DEF, si lo portas ganas 3 ptos. de MAESTRÍA de lanzamiento de conjuros.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        64,
+        64
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2d0bc54f2fb07f36",
+      "_key": "!tables.results!39700c0a6f854c51.2d0bc54f2fb07f36",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ankh de Sett</strong>: Objeto, con un 20 natural cuando estás MORIBUNDO, resurges con todos tus PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        65,
+        65
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8a31e4e483bfb368",
+      "_key": "!tables.results!39700c0a6f854c51.8a31e4e483bfb368",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yunque de guerra enano</strong>: Objeto, con ruedas y herramientas, usa FUE para crear objetos de metal.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        66,
+        66
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3e5f59ace86ab948",
+      "_key": "!tables.results!39700c0a6f854c51.3e5f59ace86ab948",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pluma de Antoine</strong>: Objeto, escribe 1 CONJURO que conozcas, cualquiera puede lanzarlo 1 vez.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        67,
+        67
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "370f69263854dc6b",
+      "_key": "!tables.results!39700c0a6f854c51.370f69263854dc6b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Jabalina puente</strong>: Arma, lánzala para formar un puente de 9 x 2 m, se derrumba a voluntad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        68,
+        68
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f42c1bb3036ab23d",
+      "_key": "!tables.results!39700c0a6f854c51.f42c1bb3036ab23d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Códice pegajoso</strong>: Objeto, libro-trampa, el que lo lee queda pegado al sitio 1d8 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        69,
+        69
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ed290b8b628dc7ae",
+      "_key": "!tables.results!39700c0a6f854c51.ed290b8b628dc7ae",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Capa de brasas</strong>: Armadura, +4 DEF, lanza cualquier CONJURO que use fuego sin coste.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        70,
+        70
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a94a3045af8ccef2",
+      "_key": "!tables.results!39700c0a6f854c51.a94a3045af8ccef2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mecha arcana</strong>: Objeto, 5 usos, los CONJUROS lanzados usándola surten efecto en 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        71,
+        71
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "591e01a7762e5a33",
+      "_key": "!tables.results!39700c0a6f854c51.591e01a7762e5a33",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vial de agua concentrada</strong>: Objeto, usa el conjuro TOQUE SANADOR y crea POCIONES curativas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        72,
+        72
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c59502d75ac867c3",
+      "_key": "!tables.results!39700c0a6f854c51.c59502d75ac867c3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de la determinación</strong>: Armadura, +3 DEF, ignora cualquier ataque contra ti de 5 o menos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        73,
+        73
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "46ee48ef149705a0",
+      "_key": "!tables.results!39700c0a6f854c51.46ee48ef149705a0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Renacuajos</strong>: Comida, 10 usos, come y tira CON para recuperar todos los PG, solo 1 PG si fallas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        74,
+        74
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "29d114d51c6772fa",
+      "_key": "!tables.results!39700c0a6f854c51.29d114d51c6772fa",
+      "type": "text",
+      "name": "",
+      "description": "<strong><em>Faber Infinitum</em></strong>: Objeto, tirada de INT para leerlo y obtener los planos de tu ubicación actual.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        75,
+        75
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cf90c967a08fef7c",
+      "_key": "!tables.results!39700c0a6f854c51.cf90c967a08fef7c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sombrero de mago con bolsillos</strong>: Armadura, +3 DEF, de ala ancha, sin límite de inventario.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        76,
+        76
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6281ba65a6a2acd5",
+      "_key": "!tables.results!39700c0a6f854c51.6281ba65a6a2acd5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de la gehena</strong>: Objeto, +1 a todas las CARACTERÍSTICAS, invoca una puerta a la Biblioteca Arcana.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        77,
+        77
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "aae065659fe0a9ec",
+      "_key": "!tables.results!39700c0a6f854c51.aae065659fe0a9ec",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Libro de las similitudes</strong>: Objeto, cuando obtienes MAESTRÍA, elígela de cualquier TIPO DE PERSONAJE.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        78,
+        78
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7d68a5afbd3e6d99",
+      "_key": "!tables.results!39700c0a6f854c51.7d68a5afbd3e6d99",
+      "type": "text",
+      "name": "",
+      "description": "<strong><em>Vademecum Mortiferum</em></strong>: Objeto, formas de matar. Si reduces a alguien a 5 PG, cae a 0.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        79,
+        79
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "480211db8d8f0465",
+      "_key": "!tables.results!39700c0a6f854c51.480211db8d8f0465",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Almanaque de Skolari</strong>: Objeto, los PORTALES permanecen abiertos 1 RONDA extra para ti.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        80,
+        80
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "570c5f801d89ae29",
+      "_key": "!tables.results!39700c0a6f854c51.570c5f801d89ae29",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guía de los espíritus de Tobin</strong>: Objeto, tirada INT, sabes todo sobre los monstruos que encuentres.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        81,
+        81
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "27b1dfad055026d3",
+      "_key": "!tables.results!39700c0a6f854c51.27b1dfad055026d3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tomo de líneas temporales</strong>: Objeto, conserva el saber de tiempos alternativos pase lo que pase.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        82,
+        82
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "32e7f993fd947929",
+      "_key": "!tables.results!39700c0a6f854c51.32e7f993fd947929",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Calavera de Vincent Aligeeri</strong>: Objeto, ventrílocuo, actúa como tu voz desde cualquier distancia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        83,
+        83
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "cb0a2382aa02556b",
+      "_key": "!tables.results!39700c0a6f854c51.cb0a2382aa02556b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Desgarradora</strong>: Arma, espadón, SUPREMO, el daño que hace también afecta a la DEFENSA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        84,
+        84
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0de0207944dad45d",
+      "_key": "!tables.results!39700c0a6f854c51.0de0207944dad45d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Il-Zah’red</strong>: Arma, mágica, cimitarra, tan perfecta y afilada que atacas sin necesidad de tirar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        85,
+        85
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8c3d0ae62d42843a",
+      "_key": "!tables.results!39700c0a6f854c51.8c3d0ae62d42843a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Manuscrito de Myre</strong>: Objeto, obtén todas las capacidades de un cerebro horrendo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        86,
+        86
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "788e02bae96251be",
+      "_key": "!tables.results!39700c0a6f854c51.788e02bae96251be",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pergamino del descubrimiento</strong>: OBJETO, 1 uso, ¿qué buscas? Destruye el pergamino y encuéntralo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        87,
+        87
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2d2e29686de25d9f",
+      "_key": "!tables.results!39700c0a6f854c51.2d2e29686de25d9f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cazavientos</strong>: Vehículo, barco en miniatura que crece a su tamaño real, 20 SUMINISTROS, 8 plazas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        88,
+        88
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c8b9f0f883f30a0c",
+      "_key": "!tables.results!39700c0a6f854c51.c8b9f0f883f30a0c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Horquilla de zahorí de Olfan</strong>: Objeto, tira INT para encontrar 1d6 INGREDIENTES RAROS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        89,
+        89
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1faf93a3ee6d9621",
+      "_key": "!tables.results!39700c0a6f854c51.1faf93a3ee6d9621",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Aceite de redención</strong>: Comida, 3 usos, las criaturas malvadas que lo consumen se vuelven buenas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        90,
+        90
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ea853833266205d9",
+      "_key": "!tables.results!39700c0a6f854c51.ea853833266205d9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tubo para pergaminos</strong>: Objeto, 5 pergaminos de conjuro, el DJ selecciona qué CONJUROS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        91,
+        91
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "658608907ca2cd9b",
+      "_key": "!tables.results!39700c0a6f854c51.658608907ca2cd9b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Municipio de Littleton</strong>: Objeto, diminuto pueblo de 500 personas contenido en una botella.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "096aa93a34d32f26",
+      "_key": "!tables.results!39700c0a6f854c51.096aa93a34d32f26",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Estuche de coleccionista de huesos</strong>: Objeto, contiene 16 huesos, quema huesos en lugar de PA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        93,
+        93
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "790a7a36244d6ec5",
+      "_key": "!tables.results!39700c0a6f854c51.790a7a36244d6ec5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Marcaférrea</strong>: Armadura, escudo, +8 DEF, los aliados en CONTACTO también ganan el bonificador.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        94,
+        94
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "309753003550139b",
+      "_key": "!tables.results!39700c0a6f854c51.309753003550139b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hoodria Petrificatum</strong>: Armadura, +4 DEF, cúbrete con la capucha y conviértete en piedra sólida.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        95,
+        95
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c9da20fa74e80cba",
+      "_key": "!tables.results!39700c0a6f854c51.c9da20fa74e80cba",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Prisma de dispersión</strong>: Objeto, refracta cualquier CONJURO, se triplica de la manera que desees.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        96,
+        96
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f39ae32e76416215",
+      "_key": "!tables.results!39700c0a6f854c51.f39ae32e76416215",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Protomateria</strong>: Objeto, 1 uso, transfórmala en cualquier OBJETO de cualquier TABLA DE BOTÍN.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "74fc76cd5a4c69b8",
+      "_key": "!tables.results!39700c0a6f854c51.74fc76cd5a4c69b8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Conjuraestrellas</strong>: Objeto, cuando consumes 1 CONJURO, no pagas el COSTE y lo regeneras.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e8037c320d6fce7a",
+      "_key": "!tables.results!39700c0a6f854c51.e8037c320d6fce7a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>El transmutador de Zeke</strong>: Objeto, otorga a cualquier criatura el poder o conjuro de FASE, 1d8 días.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        99,
+        99
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e65c968e97cc3e62",
+      "_key": "!tables.results!39700c0a6f854c51.e65c968e97cc3e62",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de poder</strong>: Armadura, +5 DEF, +2 CARACTERÍSTICAS, no dejas huellas, lanzas todos los CONJUROS de nivel 1 sin coste.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d100",
+  "folder": "3a7989f3956262c3",
+  "sort": 29000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 398"
+    }
+  }
+}

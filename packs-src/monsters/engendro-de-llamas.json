@@ -1,0 +1,81 @@
+{
+  "_id": "024e354a41e9981b",
+  "_key": "!actors!024e354a41e9981b",
+  "name": "Engendro de llamas",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/engendro-de-llamas.webp",
+  "system": {
+    "description": "Pocos seres son más omnipresentes en el cosmos que estos humanoides de fuego puro. Moran en los infiernos volcánicos, en la superficie de los soles y en incendios forestales de gran tamaño.",
+    "attributes": {
+      "all": 3,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 1,
+      "max": 10,
+      "damage": 0,
+      "value": 10
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Garra de fuego",
+        "description": "ARMA. Si se utiliza contra materiales inflamables, prenderán."
+      },
+      {
+        "name": "Curado por el fuego",
+        "description": "Obtiene 1d6 PG de cualquier llama abierta o magia de fuego que toque."
+      },
+      {
+        "name": "Portal de llama",
+        "description": "Usa cualquier llama abierta a la vista para teletransportarse."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Engendro de llamas",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/engendro-de-llamas.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 130",
+      "statsRaw": "+3 CARACTERÍSTICAS",
+      "heartsRaw": "♥"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "_id": "9b49031af673b662",
+  "_key": "!actors!9b49031af673b662",
+  "name": "Cuernoatroz",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/cuernoatroz.webp",
+  "system": {
+    "description": "En las grandes llanuras y estepas, este enorme animal es el dueño y señor. Son más grandes que un carromato, más rápidos que cualquier caballo y no toleran a las criaturas bípedas. Algunos dicen que las tormentas guían a sus poderosos rebaños, pero la verdadera naturaleza de sus migraciones sigue siendo un misterio.",
+    "attributes": {
+      "all": 5,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 2,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 5,
+      "max": 50,
+      "damage": 0,
+      "value": 50
+    },
+    "extraAction": "",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Embestir",
+        "description": "Arrolla todo lo que se encuentre en una línea recta hasta alcance LEJOS, haciendo daño SUPREMO. Nada puede detenerlo, salvo roca sólida."
+      },
+      {
+        "name": "Pisotear",
+        "description": "Se mueve el doble de LEJOS, arrollando a criaturas o pequeñas estructuras. Este ataque solo inflige daño por ARMA, sin tirada."
+      },
+      {
+        "name": "Piel de hierro",
+        "description": "Regenera 10 PG. Los ataques contra él se vuelven DIFÍCILES hasta que es golpeado."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Cuernoatroz",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/cuernoatroz.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 1700000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 128",
+      "statsRaw": "+5 CARACTERÍSTICAS, +2 ESFUERZO",
+      "heartsRaw": "♥ ♥ ♥ ♥ ♥"
+    }
+  }
+}

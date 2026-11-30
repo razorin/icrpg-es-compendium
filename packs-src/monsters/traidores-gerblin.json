@@ -1,0 +1,85 @@
+{
+  "_id": "9d77495645e65dbd",
+  "_key": "!actors!9d77495645e65dbd",
+  "name": "Traidores gerblin",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/traidores-gerblin.webp",
+  "system": {
+    "description": "Esta escoria, diabólica, tribal y casi irracional habita en todos los rincones de cualquier mundo. Parecen reproducirse como ratones o conejos, infestando cualquier lugar donde no se los mantiene a raya.",
+    "attributes": {
+      "all": 0,
+      "strength": 2,
+      "dexterity": 2,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 0,
+    "health": {
+      "hearts": 1,
+      "max": 10,
+      "damage": 0,
+      "value": 10
+    },
+    "extraAction": "",
+    "extraHealth": "o 1 PG",
+    "monsterActions": [
+      {
+        "name": "Arma cutre",
+        "description": "ARMA, nadie querría robarla."
+      },
+      {
+        "name": "Arco improvisado",
+        "description": "ARMA, no puede disparar más allá de alcance CERCA, no vale para mucho más."
+      },
+      {
+        "name": "Grita pidiendo ayuda",
+        "description": "Un gerblin aterrorizado gritará pidiendo ayuda. En su próximo TURNO, incluso si para entonces está muerto, llegarán 1d4 gerblins aliados."
+      },
+      {
+        "name": "Huir y esconderse",
+        "description": "¡A correr! Los gerblins pueden esconderse casi en cualquier lugar. Si llegan a un agujero oculto, desaparecen y recuperan todos sus PG."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Traidores gerblin",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/traidores-gerblin.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 2600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 132",
+      "statsRaw": "+2 FUE, +2 DES",
+      "heartsRaw": "♥ o 1 PG"
+    }
+  }
+}

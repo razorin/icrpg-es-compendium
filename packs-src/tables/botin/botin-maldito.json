@@ -1,0 +1,1622 @@
+{
+  "_id": "e2a8ff093ee7a27a",
+  "_key": "!tables!e2a8ff093ee7a27a",
+  "name": "Botín maldito",
+  "img": "icons/svg/chest.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "8e071064e2075eb9",
+      "_key": "!tables.results!e2a8ff093ee7a27a.8e071064e2075eb9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sándwich de algas</strong>: Comida, cura 3 PG, hueles a agua de mar y sentina durante 1 semana.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0cbad97b48138e6e",
+      "_key": "!tables.results!e2a8ff093ee7a27a.0cbad97b48138e6e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Maldición de Arn</strong>: Conjuro de INT, tú y un objetivo sufrís podredumbre, 1 PG/RONDA/1 DÍA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ea16d8faf96cf5e7",
+      "_key": "!tables.results!e2a8ff093ee7a27a.ea16d8faf96cf5e7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Trampa mental</strong>: Conjuro de INT, -1 de INT al aprenderlo. Toca 1 objetivo para el mismo efecto.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e17ba3f6d19a1776",
+      "_key": "!tables.results!e2a8ff093ee7a27a.e17ba3f6d19a1776",
+      "type": "text",
+      "name": "",
+      "description": "<strong>10 flechas terribles</strong>: Objeto, mágico, NUNCA impactan al objetivo, si sacas 1 regresan como un bumerán.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2a20eb2c6ade099f",
+      "_key": "!tables.results!e2a8ff093ee7a27a.2a20eb2c6ade099f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pan de viaje de piepodrido</strong>: Comida, cura 3 PG, muévete solo hasta CERCA durante 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c333404ade5df431",
+      "_key": "!tables.results!e2a8ff093ee7a27a.c333404ade5df431",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Crías crudas</strong>: Comida, recibe 3 PG, tirada de CON o vomitas, odias los huevos 1 mes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fca63586f5ae0073",
+      "_key": "!tables.results!e2a8ff093ee7a27a.fca63586f5ae0073",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Larvas de mosquito</strong>: Comida, cura 2d6 PG, las PRUEBAS de CON son DIFÍCILES durante 24 horas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4a1356743c9eab1c",
+      "_key": "!tables.results!e2a8ff093ee7a27a.4a1356743c9eab1c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espada hendida</strong>: Arma, +2 INTENTOS y ESFUERZO, no puedes soltarla, te convierte lentamente en cabra.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5a9c24647f6518ff",
+      "_key": "!tables.results!e2a8ff093ee7a27a.5a9c24647f6518ff",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escudo de tortuga</strong>: Armadura, +3 DEF, tirada de CON DIFÍCIL para soltarla, ocupa 3 espacios.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "83df5765fe35ad6f",
+      "_key": "!tables.results!e2a8ff093ee7a27a.83df5765fe35ad6f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Corona de recuerdos</strong>: Objeto, tirada DIFÍCIL de INT para quitársela, devora tus mejores recuerdos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a43623d9d00c81e4",
+      "_key": "!tables.results!e2a8ff093ee7a27a.a43623d9d00c81e4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yelmo rompecráneos</strong>: Trampa, inflige daño de ARMA al ponérselo y al quitárselo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5ba3fe9c6c2ca1d5",
+      "_key": "!tables.results!e2a8ff093ee7a27a.5ba3fe9c6c2ca1d5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Apretón de manos del infierno</strong>: Trampa, escultura de una mano, al tocarla agarra con FUE +5.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "33372535286568f0",
+      "_key": "!tables.results!e2a8ff093ee7a27a.33372535286568f0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de lágrimas</strong>: Objeto, -1 SAB, para quitártelo necesitas un destinatario dispuesto.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0e87e9cc6f48c593",
+      "_key": "!tables.results!e2a8ff093ee7a27a.0e87e9cc6f48c593",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hacha asoladora</strong>: Arma, +1 FUE, una vez en combate te sientes obligado a rematar al enemigo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9d1f8e2f53f0be3e",
+      "_key": "!tables.results!e2a8ff093ee7a27a.9d1f8e2f53f0be3e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Paté de hígado de agnar</strong>: Cura 2d12, los aliados CERCA tiran CON o pierden 1 PG por hedor.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9cfa4fa1826b9a84",
+      "_key": "!tables.results!e2a8ff093ee7a27a.9cfa4fa1826b9a84",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ojo de bruja</strong>: Objeto, a través de él ves el mal escondido en todas partes, 1 semana.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "70ffe224e7449094",
+      "_key": "!tables.results!e2a8ff093ee7a27a.70ffe224e7449094",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Urna de langostas</strong>: Trampa, si se abre, libera un enjambre de langostas de 2 CORAZONES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5eead022b4f62744",
+      "_key": "!tables.results!e2a8ff093ee7a27a.5eead022b4f62744",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Capa aplastante</strong>: Armadura, +1 DEF, las tiradas son DIFÍCILES, tira FUE para quitártela.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dae821436fa57145",
+      "_key": "!tables.results!e2a8ff093ee7a27a.dae821436fa57145",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escudo de dientes</strong>: Armadura, +3 DEF, si matas, el escudo se comerá los restos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "efdf63124db5aac3",
+      "_key": "!tables.results!e2a8ff093ee7a27a.efdf63124db5aac3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guantelete de agujas</strong>: Trampa, con agujas venenosas en los dedos, daño de 5 PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6381995b7919bcfa",
+      "_key": "!tables.results!e2a8ff093ee7a27a.6381995b7919bcfa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bomba mágica</strong>: Trampa, si se saquea crea una nube de gas, anula la magia 1d4 RONDAS, LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "83be947944a53cf6",
+      "_key": "!tables.results!e2a8ff093ee7a27a.83be947944a53cf6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Botas de pez</strong>: Armadura, +1 DEF, nadas el DOBLE de LEJOS, te crecen branquias lentamente.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2b78574e4f1042ed",
+      "_key": "!tables.results!e2a8ff093ee7a27a.2b78574e4f1042ed",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yelmo de los sapos</strong>: Armadura, -3 CAR, quitar con FUE DIFÍCIL, croas y hablas con los sapos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e62feb875edb93c0",
+      "_key": "!tables.results!e2a8ff093ee7a27a.e62feb875edb93c0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arco del odio</strong>: Arma, mágica, SAB DIFÍCIL para soltarlo, los fallos impactan a 1 objetivo aleatorio.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a50c104851babb26",
+      "_key": "!tables.results!e2a8ff093ee7a27a.a50c104851babb26",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hoja congelante</strong>: Arma, mágica, SAB DIFÍCIL y 2d6 de daño por frío para soltarla.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b58274d3d3786942",
+      "_key": "!tables.results!e2a8ff093ee7a27a.b58274d3d3786942",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Parásito K’Tuul</strong>: Trampa, se pega en la cara y te controla, CON DIFÍCIL para eliminarlo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "98736a163ff5ccac",
+      "_key": "!tables.results!e2a8ff093ee7a27a.98736a163ff5ccac",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ponedora de K’Tuul</strong>: Trampa, nube de huevecillos, eclosionan dentro de ti en 1d8 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ec4a55fe63009db1",
+      "_key": "!tables.results!e2a8ff093ee7a27a.ec4a55fe63009db1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espina de K’Tuul</strong>: Trampa, una espina negra atraviesa tu mano causando 1d6 de daño.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "242afe680e81b1f1",
+      "_key": "!tables.results!e2a8ff093ee7a27a.242afe680e81b1f1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Respirador de K’Tuul</strong>: Armadura, -2 CAR, respira en cualquier lugar, permanente tras 3 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3a2d4e1b0fbf5cdd",
+      "_key": "!tables.results!e2a8ff093ee7a27a.3a2d4e1b0fbf5cdd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guante de tentáculo</strong>: Objeto, +2 FUE, -3 CAR, un horrible látigo de púas sustituye a tu brazo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d00f9d4fda20c469",
+      "_key": "!tables.results!e2a8ff093ee7a27a.d00f9d4fda20c469",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hielo adherente</strong>: Trampa, quedas adherido a un cofre congelado hasta que este sea destruido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "54cfce53f4379b94",
+      "_key": "!tables.results!e2a8ff093ee7a27a.54cfce53f4379b94",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Jarra del borracho</strong>: Objeto, CON DIFÍCIL y -1 CON para soltarla, sed constante de gar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "97746c5e6df89642",
+      "_key": "!tables.results!e2a8ff093ee7a27a.97746c5e6df89642",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Amuleto de la certeza</strong>: Objeto, CAR DIFÍCIL para quitártelo, +1 CAR, tu actitud es la de ser invencible.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "afbc785664fce359",
+      "_key": "!tables.results!e2a8ff093ee7a27a.afbc785664fce359",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pata de cuervo</strong>: Objeto, 20 natural para quitártela, la codicias por encima de todo, incluso de tus aliados.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5e6a139fe1389da4",
+      "_key": "!tables.results!e2a8ff093ee7a27a.5e6a139fe1389da4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bastón de serpientes</strong>: Objeto, +3 CAR, te sientes atraído por los usos sádicos de la magia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e5feba456400871a",
+      "_key": "!tables.results!e2a8ff093ee7a27a.e5feba456400871a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Capa de vapor</strong>: Armadura, +2 DEF, PRUEBAS de sigilo FÁCILES, si la usas 1d8 días te harás vapor.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0d7010fc0cc9879b",
+      "_key": "!tables.results!e2a8ff093ee7a27a.0d7010fc0cc9879b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hacha de guerra</strong>: Arma, mágica, tira CAR DIFÍCIL para soltarla, coleccionas calaveras.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "95de49f2efb37d17",
+      "_key": "!tables.results!e2a8ff093ee7a27a.95de49f2efb37d17",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Máscara de los horrores</strong>: Trampa, rostro humano deformado, -5 CAR, 2d12 PG para quitarla.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2cfaa635852aac60",
+      "_key": "!tables.results!e2a8ff093ee7a27a.2cfaa635852aac60",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Empanada de hongos</strong>: Comida, cura 1 PG, -2 PG/ronda, PRUEBAS de CON DIFÍCILES hasta curarse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c08d6ad1b9ccdb1f",
+      "_key": "!tables.results!e2a8ff093ee7a27a.c08d6ad1b9ccdb1f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Visión del miedo</strong>: Trampa, una presencia ilusoria, debes huir LEJOS en dirección aleatoria.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        40,
+        40
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "550394929e3406df",
+      "_key": "!tables.results!e2a8ff093ee7a27a.550394929e3406df",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Una bella caja</strong>: Trampa, CAR DIFÍCIL para dejarla. ¡NADIE podrá abrirla jamás! ¡Es mía!",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "81f1906bf485912e",
+      "_key": "!tables.results!e2a8ff093ee7a27a.81f1906bf485912e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bastón de la fealdad</strong>: Arma, mágica, -1 CAR la primera vez que impactes a un objetivo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8c1dcc5b26d5b036",
+      "_key": "!tables.results!e2a8ff093ee7a27a.8c1dcc5b26d5b036",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pan del hambre</strong>: Comida, cura 1d6 PG, hambre voraz e insaciable durante 1d6 DÍAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        43,
+        43
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0281dc8237e569a4",
+      "_key": "!tables.results!e2a8ff093ee7a27a.0281dc8237e569a4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dados del mentiroso</strong>: OBJETO, en las 3 próximas tiradas mientes sobre el resultado, luego destrúyelos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        44,
+        44
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "4e9ff0cc135bf371",
+      "_key": "!tables.results!e2a8ff093ee7a27a.4e9ff0cc135bf371",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de traición</strong>: Objeto, CON DIFÍCIL para quitártelo, elige 1 aliado, convéncete de que te odia.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2369a70ccb4d734e",
+      "_key": "!tables.results!e2a8ff093ee7a27a.2369a70ccb4d734e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Collar de la decadencia</strong>: OBJETO, CON DIFÍCIL para quitártelo, envejece 10 años cada ronda.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "310371d4dc418f1e",
+      "_key": "!tables.results!e2a8ff093ee7a27a.310371d4dc418f1e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo de llama</strong>: Objeto, +1d6 de fuego al ataque, los objetos inflamables que lleves se queman.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        47,
+        47
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1b0b722af757576c",
+      "_key": "!tables.results!e2a8ff093ee7a27a.1b0b722af757576c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Corona de Tallatormento</strong>: Objeto, x2 ESFUERZO contra objetos de madera, los tuyos se destruyen.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        48,
+        48
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3755a501433ba423",
+      "_key": "!tables.results!e2a8ff093ee7a27a.3755a501433ba423",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Broche de Mira</strong>: Trampa, CON DIFÍCIL para quitártelo, absorbe 2 PG por ataque con éxito.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        49,
+        49
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6ceb385a228399b1",
+      "_key": "!tables.results!e2a8ff093ee7a27a.6ceb385a228399b1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cinturón de cargas</strong>: Trampa, FUE DIFÍCIL para quitártelo, peso aplastante, 5 espacios de EQUIPO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        50,
+        50
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2549d1cc56d219a0",
+      "_key": "!tables.results!e2a8ff093ee7a27a.2549d1cc56d219a0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Seta alucinógena</strong>: Comida, cura 1 CORAZÓN, experimentas alucinaciones delirantes, 1d4 días.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        51,
+        51
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b2947af396034a6f",
+      "_key": "!tables.results!e2a8ff093ee7a27a.b2947af396034a6f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Armadura vil</strong>: Armadura, +6 DEF, no puedes equipar otra, adoptas hábitos y aspecto malvados.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        52,
+        52
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0c7920e8f5997ca4",
+      "_key": "!tables.results!e2a8ff093ee7a27a.0c7920e8f5997ca4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cuchilla vil</strong>: Arma, mágica, FUE DIFÍCIL para soltarla, atacas a 1 objetivo al azar que esté CERCA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        53,
+        53
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b603e1ed6f3f60ff",
+      "_key": "!tables.results!e2a8ff093ee7a27a.b603e1ed6f3f60ff",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yelmo de muerte</strong>: Armadura, +2 DEF, da capacidades de no muertos, retirar solo estando MORIBUNDO.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        54,
+        54
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "713970ea49596749",
+      "_key": "!tables.results!e2a8ff093ee7a27a.713970ea49596749",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Demonio floral</strong>: Trampa, invoca un demonio, allá donde vaya asfixia con enredaderas floridas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        55,
+        55
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d43aae43181e5500",
+      "_key": "!tables.results!e2a8ff093ee7a27a.d43aae43181e5500",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gar gnómico</strong>: Comida, bajas a 1 PG, al curarte serás un gnomo gris durante 1d4 días, -3 CAR, -2 FUE.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        56,
+        56
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "70f595af9697e895",
+      "_key": "!tables.results!e2a8ff093ee7a27a.70f595af9697e895",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Libro de falsedades</strong>: Objeto, te convences de ellas, PRUEBAS de INT DIFÍCILES, incluso para zafarte.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        57,
+        57
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "625ca7ebc32c5029",
+      "_key": "!tables.results!e2a8ff093ee7a27a.625ca7ebc32c5029",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ballesta magnética</strong>: Arma, +2 INTENTOS y ESFUERZO, FUE DIFÍCIL para separarla de armaduras metálicas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        58,
+        58
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a3b8723f9b26d92d",
+      "_key": "!tables.results!e2a8ff093ee7a27a.a3b8723f9b26d92d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Brújula del mentiroso</strong>: Trampa, INT DIFÍCIL para soltar, seguro de que la peor manera es la mejor.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        59,
+        59
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a7978356cd2ca567",
+      "_key": "!tables.results!e2a8ff093ee7a27a.a7978356cd2ca567",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Risitas</strong>: Trampa, simpático muñeco de mono, CAR 18 para dejarlo, te ríes por cosas horribles.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        60,
+        60
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b9b98ca0cb758e37",
+      "_key": "!tables.results!e2a8ff093ee7a27a.b9b98ca0cb758e37",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gar del pantano</strong>: Comida, pierde 3 PG, la fangosa bebida te IMPIDE COMER durante 1d6 días.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        61,
+        61
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d1ec5f04a6f36f3e",
+      "_key": "!tables.results!e2a8ff093ee7a27a.d1ec5f04a6f36f3e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mochila arácnida</strong>: Objeto, FUE 15 para soltarla, -5 CAR, reduce la capacidad de carga a 5.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ea3257073e9d9f77",
+      "_key": "!tables.results!e2a8ff093ee7a27a.ea3257073e9d9f77",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Piedra del corazón negro</strong>: Trampa, solo tienes 1 CORAZÓN durante 1d4 días, no importa tu máx.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        63,
+        63
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9d66b60303246a9e",
+      "_key": "!tables.results!e2a8ff093ee7a27a.9d66b60303246a9e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Conjuración de Aazul</strong>: Conjuro de INT, invoca 1d4 diablillos que ansían carne viva.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        64,
+        64
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a92a97c19a3a66c6",
+      "_key": "!tables.results!e2a8ff093ee7a27a.a92a97c19a3a66c6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anillo del deseo de muerte</strong>: Objeto, INT DIFÍCIL para quitártelo, deseo de morir con gloria.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        65,
+        65
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ab64f36ad6bfec9e",
+      "_key": "!tables.results!e2a8ff093ee7a27a.ab64f36ad6bfec9e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Efigie de Azatoth</strong>: Trampa, si la tocas, durante 1d4 días la pérdida de sangre genera un tentáculo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        66,
+        66
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "da11ea85df148b01",
+      "_key": "!tables.results!e2a8ff093ee7a27a.da11ea85df148b01",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Orbe cazador</strong>: Trampa, mágica, vuela, quiere darte caza a ti y a tus aliados, 3 CORAZONES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        67,
+        67
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "b15fcec99a66b5f7",
+      "_key": "!tables.results!e2a8ff093ee7a27a.b15fcec99a66b5f7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Lanza del empalador</strong>: Arma, mágica, CAR DIFÍCIL para soltarla, forzado a empalar a tus víctimas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        68,
+        68
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8c7fddfe34c26fa5",
+      "_key": "!tables.results!e2a8ff093ee7a27a.8c7fddfe34c26fa5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Amuleto susurrante</strong>: Objeto, CAR DIFÍCIL para quitártelo, todas las PRUEBAS de sigilo son DIFÍCILES.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        69,
+        69
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fc1e75d20b1a19ac",
+      "_key": "!tables.results!e2a8ff093ee7a27a.fc1e75d20b1a19ac",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bolsa de 100 monedas falsificadas</strong>: OBJETO, los mercaderes y otros te odian por timarlos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        70,
+        70
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "48e808c5036a0605",
+      "_key": "!tables.results!e2a8ff093ee7a27a.48e808c5036a0605",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yelmo de agnar</strong>: Armadura, +2 DEF, FUE DIFÍCIL para quitártelo, beneficios por COMIDA a la mitad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        71,
+        71
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "f157ca0c0a04e2fa",
+      "_key": "!tables.results!e2a8ff093ee7a27a.f157ca0c0a04e2fa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Jarra del muerto</strong>: Objeto, CAR DIFÍCIL para dejar, convierte cualquier beneficio de la bebida en daño.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        72,
+        72
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5d47a6eb6a1f4e2b",
+      "_key": "!tables.results!e2a8ff093ee7a27a.5d47a6eb6a1f4e2b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Libro del olvido</strong>: Trampa, al leerlo se cae a trozos, pierdes un BOTÍN EQUIPADO, 1d4 DÍAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        73,
+        73
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a289af1bd44fb4dd",
+      "_key": "!tables.results!e2a8ff093ee7a27a.a289af1bd44fb4dd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gar rancio</strong>: Comida, 6 sorbos, -2 PG con cada sorbo, te vuelves adicto durante 1d4 DÍAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        74,
+        74
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "81a5b4fd60015251",
+      "_key": "!tables.results!e2a8ff093ee7a27a.81a5b4fd60015251",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guadaña del segador</strong>: Arma, mágica, CAR DIFÍCIL para soltarla, te prohíbe curar a los aliados.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        75,
+        75
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ee843009f83ceb17",
+      "_key": "!tables.results!e2a8ff093ee7a27a.ee843009f83ceb17",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Kit de armadura del pardillo</strong>: Trampa, cuando se usa, resta 1 del total de tu DEFENSA.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        76,
+        76
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "47a441f93e8dc736",
+      "_key": "!tables.results!e2a8ff093ee7a27a.47a441f93e8dc736",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Kit de armas del pardillo</strong>: Trampa, el arma modificada se ROMPERÁ en el próximo ataque fallido.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        77,
+        77
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a8b97401b8059e0d",
+      "_key": "!tables.results!e2a8ff093ee7a27a.a8b97401b8059e0d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Látigo de espinas</strong>: Trampa, tú y tus ALIADOS a alcance CERCA quedáis inmovilizados 1d4 RONDAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        78,
+        78
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9530dab27a7bf3a7",
+      "_key": "!tables.results!e2a8ff093ee7a27a.9530dab27a7bf3a7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Hierba de pipa podrida</strong>: Objeto, INT DIFÍCIL para soltarla, adictiva, anula bonificador INT, 1d4 HORAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        79,
+        79
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "3c722907bdac23ea",
+      "_key": "!tables.results!e2a8ff093ee7a27a.3c722907bdac23ea",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gas mareante</strong>: Trampa, al saquear todas las tiradas de DES son DIFÍCILES durante 1d4 DÍAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        80,
+        80
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "fa76095ae415812c",
+      "_key": "!tables.results!e2a8ff093ee7a27a.fa76095ae415812c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ácaros oculares</strong>: Trampa, una colonia de diminutos ácaros explota en tus ojos, CIEGO 1d4 HORAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        81,
+        81
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "dcf2de5a10ef59b2",
+      "_key": "!tables.results!e2a8ff093ee7a27a.dcf2de5a10ef59b2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Daga del rencor</strong>: Arma, CAR DIFÍCIL para soltarla, si alguien te manipula, ¡lo apuñalas!",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        82,
+        82
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "984a7633b8d35998",
+      "_key": "!tables.results!e2a8ff093ee7a27a.984a7633b8d35998",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pulsera de calavera</strong>: Objeto, INT DIFÍCIL para quitártela, tiras de nuevo MORIBUNDO si sacas 3+.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        83,
+        83
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "32d5b2af1cd141e0",
+      "_key": "!tables.results!e2a8ff093ee7a27a.32d5b2af1cd141e0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espada de la codicia</strong>: Arma, mágica, CAR DIFÍCIL para soltarla, ¡buscas CADA COFRE!",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        84,
+        84
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7280b2e59d6f4b20",
+      "_key": "!tables.results!e2a8ff093ee7a27a.7280b2e59d6f4b20",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Capa de la desesperación</strong>: Armadura, +1 DEF, CAR DIFÍCIL para soltarla, rechazas cualquier plan.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        85,
+        85
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "23299d902ce8a214",
+      "_key": "!tables.results!e2a8ff093ee7a27a.23299d902ce8a214",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Belleza pura</strong>: Trampa, cualquiera que mire necesita CAR DIFÍCIL para dejar de mirarla.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        86,
+        86
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a45c212ff65f9c2a",
+      "_key": "!tables.results!e2a8ff093ee7a27a.a45c212ff65f9c2a",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Rayo de la muerte</strong>: Trampa, PRUEBA de CON o un rayo de magia negra te reduce a 0 PG.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        87,
+        87
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1ab2ba8eb4e689f9",
+      "_key": "!tables.results!e2a8ff093ee7a27a.1ab2ba8eb4e689f9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gorro del loco</strong>: Objeto, INT DIFÍCIL para quitártelo, las tiradas de INT son DIFÍCILES, te vuelves chiflado.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        88,
+        88
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d6eec6b9b96b36b1",
+      "_key": "!tables.results!e2a8ff093ee7a27a.d6eec6b9b96b36b1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vino de sangre</strong>: Comida, -4 PG, no puedes curar ningún PG hasta que bebas sangre humana.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        89,
+        89
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c07be1f4890808da",
+      "_key": "!tables.results!e2a8ff093ee7a27a.c07be1f4890808da",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Abrigo de piel salvaje</strong>: Armadura, +3 DEF, CAR DIFÍCIL para quitar, compórtate como un animal.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        90,
+        90
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "59d8ce8464322930",
+      "_key": "!tables.results!e2a8ff093ee7a27a.59d8ce8464322930",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cinturón de piedra</strong>: Objeto, INT DIFÍCIL para quitar, recibes daño x2 en cualquier caída.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        91,
+        91
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "0826b3df6834f6f1",
+      "_key": "!tables.results!e2a8ff093ee7a27a.0826b3df6834f6f1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Acelerador temporal</strong>: Trampa, al saquearlo el TEMPORIZADOR del DJ se acelera en 1.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        92,
+        92
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "2b62f3ba18b663b4",
+      "_key": "!tables.results!e2a8ff093ee7a27a.2b62f3ba18b663b4",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Flecha oculta</strong>: Trampa, 1 de munición, inflige daño de MAGIA a cualquier objetivo a alcance LEJOS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        93,
+        93
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "96db5a111fe8231e",
+      "_key": "!tables.results!e2a8ff093ee7a27a.96db5a111fe8231e",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Espada-tentáculo de Azatoth</strong>: Arma, mágica, te convences de que el Devorador debe alzarse.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        94,
+        94
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "27480ec12dfb2676",
+      "_key": "!tables.results!e2a8ff093ee7a27a.27480ec12dfb2676",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Coraza del despertar</strong>: Armadura, +3 DEF, al quitarla cualquier cosa muerta CERCA se alzará.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        95,
+        95
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e96aba770843e1d8",
+      "_key": "!tables.results!e2a8ff093ee7a27a.e96aba770843e1d8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Yelmo de furia</strong>: Armadura, +2 DEF, ESFUERZO de ARMA x2, eliges objetivos al azar.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        96,
+        96
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "6708679b1b64ff58",
+      "_key": "!tables.results!e2a8ff093ee7a27a.6708679b1b64ff58",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Rama de olivo</strong>: Objeto, CAR DIFÍCIL para soltarla, te niegas a lastimar a ningún ser vivo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        97,
+        97
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "bee1b8a917f08f53",
+      "_key": "!tables.results!e2a8ff093ee7a27a.bee1b8a917f08f53",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bomba fétida</strong>: Trampa, tú y tus aliados apestáis, -5 CAR y se os huele en 1,5 km durante 1d4 DÍAS.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8257cd8822057ee8",
+      "_key": "!tables.results!e2a8ff093ee7a27a.8257cd8822057ee8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cruz de hierro frío</strong>: Objeto, SAB DIFÍCIL para soltarla, no puedes usar conjuros de SAB.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        99,
+        99
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "ad0d48d29ddb5d71",
+      "_key": "!tables.results!e2a8ff093ee7a27a.ad0d48d29ddb5d71",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Llave de los Ogdru</strong>: Objeto, al usarla aparece un ojo de cerradura, se ensancha, invocas a 1d8 tentáculos gigantes.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d100",
+  "folder": "3a7989f3956262c3",
+  "sort": 24000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 388"
+    }
+  }
+}

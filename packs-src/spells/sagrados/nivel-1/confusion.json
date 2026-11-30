@@ -1,0 +1,51 @@
+{
+  "_id": "6c36b15cf6fe03f1",
+  "_key": "!items!6c36b15cf6fe03f1",
+  "name": "Confusión",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "22ef3660853248eb",
+  "sort": 35000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Penetrando en la psique y desatando un torrente caótico de galimatías, aturdirás incluso a la mente más brillante. Elige INT, SAB o CAR. El bonificador del objetivo en esa CARACTERÍSTICA pasa a ser 0. El objetivo debe superar una PRUEBA de SAB para darse cuenta de que está bajo el efecto de un conjuro.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 1,
+    "duration": "1 ronda/grado de poder",
+    "target": "Uno en contacto/grado de poder",
+    "flavorText": "En el libertinaje de la Corte Unseelie, nunca se sabe si es el vino o la magia lo que perturba a la corte."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 348"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "_id": "fdbe9e3d0045ebcc",
+  "_key": "!actors!fdbe9e3d0045ebcc",
+  "name": "Draco negro",
+  "type": "monster",
+  "img": "modules/icrpg-es-compendium/assets/monsters/draco-negro.webp",
+  "system": {
+    "description": "Son los más siniestros de los dracos. Viven para alimentarse de seres inferiores, acumular tesoros y dominar los reinos volcánicos de Alfheim, exigiendo la adoración de todos.",
+    "attributes": {
+      "all": 0,
+      "strength": 0,
+      "dexterity": 0,
+      "constitution": 0,
+      "intelligence": 0,
+      "wisdom": 0,
+      "charisma": 0
+    },
+    "efforts": {
+      "all": 0,
+      "basic": 0,
+      "weapons": 0,
+      "guns": 0,
+      "energy": 0,
+      "ultimate": 0
+    },
+    "allRollsMod": 5,
+    "health": {
+      "hearts": 5,
+      "max": 50,
+      "damage": 0,
+      "value": 50
+    },
+    "extraAction": "3 acciones/turno",
+    "extraHealth": "",
+    "monsterActions": [
+      {
+        "name": "Mordisco aplastante",
+        "description": "ARMA de alcance CERCA, si la víctima cae a 0 PG por este mordisco, es devorada."
+      },
+      {
+        "name": "Desplegar las alas",
+        "description": "Se eleva a gran altura y planea 1d4 RONDAS, recuperando por completo sus PG."
+      },
+      {
+        "name": "Cola azotadora",
+        "description": "Todos los enemigos a alcance CERCA deben superar una PRUEBA de DES o reciben daño de ARMA."
+      },
+      {
+        "name": "Aliento de fuego",
+        "description": "Cualquier enemigo situado frente al draco a alcance LEJOS tira CON para evitarlo. DOBLE daño SUPREMO."
+      },
+      {
+        "name": "Roba conjuros, conjuro de INT",
+        "description": "Puede usar cualquier conjuro de INT utilizado por sus oponentes con un INTENTO DIFÍCIL. Inmunidad al fuego en todas sus formas."
+      }
+    ],
+    "sp": {
+      "value": 0,
+      "max": 10
+    }
+  },
+  "prototypeToken": {
+    "name": "Draco negro",
+    "actorLink": false,
+    "disposition": -1,
+    "displayName": 20,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "health"
+    },
+    "texture": {
+      "src": "modules/icrpg-es-compendium/assets/monsters/draco-negro.webp"
+    }
+  },
+  "items": [],
+  "effects": [],
+  "folder": null,
+  "sort": 600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 122",
+      "statsRaw": "+5 TODAS LAS TIRADAS, 3 ACCIONES/TURNO",
+      "heartsRaw": "♥ ♥ ♥ ♥ ♥"
+    }
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "_id": "68ca57464f6b57ee",
+  "_key": "!tables!68ca57464f6b57ee",
+  "name": "Objetivos de Alfheim",
+  "img": "icons/svg/target.svg",
+  "description": "",
+  "results": [
+    {
+      "_id": "bf4f269b6515f904",
+      "_key": "!tables.results!68ca57464f6b57ee.bf4f269b6515f904",
+      "type": "text",
+      "name": "",
+      "description": "Escapar de la incansable persecución del Mago Rojo, desde el suceso en Grey Hill.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "48de1760fc72eb45",
+      "_key": "!tables.results!68ca57464f6b57ee.48de1760fc72eb45",
+      "type": "text",
+      "name": "",
+      "description": "Destruir la misteriosa gema verde que provoca el frenesí de los hombres simio.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c18bce7420142357",
+      "_key": "!tables.results!68ca57464f6b57ee.c18bce7420142357",
+      "type": "text",
+      "name": "",
+      "description": "Enviar a la serpiente-liche, Vexx, de vuelta a su tumba polvorienta antes de que alcance todo su poder.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "d5c9a18d1b72009c",
+      "_key": "!tables.results!68ca57464f6b57ee.d5c9a18d1b72009c",
+      "type": "text",
+      "name": "",
+      "description": "Entregar el Decreto Real del rey Henryk a los maestros constructores de barcos de Gilhelm.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "08c30eed7033f29d",
+      "_key": "!tables.results!68ca57464f6b57ee.08c30eed7033f29d",
+      "type": "text",
+      "name": "",
+      "description": "Rescatar a la princesa Arana.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "9a996f936676588b",
+      "_key": "!tables.results!68ca57464f6b57ee.9a996f936676588b",
+      "type": "text",
+      "name": "",
+      "description": "Incapacitar la fuerza de asedio de Khett antes de que se refugien en sus fortificaciones.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "e88c55e6dd835b8f",
+      "_key": "!tables.results!68ca57464f6b57ee.e88c55e6dd835b8f",
+      "type": "text",
+      "name": "",
+      "description": "Purificar la tumba de la Espada del León con un rayo de luz roja.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "39fde72a10f0c75a",
+      "_key": "!tables.results!68ca57464f6b57ee.39fde72a10f0c75a",
+      "type": "text",
+      "name": "",
+      "description": "Recuperar el arma más legendaria de Alfheim: Angrid la Justiciera.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "8a04d9791ae68c77",
+      "_key": "!tables.results!68ca57464f6b57ee.8a04d9791ae68c77",
+      "type": "text",
+      "name": "",
+      "description": "Acabar con la funesta maldición que pesa sobre Gwadan, dando descanso a sus fantasmas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c0f4ab1ec90eb8a7",
+      "_key": "!tables.results!68ca57464f6b57ee.c0f4ab1ec90eb8a7",
+      "type": "text",
+      "name": "",
+      "description": "Matar a la abominación llamada Agolath, una monstruosidad híbrida del inframundo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "1297872ced05cdc5",
+      "_key": "!tables.results!68ca57464f6b57ee.1297872ced05cdc5",
+      "type": "text",
+      "name": "",
+      "description": "Seguir el mapa del chamán hasta el tesoro del conde Undin, ¡y ganar una fortuna digna de un rey!",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "921f94136f40dae9",
+      "_key": "!tables.results!68ca57464f6b57ee.921f94136f40dae9",
+      "type": "text",
+      "name": "",
+      "description": "Alcanzar los picos de Khyber antes de que el FestiGar termine en un alboroto de espuma y carcajadas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "496be5af4c70b79a",
+      "_key": "!tables.results!68ca57464f6b57ee.496be5af4c70b79a",
+      "type": "text",
+      "name": "",
+      "description": "Ganarse un lugar entre las filas de los Caballeros del Hierro, superando sus infames pruebas.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5b28c1ebdac04ddf",
+      "_key": "!tables.results!68ca57464f6b57ee.5b28c1ebdac04ddf",
+      "type": "text",
+      "name": "",
+      "description": "Sellar la puerta mágica que tiene confinado el Castillo Negro, antes de que las hordas de Azael escapen.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "492cc50f0a543bd5",
+      "_key": "!tables.results!68ca57464f6b57ee.492cc50f0a543bd5",
+      "type": "text",
+      "name": "",
+      "description": "Restaurar la brecha temporal que destruye lentamente la Primera Era.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "a60907527d685862",
+      "_key": "!tables.results!68ca57464f6b57ee.a60907527d685862",
+      "type": "text",
+      "name": "",
+      "description": "Restablecer el reloj cósmico en Aphos, antes de que toda la isla se hunda en el abismo.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "c87b47ef8e0ec720",
+      "_key": "!tables.results!68ca57464f6b57ee.c87b47ef8e0ec720",
+      "type": "text",
+      "name": "",
+      "description": "Adentrarse en las profundidades de la tumba de Daggun y sellar ese sepulcro acuático para siempre.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "57c21ddbfc48c09a",
+      "_key": "!tables.results!68ca57464f6b57ee.57c21ddbfc48c09a",
+      "type": "text",
+      "name": "",
+      "description": "¡Asesinos! Eliminar a Kirash la Cuchilla y su parodia de corte de rufianes y asesinos.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "7890151e59a8a7e0",
+      "_key": "!tables.results!68ca57464f6b57ee.7890151e59a8a7e0",
+      "type": "text",
+      "name": "",
+      "description": "Realinear las piedras brillantes de Duros y poner fin a los temblores que amenazan bajo la montaña.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {}
+    },
+    {
+      "_id": "5909191a97de9dcf",
+      "_key": "!tables.results!68ca57464f6b57ee.5909191a97de9dcf",
+      "type": "text",
+      "name": "",
+      "description": "Izar las velas y surcar los cielos, hasta la Guardia de la Vorágine, para ayudar a los monjes en su ritual antes de que la tormenta desgarre la realidad.",
+      "img": "icons/svg/d20-black.svg",
+      "documentUuid": null,
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {}
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "formula": "1d20",
+  "folder": "8c26b5a1a9996d6b",
+  "sort": 5000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 374"
+    }
+  }
+}

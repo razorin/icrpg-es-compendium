@@ -1,0 +1,51 @@
+{
+  "_id": "50e61f0bdcbca045",
+  "_key": "!items!50e61f0bdcbca045",
+  "name": "Dar descanso a los muertos",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "22ef3660853248eb",
+  "sort": 43000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Al grabar el glifo «Skaradess» en la carne o los huesos de un cadáver, puedes consagrar, liberar y proteger al difunto. Jamás podrán alzarlo como muerto viviente y su alma alcanzará su destino final, en paz.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 1,
+    "duration": "Permanente, hasta que el glifo sea borrado",
+    "target": "Uno que se pueda tocar",
+    "flavorText": "Los reyes de la antigüedad están custodiados, incluso en la muerte, por una poderosa magia. Ningún profanador pondrá sus garras sobre esos huesos sagrados."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 351"
+    }
+  }
+}

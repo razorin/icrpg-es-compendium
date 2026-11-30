@@ -1,0 +1,51 @@
+{
+  "_id": "c312632aac9c0509",
+  "_key": "!items!c312632aac9c0509",
+  "name": "Profundidades",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "5b81f12190d2bec5",
+  "sort": 16000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "La verdadera oscuridad aguarda en las aguas profundas. Con este CONJURO, creas una fuerza que arrastra hasta el fondo a cualquier criatura u objeto que se encuentre en el agua. El objetivo es absorbido hasta que pueda escapar superando una tirada de FUE o si toca fondo. La presión, el frío y ese infierno sin aire hacen el resto.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 2,
+    "duration": "Hasta que escape, muera o sea destruido",
+    "target": "90 kg de masa/grado de poder",
+    "flavorText": "Ya sea un hombre, una bestia o incluso una embarcación de vela, el tenebroso abismo los aplasta a todos hasta convertirlos en papilla. No es de extrañar que los dioses más oscuros habiten en el fondo del mar."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 342"
+    }
+  }
+}

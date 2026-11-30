@@ -1,0 +1,51 @@
+{
+  "_id": "ae918105b4e4e981",
+  "_key": "!items!ae918105b4e4e981",
+  "name": "Vórtice",
+  "type": "spell",
+  "img": "icons/svg/aura.svg",
+  "folder": "b39f0c627e2f630c",
+  "sort": 3000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Conjura un pozo de gravedad en un punto determinado. Todos los objetivos que estén CERCA del pozo deben superar una tirada de FUE o son atraídos directamente hacia él. Las criaturas afectadas reciben 1d6 de daño de ARMA por GRADO DE PODER. Cualquier movimiento dentro del área de efecto requiere una PRUEBA de FUE.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Arcano",
+    "spellLevel": 1,
+    "duration": "1 ronda/grado de poder",
+    "target": "ALCANCE LEJOS, radio CERCA",
+    "flavorText": "Este conjuro crea un disco de gravedad fino como una cuchilla, vinculado a un agujero negro. El empuje es lo suficientemente fuerte como para romper el acero, destrozar la mampostería o arrancar los brazos de cuajo."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 338"
+    }
+  }
+}

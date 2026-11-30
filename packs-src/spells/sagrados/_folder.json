@@ -1,0 +1,12 @@
+{
+  "_id": "77e96d86b1e9f0e3",
+  "_key": "!folders!77e96d86b1e9f0e3",
+  "name": "Sagrados",
+  "type": "Item",
+  "folder": null,
+  "sorting": "m",
+  "sort": 200000,
+  "color": "#a67c2e",
+  "description": "Conjuros de tipo sagrado clasificados por nivel de poder.",
+  "flags": {}
+}

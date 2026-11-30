@@ -1,0 +1,51 @@
+{
+  "_id": "868d72bef384dc25",
+  "_key": "!items!868d72bef384dc25",
+  "name": "Derretir",
+  "type": "spell",
+  "img": "icons/svg/fire.svg",
+  "folder": "9c1a14de46d28450",
+  "sort": 69000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Brutales oleadas de calor derriten los sólidos inanimados. Licua 45 kg de masa por GRADO DE PODER. Ese líquido emite un calor abrasador a un alcance CERCA durante 1d4 RONDAS, luego se enfría y recupera su forma sólida.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Infernal",
+    "spellLevel": 1,
+    "duration": "Instantáneo",
+    "target": "Uno CERCA",
+    "flavorText": "Los enanos del fuego usan esta magia para crear redes de túneles en el corazón de volcanes en ebullición o para llenar moldes de fundición con mithril líquido."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 360"
+    }
+  }
+}

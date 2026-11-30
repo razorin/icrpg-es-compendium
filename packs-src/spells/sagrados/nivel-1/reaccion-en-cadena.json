@@ -1,0 +1,51 @@
+{
+  "_id": "08099af5b04b931b",
+  "_key": "!items!08099af5b04b931b",
+  "name": "Reacción en cadena",
+  "type": "spell",
+  "img": "icons/svg/sun.svg",
+  "folder": "22ef3660853248eb",
+  "sort": 37000,
+  "ownership": {
+    "default": 0
+  },
+  "effects": [],
+  "system": {
+    "description": "Lanza este conjuro sobre un aliado dispuesto. El sujeto se impregna de un impulso mágico, lo que le otorga un tremendo poder de ataque. Por cada ataque que realice con éxito, puede realizar otro ataque; no hay límite máximo al número de ataques que puede realizar. Mejora el poder de este conjuro añadiendo un +1 a los ataques por cada GRADO DE PODER.",
+    "bonuses": {
+      "attributes": {
+        "strength": 0,
+        "dexterity": 0,
+        "constitution": 0,
+        "intelligence": 0,
+        "wisdom": 0,
+        "charisma": 0,
+        "defense": 0
+      },
+      "efforts": {
+        "basic": 0,
+        "weapons": 0,
+        "guns": 0,
+        "energy": 0,
+        "ultimate": 0
+      },
+      "weight": {
+        "carried": 0,
+        "equipped": 0
+      }
+    },
+    "equipped": false,
+    "carried": false,
+    "weight": 1,
+    "spellType": "Sagrado",
+    "spellLevel": 1,
+    "duration": "Hasta que se falle una tirada de ataque",
+    "target": "Uno que se pueda tocar (aliado)",
+    "flavorText": "Olaf resplandecía en tonos rojos y naranjas como el fuego. La vieja magia se había apoderado de él. Una vez que empuñó el hacha, no se detuvo hasta que el campo de batalla se asemejó a una ladera de hierba segada. Nada podía frenarlo."
+  },
+  "flags": {
+    "icrpg-es-compendium": {
+      "source": "ICRPG Master Edition pág. 349"
+    }
+  }
+}
