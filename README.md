@@ -1,8 +1,6 @@
 # ICRPG (Español) — Compendios
 
-Módulo privado de **Foundry VTT (v13+)** con compendios en español extraídos del manual *Index Card RPG: Master Edition* para el sistema [ICRPG (`icrpgme`)](https://github.com/ClipplerBlood/icrpgme). Pensado para usarse junto con el módulo de traducción de interfaz [`icrpg-es`](https://github.com/razorin/icrpg-es).
-
-> **Aviso:** Este repositorio es **privado** porque incluye textos e ilustraciones con derechos de autor del manual original.
+Módulo de **Foundry VTT (v13+)** con compendios en español extraídos del manual *Index Card RPG: Master Edition* para el sistema [ICRPG (`icrpgme`)](https://github.com/ClipplerBlood/icrpgme).
 
 ## Contenido incluido
 
@@ -32,22 +30,19 @@ Todos los compendios aparecen agrupados en la carpeta de compendios **ICRPG — 
 
 ## Instalación
 
-Al ser un **repositorio privado**, Foundry no puede descargar el manifiesto directamente sin autenticación. Usa uno de estos dos métodos:
+### Con manifiesto (recomendado)
+1. En Foundry: **Configuración > Módulos complementarios > Instalar módulo**.
+2. Pega en *URL del manifiesto*:
+   ```
+   https://github.com/razorin/icrpg-es-compendium/releases/latest/download/module.json
+   ```
+3. Pulsa **Instalar**.
 
-### Opción A: Descargar el `.zip` de Releases (recomendado)
-1. Inicia sesión en GitHub y descarga `icrpg-es-compendium.zip` desde [Releases](https://github.com/razorin/icrpg-es-compendium/releases/latest).
-2. Descomprímelo dentro de tu carpeta de módulos de Foundry:
-   - Windows: `%LOCALAPPDATA%\FoundryVTT\Data\modules\icrpg-es-compendium\`
-   - Linux/servidor: `<foundry-data>/Data/modules/icrpg-es-compendium/`
-   - Comprueba que `module.json` queda directamente en `icrpg-es-compendium/module.json`.
-3. Reinicia Foundry y activa **ICRPG (Español) — Compendios** en *Configuración > Gestionar módulos* dentro de un mundo de `icrpgme`.
+### Instalación manual
+1. Descarga `icrpg-es.zip` desde [Releases](https://github.com/razorin/icrpg-es-compendium/releases/latest).
+2. Descomprímelo en `Data/modules/icrpg-es-compendium/` (debe quedar `Data/modules/icrpg-es-compendium/module.json`).
+3. Reinicia Foundry.
 
-### Opción B: Clonar directamente en el servidor de Foundry
-```bash
-cd <foundry-data>/Data/modules
-git clone git@github.com:razorin/icrpg-es-compendium.git
-```
-El repositorio ya incluye los packs LevelDB compilados en `packs/` y las imágenes en `assets/`, por lo que queda listo tras reiniciar Foundry.
 
 ## Desarrollo y recompilación
 
